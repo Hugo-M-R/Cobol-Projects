@@ -1,0 +1,1228 @@
+{
+  "repository_url": "https://github.com/Hugo-M-R/Cobol-Projects.git",
+  "repository_path": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects",
+  "output_path": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects",
+  "status": "parcial",
+  "started_at": "2026-01-29T12:36:03.339139",
+  "finished_at": "2026-01-29T12:39:04.573048",
+  "duration_seconds": 181.233909,
+  "total_files_scanned": 47,
+  "total_files_converted": 46,
+  "aggregated_metrics": {
+    "total_lines_cobol": 12065,
+    "total_lines_java": 0,
+    "total_paragraphs": 391,
+    "paragraphs_converted": 391,
+    "total_variables": 353,
+    "variables_converted": 353,
+    "total_commands": 0,
+    "commands_supported": 7953,
+    "commands_unsupported": 0,
+    "conversion_rate_percent": 100.0,
+    "todos_generated": 1,
+    "copybooks_found": 0,
+    "copybooks_missing": 0,
+    "external_calls": 0,
+    "file_operations": 0
+  },
+  "file_reports": [
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1f.cbl",
+      "java_files": [
+        "Sort1f.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 35.372,
+      "metrics": {
+        "total_lines_cobol": 91,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 74,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB04.cbl",
+      "java_files": [
+        "Sub04.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 38.034,
+      "metrics": {
+        "total_lines_cobol": 10,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 25,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB03.cbl",
+      "java_files": [
+        "Sub03.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 41.805,
+      "metrics": {
+        "total_lines_cobol": 12,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 36,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB05.cbl",
+      "java_files": [
+        "Sub05.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 53.791,
+      "metrics": {
+        "total_lines_cobol": 17,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 42,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0804.cbl",
+      "java_files": [
+        "Unknown.java"
+      ],
+      "status": "falha",
+      "conversion_time_seconds": 0.001,
+      "metrics": {
+        "total_lines_cobol": 0,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 0,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 1
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0804.cbl",
+          "line_number": 0,
+          "description": "TODO não especificado",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0702.cbl",
+      "java_files": [
+        "Bds0702.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 55.244,
+      "metrics": {
+        "total_lines_cobol": 52,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 69,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+      "java_files": [
+        "Sort1t.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 55.474,
+      "metrics": {
+        "total_lines_cobol": 81,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 72,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB02.cbl",
+      "java_files": [
+        "Sub02.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 55.996,
+      "metrics": {
+        "total_lines_cobol": 40,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 72,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 56.835,
+      "metrics": {
+        "total_lines_cobol": 87,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 79,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS532.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 57.178,
+      "metrics": {
+        "total_lines_cobol": 103,
+        "total_lines_java": 0,
+        "total_paragraphs": 4,
+        "paragraphs_converted": 4,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 111,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
+      "java_files": [
+        "Bds0704.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 57.39,
+      "metrics": {
+        "total_lines_cobol": 74,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 91,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\MAINPGM.cbl",
+      "java_files": [
+        "Main.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 57.803,
+      "metrics": {
+        "total_lines_cobol": 66,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 92,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+      "java_files": [
+        "Sort3f.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 66.231,
+      "metrics": {
+        "total_lines_cobol": 144,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 142,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+      "java_files": [
+        "Filecalc.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 69.827,
+      "metrics": {
+        "total_lines_cobol": 88,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 115,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+      "java_files": [
+        "Ws182.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 70.281,
+      "metrics": {
+        "total_lines_cobol": 379,
+        "total_lines_java": 0,
+        "total_paragraphs": 12,
+        "paragraphs_converted": 12,
+        "total_variables": 17,
+        "variables_converted": 17,
+        "total_commands": 0,
+        "commands_supported": 232,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+      "java_files": [
+        "Clmrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 70.563,
+      "metrics": {
+        "total_lines_cobol": 386,
+        "total_lines_java": 0,
+        "total_paragraphs": 15,
+        "paragraphs_converted": 15,
+        "total_variables": 16,
+        "variables_converted": 16,
+        "total_commands": 0,
+        "commands_supported": 227,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB01.cbl",
+      "java_files": [
+        "Sub01.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 71.262,
+      "metrics": {
+        "total_lines_cobol": 49,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 93,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81C.cbl",
+      "java_files": [
+        "Favrfp.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 74.648,
+      "metrics": {
+        "total_lines_cobol": 507,
+        "total_lines_java": 0,
+        "total_paragraphs": 12,
+        "paragraphs_converted": 12,
+        "total_variables": 13,
+        "variables_converted": 13,
+        "total_commands": 0,
+        "commands_supported": 287,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort4f.cbl",
+      "java_files": [
+        "Sort4f.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 74.718,
+      "metrics": {
+        "total_lines_cobol": 186,
+        "total_lines_java": 0,
+        "total_paragraphs": 11,
+        "paragraphs_converted": 11,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 97,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+      "java_files": [
+        "Table2a.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 78.641,
+      "metrics": {
+        "total_lines_cobol": 308,
+        "total_lines_java": 0,
+        "total_paragraphs": 12,
+        "paragraphs_converted": 12,
+        "total_variables": 4,
+        "variables_converted": 4,
+        "total_commands": 0,
+        "commands_supported": 189,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81E.cbl",
+      "java_files": [
+        "Favrfp.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 83.301,
+      "metrics": {
+        "total_lines_cobol": 709,
+        "total_lines_java": 0,
+        "total_paragraphs": 21,
+        "paragraphs_converted": 21,
+        "total_variables": 16,
+        "variables_converted": 16,
+        "total_commands": 0,
+        "commands_supported": 276,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 86.465,
+      "metrics": {
+        "total_lines_cobol": 259,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 11,
+        "variables_converted": 11,
+        "total_commands": 0,
+        "commands_supported": 173,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+      "java_files": [
+        "Ws172a.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 88.988,
+      "metrics": {
+        "total_lines_cobol": 415,
+        "total_lines_java": 0,
+        "total_paragraphs": 14,
+        "paragraphs_converted": 14,
+        "total_variables": 17,
+        "variables_converted": 17,
+        "total_commands": 0,
+        "commands_supported": 275,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 90.494,
+      "metrics": {
+        "total_lines_cobol": 317,
+        "total_lines_java": 0,
+        "total_paragraphs": 10,
+        "paragraphs_converted": 10,
+        "total_variables": 14,
+        "variables_converted": 14,
+        "total_commands": 0,
+        "commands_supported": 206,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS162E.cbl",
+      "java_files": [
+        "Hospedit.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 96.37,
+      "metrics": {
+        "total_lines_cobol": 695,
+        "total_lines_java": 0,
+        "total_paragraphs": 27,
+        "paragraphs_converted": 27,
+        "total_variables": 20,
+        "variables_converted": 20,
+        "total_commands": 0,
+        "commands_supported": 335,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\EXE4.cbl",
+      "java_files": [
+        "Exe4.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 44.095,
+      "metrics": {
+        "total_lines_cobol": 133,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 98,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+      "java_files": [
+        "Table2.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 105.03,
+      "metrics": {
+        "total_lines_cobol": 542,
+        "total_lines_java": 0,
+        "total_paragraphs": 14,
+        "paragraphs_converted": 14,
+        "total_variables": 18,
+        "variables_converted": 18,
+        "total_commands": 0,
+        "commands_supported": 319,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0802.cbl",
+      "java_files": [
+        "Bds0802.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 67.965,
+      "metrics": {
+        "total_lines_cobol": 100,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 116,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+      "java_files": [
+        "Table1.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 106.898,
+      "metrics": {
+        "total_lines_cobol": 638,
+        "total_lines_java": 0,
+        "total_paragraphs": 19,
+        "paragraphs_converted": 19,
+        "total_variables": 19,
+        "variables_converted": 19,
+        "total_commands": 0,
+        "commands_supported": 429,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0801.cbl",
+      "java_files": [
+        "Bds0801.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 72.082,
+      "metrics": {
+        "total_lines_cobol": 81,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 111,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+      "java_files": [
+        "Bds0803.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 70.39,
+      "metrics": {
+        "total_lines_cobol": 101,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 8,
+        "variables_converted": 8,
+        "total_commands": 0,
+        "commands_supported": 132,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 55.063,
+      "metrics": {
+        "total_lines_cobol": 100,
+        "total_lines_java": 0,
+        "total_paragraphs": 5,
+        "paragraphs_converted": 5,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 100,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+      "java_files": [
+        "Bds1003.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 59.644,
+      "metrics": {
+        "total_lines_cobol": 167,
+        "total_lines_java": 0,
+        "total_paragraphs": 5,
+        "paragraphs_converted": 5,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 164,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS000C.cbl",
+      "java_files": [
+        "Ods000c.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 50.648,
+      "metrics": {
+        "total_lines_cobol": 77,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 128,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+      "java_files": [
+        "Sort2f.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 117.208,
+      "metrics": {
+        "total_lines_cobol": 141,
+        "total_lines_java": 0,
+        "total_paragraphs": 6,
+        "paragraphs_converted": 6,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 112,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1002.cbl",
+      "java_files": [
+        "Bds1002.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 64.423,
+      "metrics": {
+        "total_lines_cobol": 117,
+        "total_lines_java": 0,
+        "total_paragraphs": 4,
+        "paragraphs_converted": 4,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 113,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+      "java_files": [
+        "Table3.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 121.846,
+      "metrics": {
+        "total_lines_cobol": 334,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 18,
+        "variables_converted": 18,
+        "total_commands": 0,
+        "commands_supported": 228,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+      "java_files": [
+        "Tablena.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 124.729,
+      "metrics": {
+        "total_lines_cobol": 1235,
+        "total_lines_java": 0,
+        "total_paragraphs": 33,
+        "paragraphs_converted": 33,
+        "total_variables": 19,
+        "variables_converted": 19,
+        "total_commands": 0,
+        "commands_supported": 445,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+      "java_files": [
+        "Bds1001.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 78.039,
+      "metrics": {
+        "total_lines_cobol": 155,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 14,
+        "variables_converted": 14,
+        "total_commands": 0,
+        "commands_supported": 173,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+      "java_files": [
+        "Bds1004.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 83.661,
+      "metrics": {
+        "total_lines_cobol": 195,
+        "total_lines_java": 0,
+        "total_paragraphs": 11,
+        "paragraphs_converted": 11,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 152,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+      "java_files": [
+        "Tablewa.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 139.967,
+      "metrics": {
+        "total_lines_cobol": 1189,
+        "total_lines_java": 0,
+        "total_paragraphs": 32,
+        "paragraphs_converted": 32,
+        "total_variables": 19,
+        "variables_converted": 19,
+        "total_commands": 0,
+        "commands_supported": 447,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS193.cbl",
+      "java_files": [
+        "Clmrpt.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 145.444,
+      "metrics": {
+        "total_lines_cobol": 386,
+        "total_lines_java": 0,
+        "total_paragraphs": 15,
+        "paragraphs_converted": 15,
+        "total_variables": 16,
+        "variables_converted": 16,
+        "total_commands": 0,
+        "commands_supported": 236,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+      "java_files": [
+        "Ods0001.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 88.357,
+      "metrics": {
+        "total_lines_cobol": 127,
+        "total_lines_java": 0,
+        "total_paragraphs": 8,
+        "paragraphs_converted": 8,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 173,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+      "java_files": [
+        "Ods0106.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 80.303,
+      "metrics": {
+        "total_lines_cobol": 190,
+        "total_lines_java": 0,
+        "total_paragraphs": 6,
+        "paragraphs_converted": 6,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 194,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+      "java_files": [
+        "Cbl0106.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 95.513,
+      "metrics": {
+        "total_lines_cobol": 192,
+        "total_lines_java": 0,
+        "total_paragraphs": 14,
+        "paragraphs_converted": 14,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 230,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+      "java_files": [
+        "Prtrpt1.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 82.53,
+      "metrics": {
+        "total_lines_cobol": 165,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 105,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81D.cbl",
+      "java_files": [
+        "Favrfp.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 180.848,
+      "metrics": {
+        "total_lines_cobol": 625,
+        "total_lines_java": 0,
+        "total_paragraphs": 20,
+        "paragraphs_converted": 20,
+        "total_variables": 13,
+        "variables_converted": 13,
+        "total_commands": 0,
+        "commands_supported": 338,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    }
+  ],
+  "global_warnings": [],
+  "assumptions": [
+    "Variáveis PIC 9 são mapeadas para int/long baseado no tamanho",
+    "Variáveis PIC X são mapeadas para String",
+    "Variáveis com V (decimal) são mapeadas para BigDecimal",
+    "Parágrafos COBOL são convertidos para métodos públicos",
+    "WORKING-STORAGE são convertidos para campos privados da classe"
+  ],
+  "limitations": [
+    "EXEC SQL requer conversão manual para JDBC/JPA",
+    "EXEC CICS requer conversão manual para API REST",
+    "Copybooks não resolvidos geram stubs",
+    "Aritmética de ponto fixo pode ter diferenças de precisão"
+  ]
+}
