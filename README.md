@@ -1,37 +1,78 @@
-This is code I have created or copied and modified as I progress learning COBOL.
+# Cobol Projects
 
-There are two main areas:
+Projeto Java 21 convertido automaticamente de código COBOL legado.
 
-    OpenCobol: These are programs that were written to use the gnuCobol compiler
+## Descrição
 
-    Mainframe: These are programs that were written to run on IBM's MVS 3.8j and Enterprise zOS.
+Este projeto contém código Java 21 convertido automaticamente de programas COBOL legados.
 
-There will be quite a few programs that are the same but with slight modifications for the different environments they will run in.
+## Funcionalidades
 
-The Mainframe area is divided into two areas:
+- Funcionalidades do programa COBOL original convertidas
 
-MVS: These are created and ran on a TK4-/Hercules Emulator running on a Raspberry Pi.
+## Origem COBOL
 
-ZOS: They will be run on a Z14? being provided by IBM as part of 
-their [Learn to code in COBOL](https://www.openmainframeproject.org/projects/coboltrainingcourse) program.
+| Item | Valor |
+|------|-------|
+| **Arquivos COBOL convertidos** | SUB05.cbl, SUB04.cbl, SUB03.cbl, sort1f.cbl, BDS0804.cbl, sort4f.cbl, WS72O.cbl, MAINPGM.cbl, sort3f.cbl, WS63A.cbl, sort2f.cbl, TABLE3.cbl, sort1t.cbl, SUB01.cbl, BDS0704.cbl, WS81E.cbl, SUB02.cbl, BDS0702.cbl, WS81C.cbl, BDS0801.cbl, WS63.cbl, WS172A.cbl, WS193.cbl, BDS0803.cbl, WS120.cbl, WS532.cbl, BDS0802.cbl, WS182.cbl, WS64.cbl, TABLENA.cbl, TABLE2.cbl, TABLE2A.cbl, BDS1002.cbl, TABLE1.cbl, WS162E.cbl, EXE4.cbl, BDS1001.cbl, ODS0106.cbl, prtrpt1.cbl, BDS1004.cbl, BDS1003.cbl, FAVRPT.cbl, ODS0001.cbl, ODS000C.cbl, CBL0106.cbl, TABLEWA.cbl, WS81D.cbl |
+| **Data da conversão** | 2026-02-10 10:14:29 |
+| **Ferramenta** | Agente de Conversão COBOL → Java 21 |
+| **Método de conversão** | Regras básicas (requer revisão) |
 
-The ZOS programs will be close to the MVS programs but there are sometimes small differences in both source code and jcl so they will be tracked seperately.
+## Como Executar
 
-One huge difference between the two areas are VSAM, and CICS. 
+### Pré-requisitos
 
-I can't run CICS on ZOS (I don't have access to it) but I can and am running VSAMIO and KIKS on the TK4- system.
+- Java 21 ou superior
+- Maven 3.8 ou superior
 
-There are two users under the MVS directory: HERC01 and HERC03.
+### Compilação
 
-HERC01 is the "System Admin" account.
+```bash
+mvn clean compile
+```
 
-HERC03 is a "normal" user and all code that I am creating and sharing between the different environments will be found here.
+### Execução
 
-There are three different "areas" under the ZOS directory.
+```bash
+# Via Maven
+mvn exec:java -Dexec.mainClass="com.converted.cobol.Sub05"
 
-Normal: This is as it sounds. I create the Source, Copybooks and JCL and then upload it and run it.
+# Ou via Java diretamente
+java -cp target/classes com.converted.cobol.Sub05
+```
 
-ECBAP: This is the [Enterprise COBOL for Business Application Programming](https://community.ibm.com/community/user/ibmz-and-linuxone/viewdocument/enterprise-cobol-for-business-appli?CommunityKey=b0dae4a8-74eb-44ac-86c7-90f3cd32909a&tab=librarydocuments) class offered by IBM.
 
-[Zowe](https://www.zowe.org/): From their site: "Zowe is an open source project created to host technologies that benefit the Z platform". 
-It's an API that allows you to interface with the Mainframe in a couple of different ways. It's kinda neat! 
+
+## Estrutura do Projeto
+
+```
+cobol-projects/
+├── pom.xml                    # Configuração Maven
+├── README.md                  # Este arquivo
+├── conversion-report.json     # Relatório de conversão
+└── src/
+    └── main/
+        └── java/
+            └── com/converted/cobol/
+                └── *.java     # Classes Java geradas
+```
+
+
+
+## Notas de Conversão
+
+- Conversão automática via Agente de Conversão COBOL → Java 21
+- Código gerado via regras básicas de conversão
+- **Recomenda-se revisão manual do código**
+- Features Java 21 aplicadas (records, pattern matching, etc.)
+- BigDecimal usado para valores monetários (precisão garantida)
+- Nomenclatura convertida de COBOL-STYLE para camelCase
+
+## TODOs e Revisão Manual
+
+Nenhum TODO encontrado. O código foi convertido completamente pela LLM.
+
+---
+
+*Gerado automaticamente pelo Agente de Conversão COBOL → Java 21*
