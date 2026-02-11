@@ -1,25 +1,25 @@
 {
-  "repository_url": "https://github.com/Hugo-M-R/Cobol-Projects.git",
-  "repository_path": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects",
-  "output_path": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects",
+  "repository_url": "https://github.com/Hugo-M-R/Cobol-Projects",
+  "repository_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects",
+  "output_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects",
   "status": "parcial",
-  "started_at": "2026-01-29T12:36:03.339139",
-  "finished_at": "2026-01-29T12:39:04.573048",
-  "duration_seconds": 181.233909,
+  "started_at": "2026-02-11T09:02:30.065932",
+  "finished_at": "2026-02-11T09:09:18.573448",
+  "duration_seconds": 408.507516,
   "total_files_scanned": 47,
-  "total_files_converted": 46,
+  "total_files_converted": 44,
   "aggregated_metrics": {
     "total_lines_cobol": 12065,
     "total_lines_java": 0,
     "total_paragraphs": 391,
     "paragraphs_converted": 391,
-    "total_variables": 353,
-    "variables_converted": 353,
+    "total_variables": 2117,
+    "variables_converted": 2117,
     "total_commands": 0,
-    "commands_supported": 7953,
-    "commands_unsupported": 0,
-    "conversion_rate_percent": 100.0,
-    "todos_generated": 1,
+    "commands_supported": 2195,
+    "commands_unsupported": 306,
+    "conversion_rate_percent": 87.76,
+    "todos_generated": 337,
     "copybooks_found": 0,
     "copybooks_missing": 0,
     "external_calls": 0,
@@ -27,87 +27,138 @@
   },
   "file_reports": [
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1f.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
       "java_files": [
-        "Sort1f.java"
+        "Bds0704.java"
       ],
-      "status": "sucesso",
-      "conversion_time_seconds": 35.372,
+      "status": "parcial",
+      "conversion_time_seconds": 10.646,
       "metrics": {
-        "total_lines_cobol": 91,
+        "total_lines_cobol": 74,
         "total_lines_java": 0,
         "total_paragraphs": 2,
         "paragraphs_converted": 2,
-        "total_variables": 0,
-        "variables_converted": 0,
+        "total_variables": 11,
+        "variables_converted": 11,
         "total_commands": 0,
-        "commands_supported": 74,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
+        "commands_supported": 11,
+        "commands_unsupported": 3,
+        "conversion_rate_percent": 78.57,
+        "todos_generated": 4
       },
       "unconverted_items": [],
-      "todos": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-END-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5010-DisplayGadgetValues",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
       "warnings": [],
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB04.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB02.cbl",
       "java_files": [
-        "Sub04.java"
+        "Sub02.java"
       ],
-      "status": "sucesso",
-      "conversion_time_seconds": 38.034,
+      "status": "parcial",
+      "conversion_time_seconds": 11.095,
       "metrics": {
-        "total_lines_cobol": 10,
+        "total_lines_cobol": 40,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 0,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 1
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB02.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB01.cbl",
+      "java_files": [
+        "Sub01.java"
+      ],
+      "status": "falha",
+      "conversion_time_seconds": 13.09,
+      "metrics": {
+        "total_lines_cobol": 49,
         "total_lines_java": 0,
         "total_paragraphs": 0,
         "paragraphs_converted": 0,
-        "total_variables": 0,
-        "variables_converted": 0,
+        "total_variables": 5,
+        "variables_converted": 5,
         "total_commands": 0,
-        "commands_supported": 25,
+        "commands_supported": 0,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
-        "todos_generated": 0
+        "todos_generated": 1
       },
       "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB03.cbl",
-      "java_files": [
-        "Sub03.java"
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB01.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
       ],
-      "status": "sucesso",
-      "conversion_time_seconds": 41.805,
-      "metrics": {
-        "total_lines_cobol": 12,
-        "total_lines_java": 0,
-        "total_paragraphs": 0,
-        "paragraphs_converted": 0,
-        "total_variables": 0,
-        "variables_converted": 0,
-        "total_commands": 0,
-        "commands_supported": 36,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
       "warnings": [],
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB05.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB05.cbl",
       "java_files": [
         "Sub05.java"
       ],
       "status": "sucesso",
-      "conversion_time_seconds": 53.791,
+      "conversion_time_seconds": 27.475,
       "metrics": {
         "total_lines_cobol": 17,
         "total_lines_java": 0,
@@ -116,7 +167,7 @@
         "total_variables": 0,
         "variables_converted": 0,
         "total_commands": 0,
-        "commands_supported": 42,
+        "commands_supported": 27,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
         "todos_generated": 0
@@ -127,12 +178,12 @@
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0804.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0804.cbl",
       "java_files": [
         "Unknown.java"
       ],
       "status": "falha",
-      "conversion_time_seconds": 0.001,
+      "conversion_time_seconds": 0.01,
       "metrics": {
         "total_lines_cobol": 0,
         "total_lines_java": 0,
@@ -149,9 +200,9 @@
       "unconverted_items": [],
       "todos": [
         {
-          "file_path": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0804.cbl",
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0804.cbl",
           "line_number": 0,
-          "description": "TODO não especificado",
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
           "severity": "baixa",
           "cobol_source": null,
           "command_type": "general_review"
@@ -161,21 +212,21 @@
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0702.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB04.cbl",
       "java_files": [
-        "Bds0702.java"
+        "Sub04.java"
       ],
       "status": "sucesso",
-      "conversion_time_seconds": 55.244,
+      "conversion_time_seconds": 28.706,
       "metrics": {
-        "total_lines_cobol": 52,
+        "total_lines_cobol": 10,
         "total_lines_java": 0,
         "total_paragraphs": 0,
         "paragraphs_converted": 0,
-        "total_variables": 1,
-        "variables_converted": 1,
+        "total_variables": 0,
+        "variables_converted": 0,
         "total_commands": 0,
-        "commands_supported": 69,
+        "commands_supported": 3,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
         "todos_generated": 0
@@ -186,287 +237,12 @@
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
-      "java_files": [
-        "Sort1t.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 55.474,
-      "metrics": {
-        "total_lines_cobol": 81,
-        "total_lines_java": 0,
-        "total_paragraphs": 3,
-        "paragraphs_converted": 3,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 72,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB02.cbl",
-      "java_files": [
-        "Sub02.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 55.996,
-      "metrics": {
-        "total_lines_cobol": 40,
-        "total_lines_java": 0,
-        "total_paragraphs": 1,
-        "paragraphs_converted": 1,
-        "total_variables": 1,
-        "variables_converted": 1,
-        "total_commands": 0,
-        "commands_supported": 72,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
-      "java_files": [
-        "Favrpt.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 56.835,
-      "metrics": {
-        "total_lines_cobol": 87,
-        "total_lines_java": 0,
-        "total_paragraphs": 3,
-        "paragraphs_converted": 3,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 79,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS532.cbl",
-      "java_files": [
-        "Favrpt.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 57.178,
-      "metrics": {
-        "total_lines_cobol": 103,
-        "total_lines_java": 0,
-        "total_paragraphs": 4,
-        "paragraphs_converted": 4,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 111,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0704.cbl",
-      "java_files": [
-        "Bds0704.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 57.39,
-      "metrics": {
-        "total_lines_cobol": 74,
-        "total_lines_java": 0,
-        "total_paragraphs": 2,
-        "paragraphs_converted": 2,
-        "total_variables": 5,
-        "variables_converted": 5,
-        "total_commands": 0,
-        "commands_supported": 91,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\MAINPGM.cbl",
-      "java_files": [
-        "Main.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 57.803,
-      "metrics": {
-        "total_lines_cobol": 66,
-        "total_lines_java": 0,
-        "total_paragraphs": 1,
-        "paragraphs_converted": 1,
-        "total_variables": 1,
-        "variables_converted": 1,
-        "total_commands": 0,
-        "commands_supported": 92,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
-      "java_files": [
-        "Sort3f.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 66.231,
-      "metrics": {
-        "total_lines_cobol": 144,
-        "total_lines_java": 0,
-        "total_paragraphs": 7,
-        "paragraphs_converted": 7,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 142,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
-      "java_files": [
-        "Filecalc.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 69.827,
-      "metrics": {
-        "total_lines_cobol": 88,
-        "total_lines_java": 0,
-        "total_paragraphs": 2,
-        "paragraphs_converted": 2,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 115,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
-      "java_files": [
-        "Ws182.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 70.281,
-      "metrics": {
-        "total_lines_cobol": 379,
-        "total_lines_java": 0,
-        "total_paragraphs": 12,
-        "paragraphs_converted": 12,
-        "total_variables": 17,
-        "variables_converted": 17,
-        "total_commands": 0,
-        "commands_supported": 232,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
-      "java_files": [
-        "Clmrpt.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 70.563,
-      "metrics": {
-        "total_lines_cobol": 386,
-        "total_lines_java": 0,
-        "total_paragraphs": 15,
-        "paragraphs_converted": 15,
-        "total_variables": 16,
-        "variables_converted": 16,
-        "total_commands": 0,
-        "commands_supported": 227,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB01.cbl",
-      "java_files": [
-        "Sub01.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 71.262,
-      "metrics": {
-        "total_lines_cobol": 49,
-        "total_lines_java": 0,
-        "total_paragraphs": 0,
-        "paragraphs_converted": 0,
-        "total_variables": 1,
-        "variables_converted": 1,
-        "total_commands": 0,
-        "commands_supported": 93,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81C.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81C.cbl",
       "java_files": [
         "Favrfp.java"
       ],
       "status": "sucesso",
-      "conversion_time_seconds": 74.648,
+      "conversion_time_seconds": 31.748,
       "metrics": {
         "total_lines_cobol": 507,
         "total_lines_java": 0,
@@ -475,7 +251,7 @@
         "total_variables": 13,
         "variables_converted": 13,
         "total_commands": 0,
-        "commands_supported": 287,
+        "commands_supported": 19,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
         "todos_generated": 0
@@ -486,162 +262,102 @@
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort4f.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
       "java_files": [
-        "Sort4f.java"
+        "Bds1001.java"
       ],
-      "status": "sucesso",
-      "conversion_time_seconds": 74.718,
+      "status": "parcial",
+      "conversion_time_seconds": 4.657,
       "metrics": {
-        "total_lines_cobol": 186,
+        "total_lines_cobol": 155,
         "total_lines_java": 0,
-        "total_paragraphs": 11,
-        "paragraphs_converted": 11,
-        "total_variables": 2,
-        "variables_converted": 2,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 28,
+        "variables_converted": 28,
         "total_commands": 0,
-        "commands_supported": 97,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
+        "commands_supported": 32,
+        "commands_unsupported": 7,
+        "conversion_rate_percent": 82.05,
+        "todos_generated": 8
       },
       "unconverted_items": [],
-      "todos": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-BOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-SumSalesForState",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2200-SumSalesForBranch",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2300-SumSalespersonSales",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-EOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-Sales-File",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
       "warnings": [],
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
-      "java_files": [
-        "Table2a.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 78.641,
-      "metrics": {
-        "total_lines_cobol": 308,
-        "total_lines_java": 0,
-        "total_paragraphs": 12,
-        "paragraphs_converted": 12,
-        "total_variables": 4,
-        "variables_converted": 4,
-        "total_commands": 0,
-        "commands_supported": 189,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81E.cbl",
-      "java_files": [
-        "Favrfp.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 83.301,
-      "metrics": {
-        "total_lines_cobol": 709,
-        "total_lines_java": 0,
-        "total_paragraphs": 21,
-        "paragraphs_converted": 21,
-        "total_variables": 16,
-        "variables_converted": 16,
-        "total_commands": 0,
-        "commands_supported": 276,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
-      "java_files": [
-        "Favrpt.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 86.465,
-      "metrics": {
-        "total_lines_cobol": 259,
-        "total_lines_java": 0,
-        "total_paragraphs": 7,
-        "paragraphs_converted": 7,
-        "total_variables": 11,
-        "variables_converted": 11,
-        "total_commands": 0,
-        "commands_supported": 173,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
-      "java_files": [
-        "Ws172a.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 88.988,
-      "metrics": {
-        "total_lines_cobol": 415,
-        "total_lines_java": 0,
-        "total_paragraphs": 14,
-        "paragraphs_converted": 14,
-        "total_variables": 17,
-        "variables_converted": 17,
-        "total_commands": 0,
-        "commands_supported": 275,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
-      "java_files": [
-        "Favrpt.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 90.494,
-      "metrics": {
-        "total_lines_cobol": 317,
-        "total_lines_java": 0,
-        "total_paragraphs": 10,
-        "paragraphs_converted": 10,
-        "total_variables": 14,
-        "variables_converted": 14,
-        "total_commands": 0,
-        "commands_supported": 206,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS162E.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS162E.cbl",
       "java_files": [
         "Hospedit.java"
       ],
       "status": "sucesso",
-      "conversion_time_seconds": 96.37,
+      "conversion_time_seconds": 32.335,
       "metrics": {
         "total_lines_cobol": 695,
         "total_lines_java": 0,
@@ -650,7 +366,7 @@
         "total_variables": 20,
         "variables_converted": 20,
         "total_commands": 0,
-        "commands_supported": 335,
+        "commands_supported": 0,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
         "todos_generated": 0
@@ -661,412 +377,12 @@
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\EXE4.cbl",
-      "java_files": [
-        "Exe4.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 44.095,
-      "metrics": {
-        "total_lines_cobol": 133,
-        "total_lines_java": 0,
-        "total_paragraphs": 7,
-        "paragraphs_converted": 7,
-        "total_variables": 6,
-        "variables_converted": 6,
-        "total_commands": 0,
-        "commands_supported": 98,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
-      "java_files": [
-        "Table2.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 105.03,
-      "metrics": {
-        "total_lines_cobol": 542,
-        "total_lines_java": 0,
-        "total_paragraphs": 14,
-        "paragraphs_converted": 14,
-        "total_variables": 18,
-        "variables_converted": 18,
-        "total_commands": 0,
-        "commands_supported": 319,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0802.cbl",
-      "java_files": [
-        "Bds0802.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 67.965,
-      "metrics": {
-        "total_lines_cobol": 100,
-        "total_lines_java": 0,
-        "total_paragraphs": 1,
-        "paragraphs_converted": 1,
-        "total_variables": 5,
-        "variables_converted": 5,
-        "total_commands": 0,
-        "commands_supported": 116,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
-      "java_files": [
-        "Table1.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 106.898,
-      "metrics": {
-        "total_lines_cobol": 638,
-        "total_lines_java": 0,
-        "total_paragraphs": 19,
-        "paragraphs_converted": 19,
-        "total_variables": 19,
-        "variables_converted": 19,
-        "total_commands": 0,
-        "commands_supported": 429,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0801.cbl",
-      "java_files": [
-        "Bds0801.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 72.082,
-      "metrics": {
-        "total_lines_cobol": 81,
-        "total_lines_java": 0,
-        "total_paragraphs": 3,
-        "paragraphs_converted": 3,
-        "total_variables": 3,
-        "variables_converted": 3,
-        "total_commands": 0,
-        "commands_supported": 111,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
-      "java_files": [
-        "Bds0803.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 70.39,
-      "metrics": {
-        "total_lines_cobol": 101,
-        "total_lines_java": 0,
-        "total_paragraphs": 3,
-        "paragraphs_converted": 3,
-        "total_variables": 8,
-        "variables_converted": 8,
-        "total_commands": 0,
-        "commands_supported": 132,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
-      "java_files": [
-        "Favrpt.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 55.063,
-      "metrics": {
-        "total_lines_cobol": 100,
-        "total_lines_java": 0,
-        "total_paragraphs": 5,
-        "paragraphs_converted": 5,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 100,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
-      "java_files": [
-        "Bds1003.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 59.644,
-      "metrics": {
-        "total_lines_cobol": 167,
-        "total_lines_java": 0,
-        "total_paragraphs": 5,
-        "paragraphs_converted": 5,
-        "total_variables": 1,
-        "variables_converted": 1,
-        "total_commands": 0,
-        "commands_supported": 164,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS000C.cbl",
-      "java_files": [
-        "Ods000c.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 50.648,
-      "metrics": {
-        "total_lines_cobol": 77,
-        "total_lines_java": 0,
-        "total_paragraphs": 7,
-        "paragraphs_converted": 7,
-        "total_variables": 1,
-        "variables_converted": 1,
-        "total_commands": 0,
-        "commands_supported": 128,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
-      "java_files": [
-        "Sort2f.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 117.208,
-      "metrics": {
-        "total_lines_cobol": 141,
-        "total_lines_java": 0,
-        "total_paragraphs": 6,
-        "paragraphs_converted": 6,
-        "total_variables": 2,
-        "variables_converted": 2,
-        "total_commands": 0,
-        "commands_supported": 112,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1002.cbl",
-      "java_files": [
-        "Bds1002.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 64.423,
-      "metrics": {
-        "total_lines_cobol": 117,
-        "total_lines_java": 0,
-        "total_paragraphs": 4,
-        "paragraphs_converted": 4,
-        "total_variables": 9,
-        "variables_converted": 9,
-        "total_commands": 0,
-        "commands_supported": 113,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
-      "java_files": [
-        "Table3.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 121.846,
-      "metrics": {
-        "total_lines_cobol": 334,
-        "total_lines_java": 0,
-        "total_paragraphs": 1,
-        "paragraphs_converted": 1,
-        "total_variables": 18,
-        "variables_converted": 18,
-        "total_commands": 0,
-        "commands_supported": 228,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
-      "java_files": [
-        "Tablena.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 124.729,
-      "metrics": {
-        "total_lines_cobol": 1235,
-        "total_lines_java": 0,
-        "total_paragraphs": 33,
-        "paragraphs_converted": 33,
-        "total_variables": 19,
-        "variables_converted": 19,
-        "total_commands": 0,
-        "commands_supported": 445,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1001.cbl",
-      "java_files": [
-        "Bds1001.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 78.039,
-      "metrics": {
-        "total_lines_cobol": 155,
-        "total_lines_java": 0,
-        "total_paragraphs": 3,
-        "paragraphs_converted": 3,
-        "total_variables": 14,
-        "variables_converted": 14,
-        "total_commands": 0,
-        "commands_supported": 173,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
-      "java_files": [
-        "Bds1004.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 83.661,
-      "metrics": {
-        "total_lines_cobol": 195,
-        "total_lines_java": 0,
-        "total_paragraphs": 11,
-        "paragraphs_converted": 11,
-        "total_variables": 3,
-        "variables_converted": 3,
-        "total_commands": 0,
-        "commands_supported": 152,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
-      "java_files": [
-        "Tablewa.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 139.967,
-      "metrics": {
-        "total_lines_cobol": 1189,
-        "total_lines_java": 0,
-        "total_paragraphs": 32,
-        "paragraphs_converted": 32,
-        "total_variables": 19,
-        "variables_converted": 19,
-        "total_commands": 0,
-        "commands_supported": 447,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS193.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS193.cbl",
       "java_files": [
         "Clmrpt.java"
       ],
       "status": "sucesso",
-      "conversion_time_seconds": 145.444,
+      "conversion_time_seconds": 33.354,
       "metrics": {
         "total_lines_cobol": 386,
         "total_lines_java": 0,
@@ -1075,7 +391,7 @@
         "total_variables": 16,
         "variables_converted": 16,
         "total_commands": 0,
-        "commands_supported": 236,
+        "commands_supported": 13,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
         "todos_generated": 0
@@ -1086,112 +402,112 @@
       "dependencies": []
     },
     {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
-      "java_files": [
-        "Ods0001.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 88.357,
-      "metrics": {
-        "total_lines_cobol": 127,
-        "total_lines_java": 0,
-        "total_paragraphs": 8,
-        "paragraphs_converted": 8,
-        "total_variables": 1,
-        "variables_converted": 1,
-        "total_commands": 0,
-        "commands_supported": 173,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
-      "java_files": [
-        "Ods0106.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 80.303,
-      "metrics": {
-        "total_lines_cobol": 190,
-        "total_lines_java": 0,
-        "total_paragraphs": 6,
-        "paragraphs_converted": 6,
-        "total_variables": 9,
-        "variables_converted": 9,
-        "total_commands": 0,
-        "commands_supported": 194,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
-      "java_files": [
-        "Cbl0106.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 95.513,
-      "metrics": {
-        "total_lines_cobol": 192,
-        "total_lines_java": 0,
-        "total_paragraphs": 14,
-        "paragraphs_converted": 14,
-        "total_variables": 9,
-        "variables_converted": 9,
-        "total_commands": 0,
-        "commands_supported": 230,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
-      "java_files": [
-        "Prtrpt1.java"
-      ],
-      "status": "sucesso",
-      "conversion_time_seconds": 82.53,
-      "metrics": {
-        "total_lines_cobol": 165,
-        "total_lines_java": 0,
-        "total_paragraphs": 7,
-        "paragraphs_converted": 7,
-        "total_variables": 9,
-        "variables_converted": 9,
-        "total_commands": 0,
-        "commands_supported": 105,
-        "commands_unsupported": 0,
-        "conversion_rate_percent": 100.0,
-        "todos_generated": 0
-      },
-      "unconverted_items": [],
-      "todos": [],
-      "warnings": [],
-      "dependencies": []
-    },
-    {
-      "cobol_file": "C:\\Users\\Hugo\\Desktop\\ProjectGit\\cobolconversor\\agente-conversao-cobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81D.cbl",
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81E.cbl",
       "java_files": [
         "Favrfp.java"
       ],
       "status": "sucesso",
-      "conversion_time_seconds": 180.848,
+      "conversion_time_seconds": 33.438,
+      "metrics": {
+        "total_lines_cobol": 709,
+        "total_lines_java": 0,
+        "total_paragraphs": 21,
+        "paragraphs_converted": 21,
+        "total_variables": 16,
+        "variables_converted": 16,
+        "total_commands": 0,
+        "commands_supported": 49,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0702.cbl",
+      "java_files": [
+        "Bds0702.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 34.157,
+      "metrics": {
+        "total_lines_cobol": 52,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 3,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort4f.cbl",
+      "java_files": [
+        "Sort4f.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 38.722,
+      "metrics": {
+        "total_lines_cobol": 186,
+        "total_lines_java": 0,
+        "total_paragraphs": 11,
+        "paragraphs_converted": 11,
+        "total_variables": 2,
+        "variables_converted": 2,
+        "total_commands": 0,
+        "commands_supported": 28,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0801.cbl",
+      "java_files": [
+        "Bds0801.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 29.692,
+      "metrics": {
+        "total_lines_cobol": 81,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 3,
+        "variables_converted": 3,
+        "total_commands": 0,
+        "commands_supported": 21,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS81D.cbl",
+      "java_files": [
+        "Favrfp.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 42.65,
       "metrics": {
         "total_lines_cobol": 625,
         "total_lines_java": 0,
@@ -1200,13 +516,3415 @@
         "total_variables": 13,
         "variables_converted": 13,
         "total_commands": 0,
-        "commands_supported": 338,
+        "commands_supported": 10,
         "commands_unsupported": 0,
         "conversion_rate_percent": 100.0,
         "todos_generated": 0
       },
       "unconverted_items": [],
       "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0802.cbl",
+      "java_files": [
+        "Bds0802.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 33.475,
+      "metrics": {
+        "total_lines_cobol": 100,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 14,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+      "java_files": [
+        "Ws182.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 49.583,
+      "metrics": {
+        "total_lines_cobol": 379,
+        "total_lines_java": 0,
+        "total_paragraphs": 12,
+        "paragraphs_converted": 12,
+        "total_variables": 121,
+        "variables_converted": 121,
+        "total_commands": 0,
+        "commands_supported": 98,
+        "commands_unsupported": 17,
+        "conversion_rate_percent": 85.22,
+        "todos_generated": 18
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Main-Break",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2110-Print-Main-Footer",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2120-Setup-CB-Fields",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2900-Detail-Line",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2910-Print-Detail-Line",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-ACCTREC",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6100-Write-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6101-Setup-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6110-Write-R1-Page-Header",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Remember to double-check this number",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6120-Write-R1-Detail",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6130-Write-R1-Footer",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Remember to double-check this number",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6140-Display-EOJ-Messages",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS182.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1f.cbl",
+      "java_files": [
+        "Sort1f.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 52.419,
+      "metrics": {
+        "total_lines_cobol": 91,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 4,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\MAINPGM.cbl",
+      "java_files": [
+        "Main.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 58.294,
+      "metrics": {
+        "total_lines_cobol": 66,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 4,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB03.cbl",
+      "java_files": [
+        "Sub03.java"
+      ],
+      "status": "falha",
+      "conversion_time_seconds": 60.4,
+      "metrics": {
+        "total_lines_cobol": 12,
+        "total_lines_java": 0,
+        "total_paragraphs": 0,
+        "paragraphs_converted": 0,
+        "total_variables": 0,
+        "variables_converted": 0,
+        "total_commands": 0,
+        "commands_supported": 0,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 1
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\SUB03.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\EXE4.cbl",
+      "java_files": [
+        "Exe4.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 28.029,
+      "metrics": {
+        "total_lines_cobol": 133,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 6,
+        "variables_converted": 6,
+        "total_commands": 0,
+        "commands_supported": 13,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+      "java_files": [
+        "Table3.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 63.735,
+      "metrics": {
+        "total_lines_cobol": 334,
+        "total_lines_java": 0,
+        "total_paragraphs": 1,
+        "paragraphs_converted": 1,
+        "total_variables": 190,
+        "variables_converted": 190,
+        "total_commands": 0,
+        "commands_supported": 14,
+        "commands_unsupported": 5,
+        "conversion_rate_percent": 73.68,
+        "todos_generated": 6
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-Other-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Now, let's play with SEARCHing Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE3.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+      "java_files": [
+        "Table1.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 64.531,
+      "metrics": {
+        "total_lines_cobol": 638,
+        "total_lines_java": 0,
+        "total_paragraphs": 19,
+        "paragraphs_converted": 19,
+        "total_variables": 138,
+        "variables_converted": 138,
+        "total_commands": 0,
+        "commands_supported": 237,
+        "commands_unsupported": 7,
+        "conversion_rate_percent": 97.13,
+        "todos_generated": 8
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1010-Load-Type-Table",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1015-Load-Type",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1099-Verify-Type-Table",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-Other-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE1.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1002.cbl",
+      "java_files": [
+        "Bds1002.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 37.748,
+      "metrics": {
+        "total_lines_cobol": 117,
+        "total_lines_java": 0,
+        "total_paragraphs": 4,
+        "paragraphs_converted": 4,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 14,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+      "java_files": [
+        "Ods0106.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 33.979,
+      "metrics": {
+        "total_lines_cobol": 190,
+        "total_lines_java": 0,
+        "total_paragraphs": 6,
+        "paragraphs_converted": 6,
+        "total_variables": 60,
+        "variables_converted": 60,
+        "total_commands": 0,
+        "commands_supported": 49,
+        "commands_unsupported": 9,
+        "conversion_rate_percent": 84.48,
+        "todos_generated": 10
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-BOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-PROCESS",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2210-IS-STATE-VIRGINIA",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2220-IS-OVERLIMIT",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-EOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-READ-RECORD",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-WRITE-RECORD",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6010-WRITE-HEADERS",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6020-WRITE-OVERLIMIT",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0106.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS000C.cbl",
+      "java_files": [
+        "Ods000c.java"
+      ],
+      "status": "sucesso",
+      "conversion_time_seconds": 35.739,
+      "metrics": {
+        "total_lines_cobol": 77,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 0,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 0
+      },
+      "unconverted_items": [],
+      "todos": [],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+      "java_files": [
+        "Bds1003.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 48.466,
+      "metrics": {
+        "total_lines_cobol": 167,
+        "total_lines_java": 0,
+        "total_paragraphs": 5,
+        "paragraphs_converted": 5,
+        "total_variables": 7,
+        "variables_converted": 7,
+        "total_commands": 0,
+        "commands_supported": 48,
+        "commands_unsupported": 9,
+        "conversion_rate_percent": 84.21,
+        "todos_generated": 10
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-BOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-CopyToNewMaster",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2200-TryToApplyToMaster",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2300-TryToInsert",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-EOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-ReadTransFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5100-ReadMasterFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-Write-NewStockRec",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1003.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS532.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 80.474,
+      "metrics": {
+        "total_lines_cobol": 103,
+        "total_lines_java": 0,
+        "total_paragraphs": 4,
+        "paragraphs_converted": 4,
+        "total_variables": 16,
+        "variables_converted": 16,
+        "total_commands": 0,
+        "commands_supported": 20,
+        "commands_unsupported": 0,
+        "conversion_rate_percent": 100.0,
+        "todos_generated": 1
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS532.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 85.481,
+      "metrics": {
+        "total_lines_cobol": 87,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 13,
+        "variables_converted": 13,
+        "total_commands": 0,
+        "commands_supported": 15,
+        "commands_unsupported": 5,
+        "conversion_rate_percent": 75.0,
+        "todos_generated": 6
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2010-Move-Favin-Values",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-FAVIN",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+      "java_files": [
+        "Table2a.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 88.636,
+      "metrics": {
+        "total_lines_cobol": 308,
+        "total_lines_java": 0,
+        "total_paragraphs": 12,
+        "paragraphs_converted": 12,
+        "total_variables": 79,
+        "variables_converted": 79,
+        "total_commands": 0,
+        "commands_supported": 52,
+        "commands_unsupported": 15,
+        "conversion_rate_percent": 77.61,
+        "todos_generated": 16
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-Other-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* The 3D table represents a company with 5 Divisions and * within those are 5 Regions with data for each region",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* The table is setup \"like\" a load where the first 4 values * would be loaded from a file",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* * Step 1: Sum the 4 numbers from each region and put that total * in spot 5",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "Note: must make sure spot 5 is ZEROES",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* 12 WS-Region-Total PIC 9(8) VALUE 0",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* 12 WS-Division-Total PIC 9(8) VALUE 0",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* 12 WS-Company-Total PIC 9(8) VALUE 0",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Okay, Calculating is fine",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Now, can we calculate and print subtotals in one go",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Show me the numbers for each region for the 4th term",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* The table is already loaded to I just need to get the right * location",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2A.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+      "java_files": [
+        "Bds0803.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 92.794,
+      "metrics": {
+        "total_lines_cobol": 101,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 21,
+        "variables_converted": 21,
+        "total_commands": 0,
+        "commands_supported": 24,
+        "commands_unsupported": 6,
+        "conversion_rate_percent": 80.0,
+        "todos_generated": 7
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-BOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-EOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-Member-File",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6010-PrintPageHeadings",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6020-Print-Report-Body",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS0803.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+      "java_files": [
+        "Ods0001.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 71.602,
+      "metrics": {
+        "total_lines_cobol": 127,
+        "total_lines_java": 0,
+        "total_paragraphs": 8,
+        "paragraphs_converted": 8,
+        "total_variables": 1,
+        "variables_converted": 1,
+        "total_commands": 0,
+        "commands_supported": 30,
+        "commands_unsupported": 4,
+        "conversion_rate_percent": 88.24,
+        "todos_generated": 5
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Move-Fields",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\ODS0001.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 73.886,
+      "metrics": {
+        "total_lines_cobol": 100,
+        "total_lines_java": 0,
+        "total_paragraphs": 5,
+        "paragraphs_converted": 5,
+        "total_variables": 9,
+        "variables_converted": 9,
+        "total_commands": 0,
+        "commands_supported": 17,
+        "commands_unsupported": 3,
+        "conversion_rate_percent": 85.0,
+        "todos_generated": 4
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5010-Move-Favin-Values",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\FAVRPT.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 113.928,
+      "metrics": {
+        "total_lines_cobol": 317,
+        "total_lines_java": 0,
+        "total_paragraphs": 10,
+        "paragraphs_converted": 10,
+        "total_variables": 117,
+        "variables_converted": 117,
+        "total_commands": 0,
+        "commands_supported": 70,
+        "commands_unsupported": 13,
+        "conversion_rate_percent": 84.34,
+        "todos_generated": 14
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1010-Initalize-Counters",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2010-Move-Favin-Values",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2020-Check-High-Low-Sales",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5100-Read-FAVIN",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6100-Write-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6101-Setup-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6110-Write-R1-Page-Header",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6120-Write-R1-Detail",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6130-Write-R1-Footer",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6140-Display-EOJ-Messages",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS72O.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+      "java_files": [
+        "Clmrpt.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 119.629,
+      "metrics": {
+        "total_lines_cobol": 386,
+        "total_lines_java": 0,
+        "total_paragraphs": 15,
+        "paragraphs_converted": 15,
+        "total_variables": 133,
+        "variables_converted": 133,
+        "total_commands": 0,
+        "commands_supported": 109,
+        "commands_unsupported": 16,
+        "conversion_rate_percent": 87.2,
+        "todos_generated": 17
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Process-Claims",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2110-Determine-Claim-Payment",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2111-Check-Benefit-Date",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2112-Check-Deductible",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "002",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2120-Move-Fixed-Fields",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5100-Read-INSClaim",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6100-Write-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6101-Setup-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6110-Write-R1-Page-Header",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6120-Write-R1-Detail",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6130-Write-R1-Footer",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6140-Display-EOJ-Messages",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS120.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+      "java_files": [
+        "Filecalc.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 121.152,
+      "metrics": {
+        "total_lines_cobol": 88,
+        "total_lines_java": 0,
+        "total_paragraphs": 2,
+        "paragraphs_converted": 2,
+        "total_variables": 12,
+        "variables_converted": 12,
+        "total_commands": 0,
+        "commands_supported": 35,
+        "commands_unsupported": 11,
+        "conversion_rate_percent": 76.09,
+        "todos_generated": 12
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "000-Housekeeping",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "Read",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "100-Main",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "300-Open-Files",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "400-Read-INVALS",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "501-ADD",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "502-SUBTRACT",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "503-MULTIPLY",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "504-DIVIDE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "505-SQRT",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "900-CLOSE-FILES",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS64.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+      "java_files": [
+        "Sort2f.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 123.651,
+      "metrics": {
+        "total_lines_cobol": 141,
+        "total_lines_java": 0,
+        "total_paragraphs": 6,
+        "paragraphs_converted": 6,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 29,
+        "commands_unsupported": 10,
+        "conversion_rate_percent": 74.36,
+        "todos_generated": 11
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "SORT SORTFile ON ASCENDING KEY SORTFILE-Cust-City INPUT PROCEDURE 2100-Input-Procedure GIVING OUTFILE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Input-Procedure",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Whatever processing that needs to place before the * record goes to be sorted takes place in this * paragraph",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2110-Process-INFile-Record",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-INFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "8000-Release-SortFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "RELEASE SORTFile-Customer-Record",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort2f.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+      "java_files": [
+        "Sort3f.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 129.484,
+      "metrics": {
+        "total_lines_cobol": 144,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 5,
+        "variables_converted": 5,
+        "total_commands": 0,
+        "commands_supported": 33,
+        "commands_unsupported": 9,
+        "conversion_rate_percent": 78.57,
+        "todos_generated": 10
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "SORT SORTFile ON ASCENDING KEY SORTFile-Cust-State USING INFile OUTPUT PROCEDURE 2200-Output-Procedure",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2200-Output-Procedure",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Whatever processing that needs to place after the * record comes back from being sorted takes place * in this paragraph",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2210-Process-OUTFile-Record",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-Write-OutFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "8000-Return-SortFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort3f.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+      "java_files": [
+        "Table2.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 137.651,
+      "metrics": {
+        "total_lines_cobol": 542,
+        "total_lines_java": 0,
+        "total_paragraphs": 14,
+        "paragraphs_converted": 14,
+        "total_variables": 190,
+        "variables_converted": 190,
+        "total_commands": 0,
+        "commands_supported": 100,
+        "commands_unsupported": 15,
+        "conversion_rate_percent": 86.96,
+        "todos_generated": 16
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-Other-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* The 3D table represents a company with 5 Divisions and * within those are 5 Regions with data for each region",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* The table is setup \"like\" a load where the first 4 values * would be loaded from a file",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* * Step 1: Sum the 4 numbers from each region and put that total * in spot 5",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "Note: must make sure spot 5 is ZEROES",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* 12 WS-Region-Total PIC 9(8) VALUE 0",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* 12 WS-Division-Total PIC 9(8) VALUE 0",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* 12 WS-Company-Total PIC 9(8) VALUE 0",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Okay, Calculating is fine",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Now, can we calculate and print subtotals in one go",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Show me the numbers for each region for the 4th term",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* The table is already loaded to I just need to get the right * location",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLE2.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+      "java_files": [
+        "Prtrpt1.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 105.768,
+      "metrics": {
+        "total_lines_cobol": 165,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 26,
+        "variables_converted": 26,
+        "total_commands": 0,
+        "commands_supported": 36,
+        "commands_unsupported": 7,
+        "conversion_rate_percent": 83.72,
+        "todos_generated": 8
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1020-Open-Member-File",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-Member-File",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6100-Print-Page-Headings",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6200-Print-Report-Body",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "9000-Abnormal-End",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Zowe\\Simple_Report\\COBOL\\prtrpt1.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+      "java_files": [
+        "Ws172a.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 170.995,
+      "metrics": {
+        "total_lines_cobol": 415,
+        "total_lines_java": 0,
+        "total_paragraphs": 14,
+        "paragraphs_converted": 14,
+        "total_variables": 96,
+        "variables_converted": 96,
+        "total_commands": 0,
+        "commands_supported": 116,
+        "commands_unsupported": 17,
+        "conversion_rate_percent": 87.22,
+        "todos_generated": 18
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Process-STCOURS-Records",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2110-Print-Stdt-Detail-Report",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2120-Calculate-Grades",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2110-Print-Stdt-Total-Report",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-Read-STCOURS",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6100-Write-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6101-Setup-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6110-Write-R1-Page-Header",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Remember to double-check this number",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6120-Write-R1-Detail",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6130-Write-R1-Footer",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Remember to double-check this number",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6140-Display-EOJ-Messages",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6200-Write-ERRFILE",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS172A.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+      "java_files": [
+        "Favrpt.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 172.592,
+      "metrics": {
+        "total_lines_cobol": 259,
+        "total_lines_java": 0,
+        "total_paragraphs": 7,
+        "paragraphs_converted": 7,
+        "total_variables": 100,
+        "variables_converted": 100,
+        "total_commands": 0,
+        "commands_supported": 46,
+        "commands_unsupported": 10,
+        "conversion_rate_percent": 82.14,
+        "todos_generated": 11
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2010-Move-Favin-Values",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5100-Read-FAVIN",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6100-Write-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6101-Setup-R1",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6110-Write-R1-Page-Header",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6120-Write-R1-Detail",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6130-Write-R1-Footer",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\WS63A.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+      "java_files": [
+        "Sort1t.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 172.429,
+      "metrics": {
+        "total_lines_cobol": 81,
+        "total_lines_java": 0,
+        "total_paragraphs": 3,
+        "paragraphs_converted": 3,
+        "total_variables": 8,
+        "variables_converted": 8,
+        "total_commands": 0,
+        "commands_supported": 11,
+        "commands_unsupported": 8,
+        "conversion_rate_percent": 57.89,
+        "todos_generated": 9
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-WS-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2300-Do-Some-Searching-All",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "SORT WS-State-Table ASCENDING WS-State-Abbrev-Name",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "J",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Internal-Sort\\cbl\\sort1t.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+      "java_files": [
+        "Bds1004.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 156.496,
+      "metrics": {
+        "total_lines_cobol": 195,
+        "total_lines_java": 0,
+        "total_paragraphs": 11,
+        "paragraphs_converted": 11,
+        "total_variables": 11,
+        "variables_converted": 11,
+        "total_commands": 0,
+        "commands_supported": 53,
+        "commands_unsupported": 12,
+        "conversion_rate_percent": 81.54,
+        "todos_generated": 13
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-BOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2010-ChooseNextKey",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2020-SetInitialStatus",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-ProcessOneTransaction",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2110-ApplyInsertion",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2120-ApplyPriceChange",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2130-ApplyDeletion",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-EOJ",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5000-ReadTransFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "5100-ReadMasterFile",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "6000-Write-NewStockRec",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\BDS1004.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+      "java_files": [
+        "Cbl0106.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 187.103,
+      "metrics": {
+        "total_lines_cobol": 192,
+        "total_lines_java": 0,
+        "total_paragraphs": 14,
+        "paragraphs_converted": 14,
+        "total_variables": 60,
+        "variables_converted": 60,
+        "total_commands": 0,
+        "commands_supported": 49,
+        "commands_unsupported": 8,
+        "conversion_rate_percent": 85.96,
+        "todos_generated": 9
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "*",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\Normal\\cbl\\CBL0106.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+      "java_files": [
+        "Tablena.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 298.961,
+      "metrics": {
+        "total_lines_cobol": 1235,
+        "total_lines_java": 0,
+        "total_paragraphs": 33,
+        "paragraphs_converted": 33,
+        "total_variables": 272,
+        "variables_converted": 272,
+        "total_commands": 0,
+        "commands_supported": 335,
+        "commands_unsupported": 40,
+        "conversion_rate_percent": 89.33,
+        "todos_generated": 41
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-WS-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* otherwise 2900- doesn't do anything",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Do-Some-Calculating",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the 1D Number table, find the MAX value",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Since it is a known number of elements, this will work",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Need to setup a Hold variable and compare instead",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the 1D Number table, SUM the values",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Since it is a known number of elements, this will work",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the 1D Number table, find the AVG",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Since it is a known number of elements, this will work",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* This is the Student-Course-Grade table",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Print a line showing the student name, then follow that with * a list of the courses and grades",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* On to 3D tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "This is \"Company Data\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* It breaks down into: * Division: * Region: * 4 Quarterly numbers for each Region",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* * Calculate for Region Total * Division Total and * Company Total",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* * Calculating for Company first: * (ALL) is not available for this so have to walk the table",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Okay, Calculating is fine",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Calculate and print subtotals in one go",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Show me the numbers for each region just for the 4th quarter",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Report the Average for each region and division",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2200-Do-Some-Searching",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "no searching",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Find EVERYBODY who's studied BIOL ogy * Use a REF-MOD to filter out all the classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Note the difference between this search and the next",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* This one will only show LISA one time even though she * has taken two BIOL classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\" END-SEARCH",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Find EVERYBODY who's studied BIOL ogy * Use a REF-MOD to filter out all the classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* This one will show LISA twice because she has * taken two BIOL classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\" END-SEARCH END-PERFORM",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\" END-SEARCH",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2300-Do-Some-Searching-All",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2900-Display-The-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Simple Table with Alphanumeric data",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Simple Table with Numbers",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLENA.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
+      "warnings": [],
+      "dependencies": []
+    },
+    {
+      "cobol_file": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+      "java_files": [
+        "Tablewa.java"
+      ],
+      "status": "parcial",
+      "conversion_time_seconds": 407.787,
+      "metrics": {
+        "total_lines_cobol": 1189,
+        "total_lines_java": 0,
+        "total_paragraphs": 32,
+        "paragraphs_converted": 32,
+        "total_variables": 272,
+        "variables_converted": 272,
+        "total_commands": 0,
+        "commands_supported": 304,
+        "commands_unsupported": 40,
+        "conversion_rate_percent": 88.37,
+        "todos_generated": 41
+      },
+      "unconverted_items": [],
+      "todos": [
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1000-Begin-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "1100-Load-WS-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2000-Process",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* otherwise 2900- doesn't do anything",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2100-Do-Some-Calculating",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the 1D Number table, find the MAX value",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Since it is a known number of elements, this will work",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the 1D Number table, SUM the values",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Since it is a known number of elements, this will work",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the ALL subscript",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the 1D Number table, find the AVG",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Since it is a known number of elements, this will work",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Use the ALL subscript",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* This is the Student-Course-Grade table",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Print a line showing the student name, then follow that with * a list of the courses and grades",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* On to 3D tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "This is \"Company Data\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* It breaks down into: * Division: * Region: * 4 Quarterly numbers for each Region",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* * Calculate for Region Total * Division Total and * Company Total",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Okay, Calculating is fine",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Calculate and print subtotals in one go",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Show me the numbers for each region just for the 4th quarter",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Report the Average for each region and division",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2200-Do-Some-Searching",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "no searching",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Find EVERYBODY who's studied BIOL ogy * Use a REF-MOD to filter out all the classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Note the difference between this search and the next",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* This one will only show LISA one time even though she * has taken two BIOL classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\" END-SEARCH",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Find EVERYBODY who's studied BIOL ogy * Use a REF-MOD to filter out all the classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* This one will show LISA twice because she has * taken two BIOL classes",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\" END-SEARCH END-PERFORM",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\" END-SEARCH",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2300-Do-Some-Searching-All",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "2900-Display-The-Tables",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "\"",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Simple Table with Alphanumeric data",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "* Simple Table with Numbers",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Comando não suportado",
+          "severity": "baixa",
+          "cobol_source": "3000-End-Job",
+          "command_type": "unknown"
+        },
+        {
+          "file_path": "C:\\Users\\junin\\Desktop\\AgenteCobol\\repositorios\\Cobol-Projects\\Mainframe\\ZOS\\ECBAP\\cbl\\TABLEWA.cbl",
+          "line_number": 0,
+          "description": "Código convertido via regras básicas. Requer revisão manual completa.",
+          "severity": "baixa",
+          "cobol_source": null,
+          "command_type": "general_review"
+        }
+      ],
       "warnings": [],
       "dependencies": []
     }

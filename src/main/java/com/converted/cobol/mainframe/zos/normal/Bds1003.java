@@ -1,322 +1,305 @@
 package com.converted.cobol.mainframe.zos.normal;
 
-import java.io.*;
-import java.math.BigDecimal;
-import java.math.RoundingMode;
-import java.util.Objects;
+import java.io.BufferedReader;
+import java.io.BufferedWriter;
+import java.io.FileReader;
+import java.io.FileWriter;
+import java.io.IOException;
 
 /**
- * Converted from: BDS1003
- * Applies transactions to a master file to create a new master file.
- * Assumption: Insert not followed by updates to inserted record.
- *             Multiple updates per master record permitted.
+ * Classe convertida do programa COBOL: BDS1003
+ * 
+ * Arquivo original: BDS1003.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Bds1003 {
 
-    // --- File Paths (from ASSIGN TO clauses) ---
-    // Using commented-out paths as placeholders
-    private static final String MASTER_STOCK_FILE_PATH = "c10-3master.dat.txt";
-    private static final String NEW_STOCK_FILE_PATH = "c10-bdsnewmast.dat.txt";
-    private static final String TRANSACTION_FILE_PATH = "c10-3trans.dat.txt";
+    // ========== Campos ==========
 
-    // --- File Record Structures ---
+    /** Origem COBOL: ErrorMessage */
+    private Object errormessage;
+    /** Origem COBOL: PrnGadgetId
+    PIC: 9(6) */
+    private int prngadgetid;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: XXX */
+    private String filler1291;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(45) */
+    private String filler1292;
+    /** Origem COBOL: InsertError */
+    private Object inserterror;
+    /** Origem COBOL: DeleteError */
+    private Object deleteerror;
+    /** Origem COBOL: PriceUpdateError */
+    private Object priceupdateerror;
+
+    // ========== Construtor ==========
+
+    public Bds1003() {
+        // Inicialização padrão
+    }
+
+    // ========== Métodos ==========
 
     /**
-     * Represents the MasterStockRec layout from FD MasterStockFile.
+     * Origem COBOL: GOBACK
      */
-    static class MasterStockRec {
-        long gadgetIdMf;
-        String gadgetNameMf;
-        int qtyInStockMf;
-        BigDecimal priceMf;
-
-        public static MasterStockRec fromString(String line) {
-            MasterStockRec rec = new MasterStockRec();
-            rec.gadgetIdMf = Long.parseLong(line.substring(0, 6));
-            rec.gadgetNameMf = line.substring(6, 36).trim();
-            rec.qtyInStockMf = Integer.parseInt(line.substring(36, 40));
-            rec.priceMf = new BigDecimal(line.substring(40, 46)).divide(new BigDecimal("100"));
-            return rec;
+    public void goback() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 1000-BOJ
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // OPEN INPUT MasterStockFile
+        try {
+            masterstockfileReader = new BufferedReader(new FileReader("masterstockfile.txt"));
+            masterstockfileStatus = "00";
+        } catch (IOException e) {
+            masterstockfileStatus = "35"; // Arquivo não encontrado
+            throw new RuntimeException("Erro ao abrir arquivo: " + e.getMessage());
         }
     }
 
     /**
-     * Represents the NewStockRec layout from FD NewStockFile.
+     * Origem COBOL: TransactionFile
      */
-    static class NewStockRec {
-        long gadgetIdNsf;
-        String gadgetNameNsf;
-        int qtyInStockNsf;
-        BigDecimal priceNsf;
+    public void transactionfile() {
+        // OPEN OUTPUT NewStockFile
+        try {
+            newstockfileWriter = new BufferedWriter(new FileWriter("newstockfile.txt"));
+            newstockfileStatus = "00";
+        } catch (IOException e) {
+            newstockfileStatus = "35";
+            throw new RuntimeException("Erro ao criar arquivo: " + e.getMessage());
+        }
+                var5100Readmasterfile();
+                var5000Readtransfile();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2000-Process
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                until();
+                switch (true) {
+                case GadgetId-TF > GadgetId-MF:
+                var2100Copytonewmaster();
+                case GadgetId-TF = GadgetId-MF:
+                var2200Trytoapplytomaster();
+                case GadgetId-TF < GadgetId-MF:
+                var2300Trytoinsert();
+    }
 
-        public String toFileString() {
-            String gadgetIdStr = String.format("%06d", gadgetIdNsf);
-            String gadgetNameStr = String.format("%-30s", gadgetNameNsf);
-            String qtyInStockStr = String.format("%04d", qtyInStockNsf);
-            String priceStr = String.format("%06d", priceNsf.multiply(new BigDecimal("100")).setScale(0, RoundingMode.HALF_UP).longValue());
-            return gadgetIdStr + gadgetNameStr + qtyInStockStr + priceStr;
+    /**
+     * Origem COBOL: END-PERFORM
+     */
+    public void endPerform() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2100-CopyToNewMaster
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                newstockrec = masterstockrec;
+                var6000WriteNewstockrec();
+                var5100Readmasterfile();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2200-TryToApplyToMaster
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                switch (true) {
+                case UpdatePrice:
+                priceMf = pricePcr;
+                case Deletion:
+                var5100Readmasterfile();
+                case Insertion:
+                inserterror = true;
+                System.out.println(errormessage);
+                }
+                var5000Readtransfile();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2300-TryToInsert
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (insertion) {
+                gadgetidNsf = gadgetidTf;
+                gadgetnameNsf = gadgetnameIr;
+                qtyinstockNsf = qtyinstockIr;
+                priceNsf = priceIr;
+                var6000WriteNewstockrec();
+                } else {
+                if (updateprice) {
+                priceupdateerror = true;
+                }
+                if (deletion) {
+                deleteerror = true;
+                }
+                System.out.println(errormessage);
+                }
+                var5000Readtransfile();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 3000-EOJ
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // CLOSE MasterStockFile
+        try {
+            if (masterstockfileReader != null) { masterstockfileReader.close(); masterstockfileReader = null; }
+            if (masterstockfileWriter != null) { masterstockfileWriter.close(); masterstockfileWriter = null; }
+            masterstockfileStatus = "00";
+        } catch (IOException e) {
+            masterstockfileStatus = "30";
+        }
+        // CLOSE TransactionFile
+        try {
+            if (transactionfileReader != null) { transactionfileReader.close(); transactionfileReader = null; }
+            if (transactionfileWriter != null) { transactionfileWriter.close(); transactionfileWriter = null; }
+            transactionfileStatus = "00";
+        } catch (IOException e) {
+            transactionfileStatus = "30";
         }
     }
 
     /**
-     * Represents the various TransactionRec layouts from FD TransactionFile.
+     * Origem COBOL: NewStockFile
      */
-    static class TransactionRec {
-        int typeCodeTf;
-        long gadgetIdTf;
-        // Fields for InsertionRec
-        String gadgetNameIr;
-        int qtyInStockIr;
-        BigDecimal priceIr;
-        // Fields for PriceChangeRec
-        BigDecimal pricePcr;
-
-        public static TransactionRec fromString(String line) {
-            TransactionRec rec = new TransactionRec();
-            rec.typeCodeTf = Integer.parseInt(line.substring(0, 1));
-            rec.gadgetIdTf = Long.parseLong(line.substring(1, 7));
-
-            switch (rec.typeCodeTf) {
-                case 1: // Insertion
-                    rec.gadgetNameIr = line.substring(7, 37).trim();
-                    rec.qtyInStockIr = Integer.parseInt(line.substring(37, 41));
-                    rec.priceIr = new BigDecimal(line.substring(41, 47)).divide(new BigDecimal("100"));
-                    break;
-                case 2: // Deletion
-                    // No other fields
-                    break;
-                case 3: // UpdatePrice
-                    rec.pricePcr = new BigDecimal(line.substring(7, 13)).divide(new BigDecimal("100"));
-                    break;
+    public void newstockfile() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 5000-ReadTransFile
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // READ TransactionFile
+        try {
+            String transactionfileRecordLine = transactionfileReader.readLine();
+            if (transactionfileRecordLine == null) {
+                transactionfileStatus = "10"; // End of file
+                transactionfileEof = true;
+                // AT END
+            } else {
+                transactionfileStatus = "00";
+                transactionfileRecord = transactionfileRecordLine;
             }
-            return rec;
+        } catch (IOException e) {
+            transactionfileStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
         }
-    }
-
-    // --- Working-Storage Section ---
-
-    private MasterStockRec masterStockRec;
-    private TransactionRec transactionRec;
-    private NewStockRec newStockRec = new NewStockRec();
-
-    private boolean endOfMasterFile = false;
-    private boolean endOfTransFile = false;
-
-    // Equivalent to ErrorMessage structure
-    private long prnGadgetId;
-    private static final String INSERT_ERROR = "Insert Error - Record already exists";
-    private static final String DELETE_ERROR = "Delete Error - No such record in Master";
-    private static final String PRICE_UPDATE_ERROR = "Price Update Error - No such record in Master";
-
-    // File I/O resources
-    private BufferedReader masterStockFileReader;
-    private BufferedReader transactionFileReader;
-    private BufferedWriter newStockFileWriter;
-
-    /**
-     * Main processing logic, equivalent to PROCEDURE DIVISION.
-     */
-    public void run() throws IOException {
-        try (
-            BufferedReader masterReader = new BufferedReader(new FileReader(MASTER_STOCK_FILE_PATH));
-            BufferedReader transReader = new BufferedReader(new FileReader(TRANSACTION_FILE_PATH));
-            BufferedWriter newMasterWriter = new BufferedWriter(new FileWriter(NEW_STOCK_FILE_PATH))
-        ) {
-            this.masterStockFileReader = masterReader;
-            this.transactionFileReader = transReader;
-            this.newStockFileWriter = newMasterWriter;
-
-            // PERFORM 1000-BOJ
-            boj1000();
-            // PERFORM 2000-Process
-            process2000();
-            // PERFORM 3000-EOJ
-            eoj3000();
-
-        } catch (FileNotFoundException e) {
-            System.err.println("Error: Input file not found. " + e.getMessage());
-        }
-    }
-
-    /**
-     * Equivalent to 1000-BOJ paragraph.
-     * Initializes files and performs initial reads.
-     */
-    private void boj1000() throws IOException {
-        // OPEN statements are handled by try-with-resources
-        readMasterFile5100();
-        readTransFile5000();
-    }
-
-    /**
-     * Equivalent to 2000-Process paragraph.
-     * Main processing loop to merge master and transaction files.
-     */
-    private void process2000() throws IOException {
-        // PERFORM UNTIL EndOfMasterFile AND EndOfTransFile
-        while (!endOfMasterFile || !endOfTransFile) {
-            // EVALUATE TRUE
-            if (transactionRec.gadgetIdTf > masterStockRec.gadgetIdMf) {
-                // WHEN GadgetId-TF > GadgetId-MF
-                copyToNewMaster2100();
-            } else if (transactionRec.gadgetIdTf == masterStockRec.gadgetIdMf) {
-                // WHEN GadgetId-TF = GadgetId-MF
-                tryToApplyToMaster2200();
-            } else { // transactionRec.gadgetIdTf < masterStockRec.gadgetIdMf
-                // WHEN GadgetId-TF < GadgetId-MF
-                tryToInsert2300();
+                endoftransfile = true;
+                prngadgetid = gadgetidTf;
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 5100-ReadMasterFile
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // READ MasterStockFile
+        try {
+            String masterstockfileRecordLine = masterstockfileReader.readLine();
+            if (masterstockfileRecordLine == null) {
+                masterstockfileStatus = "10"; // End of file
+                masterstockfileEof = true;
+                // AT END
+            } else {
+                masterstockfileStatus = "00";
+                masterstockfileRecord = masterstockfileRecordLine;
             }
+        } catch (IOException e) {
+            masterstockfileStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
         }
+                endofmasterfile = true;
     }
 
     /**
-     * Equivalent to 2100-CopyToNewMaster paragraph.
-     * Writes the current master record to the new file and reads the next master.
+     * Origem COBOL: END-READ
      */
-    private void copyToNewMaster2100() throws IOException {
-        // MOVE MasterStockRec TO NewStockRec
-        newStockRec.gadgetIdNsf = masterStockRec.gadgetIdMf;
-        newStockRec.gadgetNameNsf = masterStockRec.gadgetNameMf;
-        newStockRec.qtyInStockNsf = masterStockRec.qtyInStockMf;
-        newStockRec.priceNsf = masterStockRec.priceMf;
-
-        // PERFORM 6000-Write-NewStockRec
-        writeNewStockRec6000();
-        // PERFORM 5100-ReadMasterFile
-        readMasterFile5100();
-    }
-
-    /**
-     * Equivalent to 2200-TryToApplyToMaster paragraph.
-     * Applies an update or deletion to a matching master record.
-     */
-    private void tryToApplyToMaster2200() throws IOException {
-        // EVALUATE TRUE
-        switch (transactionRec.typeCodeTf) {
-            case 3: // UpdatePrice
-                // MOVE Price-PCR TO Price-MF
-                masterStockRec.priceMf = transactionRec.pricePcr;
-                // Note: The updated master record is not written yet.
-                // It will be written on the next loop iteration when a larger transaction ID is found.
-                break;
-            case 2: // Deletion
-                // PERFORM 5100-ReadMasterFile
-                // This effectively deletes the record by skipping the write and reading the next master.
-                readMasterFile5100();
-                break;
-            case 1: // Insertion
-                // SET InsertError TO TRUE
-                // DISPLAY ErrorMessage
-                displayError(INSERT_ERROR);
-                break;
-        }
-        // PERFORM 5000-ReadTransFile
-        readTransFile5000();
-    }
-
-
-
-    /**
-     * Equivalent to 2300-TryToInsert paragraph.
-     * Inserts a new record or reports an error for a non-matching update/delete.
-     */
-    private void tryToInsert2300() throws IOException {
-        // IF Insertion
-        if (transactionRec.typeCodeTf == 1) {
-            // MOVE ... TO NewStockRec
-            newStockRec.gadgetIdNsf = transactionRec.gadgetIdTf;
-            newStockRec.gadgetNameNsf = transactionRec.gadgetNameIr;
-            newStockRec.qtyInStockNsf = transactionRec.qtyInStockIr;
-            newStockRec.priceNsf = transactionRec.priceIr;
-            // PERFORM 6000-Write-NewStockRec
-            writeNewStockRec6000();
-        } else {
-            // ELSE
-            if (transactionRec.typeCodeTf == 3) { // UpdatePrice
-                // SET PriceUpdateError TO TRUE
-                displayError(PRICE_UPDATE_ERROR);
-            }
-            if (transactionRec.typeCodeTf == 2) { // Deletion
-                // SET DeleteError TO TRUE
-                displayError(DELETE_ERROR);
+    public void endRead() {
+        // Convertido via LLM (comandos não suportados: 1)
+        {
+            // A instrução 'WRITE NewStockRec' em COBOL corresponde a escrever o conteúdo
+            // de um objeto (representando o registro) em um arquivo ou stream de saída.
+            // A implementação exata depende de como o arquivo está sendo gerenciado em Java.
+        
+            // TODO: Identificar e utilizar o objeto de escrita de arquivo apropriado (ex: BufferedWriter, FileOutputStream).
+            // Assumindo que existe um objeto 'newStockRecWriter' para este propósito.
+            // TODO: O objeto 'newStockRec' precisa ser definido e populado em outra parte do código.
+            try {
+                // TODO: Implementar a lógica para formatar o objeto newStockRec em uma string ou
+                // array de bytes, conforme o layout do arquivo COBOL.
+                String formattedRecord = newStockRec.toFileFormatString(); // Exemplo de método de formatação
+        
+                newStockRecWriter.write(formattedRecord);
+                newStockRecWriter.newLine(); // Se for um arquivo de texto, uma nova linha é comum.
+        
+            } catch (IOException e) {
+                // TODO: Implementar a lógica de tratamento de erro apropriada (ex: logar o erro,
+                // lançar uma exceção customizada, definir uma flag de erro).
+                this.errormessage = "Erro ao escrever o registro de novo estoque: " + e.getMessage();
             }
         }
-        // PERFORM 5000-ReadTransFile
-        readTransFile5000();
     }
 
     /**
-     * Equivalent to 3000-EOJ paragraph.
-     * Finalizes processing.
-     */
-    private void eoj3000() {
-        // CLOSE statements are handled by try-with-resources
-        System.out.println("Processing complete.");
-    }
-
-    /**
-     * Equivalent to 5000-ReadTransFile paragraph.
-     */
-    private void readTransFile5000() throws IOException {
-        String line = transactionFileReader.readLine();
-        // AT END SET EndOfTransFile TO TRUE
-        if (line == null) {
-            endOfTransFile = true;
-            // Simulate HIGH-VALUES to flush remaining master records
-            transactionRec = new TransactionRec();
-            transactionRec.gadgetIdTf = Long.MAX_VALUE;
-        } else {
-            transactionRec = TransactionRec.fromString(line);
-            // MOVE GadgetId-TF TO PrnGadgetId
-            prnGadgetId = transactionRec.gadgetIdTf;
-        }
-    }
-
-    /**
-     * Equivalent to 5100-ReadMasterFile paragraph.
-     */
-    private void readMasterFile5100() throws IOException {
-        String line = masterStockFileReader.readLine();
-        // AT END SET EndOfMasterFile TO TRUE
-        if (line == null) {
-            endOfMasterFile = true;
-            // Simulate HIGH-VALUES to flush remaining transaction records
-            masterStockRec = new MasterStockRec();
-            masterStockRec.gadgetIdMf = Long.MAX_VALUE;
-        } else {
-            masterStockRec = MasterStockRec.fromString(line);
-        }
-    }
-
-    /**
-     * Equivalent to 6000-Write-NewStockRec paragraph.
-     */
-    private void writeNewStockRec6000() throws IOException {
-        newStockFileWriter.write(newStockRec.toFileString());
-        newStockFileWriter.newLine();
-    }
-
-    /**
-     * Helper method to display formatted error messages.
-     * @param message The error message string.
-     */
-    private void displayError(String message) {
-        System.out.printf("%06d - %s%n", prnGadgetId, message);
-    }
-
-    /**
-     * Entry point for the application.
-     * @param args Command line arguments (not used).
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        // To run this, create the necessary input files:
-        // c10-3master.dat.txt
-        // c10-3trans.dat.txt
-        try {
-            new Bds1003().run();
-        } catch (IOException e) {
-            System.err.println("An I/O error occurred during processing: " + e.getMessage());
-            e.printStackTrace();
-        }
+        new Bds1003().goback();
     }
+
+    // ========== Getters e Setters ==========
+
+    public Object getErrormessage() {
+        return this.errormessage;
+    }
+    
+    public void setErrormessage(Object errormessage) {
+        this.errormessage = errormessage;
+    }
+
+    public int getPrngadgetid() {
+        return this.prngadgetid;
+    }
+    
+    public void setPrngadgetid(int prngadgetid) {
+        this.prngadgetid = prngadgetid;
+    }
+
+    public String getFiller1291() {
+        return this.filler1291;
+    }
+    
+    public void setFiller1291(String filler1291) {
+        this.filler1291 = filler1291;
+    }
+
+    public String getFiller1292() {
+        return this.filler1292;
+    }
+    
+    public void setFiller1292(String filler1292) {
+        this.filler1292 = filler1292;
+    }
+
+    public Object getInserterror() {
+        return this.inserterror;
+    }
+    
+    public void setInserterror(Object inserterror) {
+        this.inserterror = inserterror;
+    }
+
+    public Object getDeleteerror() {
+        return this.deleteerror;
+    }
+    
+    public void setDeleteerror(Object deleteerror) {
+        this.deleteerror = deleteerror;
+    }
+
+    public Object getPriceupdateerror() {
+        return this.priceupdateerror;
+    }
+    
+    public void setPriceupdateerror(Object priceupdateerror) {
+        this.priceupdateerror = priceupdateerror;
+    }
+
 }

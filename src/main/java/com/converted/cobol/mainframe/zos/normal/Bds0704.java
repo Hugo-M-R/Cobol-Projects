@@ -1,212 +1,219 @@
 package com.converted.cobol.mainframe.zos.normal;
 
-import java.io.BufferedReader;
-import java.io.FileReader;
 import java.io.IOException;
 import java.math.BigDecimal;
-import java.math.RoundingMode;
-import java.text.DecimalFormat;
 
 /**
- * Convertido de: BDS0704
- * REMARKS:
- * This IS an extension OF Michael Coughlan's
- * REPORT PROGRAM FROM the Apress book
- * "BEGINNING COBOL FOR Programers"
- * Chapter 7.
- * I have added a basic structure AND ERROR checking.
+ * Classe convertida do programa COBOL: BDS0704
+ * 
+ * Arquivo original: BDS0704.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Bds0704 {
 
-    //<editor-fold desc="File and Record Structures">
+    // ========== Campos ==========
 
-    /**
-     * Represents the record structure of the GadgetStockFile.
-     * Corresponds to FD GadgetStockFile and 01 StockRec.
-     */
-    static class StockRec {
-        private int gadgetId;
-        private String gadgetName;
-        private int qtyInStock;
-        private BigDecimal price;
+    /** Origem COBOL: WS-FILE-STATUS */
+    private Object wsFileStatus;
+    /** Origem COBOL: PrnStockValue */
+    private Object prnstockvalue;
+    /** Origem COBOL: PrnGadgetName
+    PIC: X(30) */
+    private String prngadgetname;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: XX */
+    private String filler1267;
+    /** Origem COBOL: PrnValue
+    PIC: $$$,$$9 */
+    private String prnvalue;
+    /** Origem COBOL: PrnFinalStockTotal */
+    private Object prnfinalstocktotal;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(16) */
+    private String filler1268;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(16) */
+    private String filler1269;
+    /** Origem COBOL: PrnFinalTotal
+    PIC: $$$,$$9 */
+    private String prnfinaltotal;
+    /** Origem COBOL: FinalStockTotal
+    PIC: 9(6)V99 */
+    private BigDecimal finalstocktotal;
+    /** Origem COBOL: StockValue
+    PIC: 9(6)V99 */
+    private BigDecimal stockvalue;
 
-        /**
-         * Parses a fixed-width string line into a StockRec object.
-         * @param line The raw string line from the input file.
-         * @return A populated StockRec object.
-         */
-        public static StockRec parse(String line) {
-            StockRec rec = new StockRec();
-            // 02 GadgetID         PIC 9(6).
-            rec.gadgetId = Integer.parseInt(line.substring(0, 6).trim());
-            // 02 GadgetName       PIC X(30).
-            rec.gadgetName = line.substring(6, 36);
-            // 02 QtyInStock       PIC 9(4).
-            rec.qtyInStock = Integer.parseInt(line.substring(36, 40).trim());
-            // 02 Price            PIC 9(4)V99.
-            String priceStr = line.substring(40, 46);
-            rec.price = new BigDecimal(priceStr).divide(new BigDecimal("100"), 2, RoundingMode.HALF_UP);
-            return rec;
-        }
+    // ========== Construtor ==========
+
+    public Bds0704() {
+        // Inicialização padrão
+        this.filler1267 = "";
+        this.filler1268 = "";
+        this.filler1269 = "Stock";
     }
 
-    //</editor-fold>
-
-    //<editor-fold desc="Working-Storage Variables">
-
-    // Corresponds to WS-FILE-STATUS and the AT END clause
-    private boolean wsGadgetEof = false;
-
-    // Corresponds to FinalStockTotal PIC 9(6)V99.
-    private BigDecimal finalStockTotal = BigDecimal.ZERO;
-
-    // Corresponds to StockValue PIC 9(6)V99.
-    private BigDecimal stockValue = BigDecimal.ZERO;
-
-    // Represents the current record being processed from GadgetStockFile
-    private StockRec stockRec;
-
-    // File handler for GadgetStockFile
-    private BufferedReader gadgetStockFile;
-
-    //</editor-fold>
-
-    //<editor-fold desc="Formatting Constants">
-
-    // For PIC $$$,$$9.99
-    private static final DecimalFormat CURRENCY_FORMAT = new DecimalFormat("$###,##0.00");
-
-    //</editor-fold>
+    // ========== Métodos ==========
 
     /**
-     * Main entry point for the application.
-     * @param args Command line arguments (not used).
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2000-Process
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                while (!(wsGadgetEof)) { var5010Displaygadgetvalues(); }
+                prnfinaltotal = finalstocktotal;
+                System.out.println(prnfinalstocktotal);
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 3000-END-Job
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // CLOSE GadgetStockFile
+        try {
+            if (gadgetstockfileReader != null) { gadgetstockfileReader.close(); gadgetstockfileReader = null; }
+            if (gadgetstockfileWriter != null) { gadgetstockfileWriter.close(); gadgetstockfileWriter = null; }
+            gadgetstockfileStatus = "00";
+        } catch (IOException e) {
+            gadgetstockfileStatus = "30";
+        }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 5010-DisplayGadgetValues
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                stockvalue = price * qtyinstock;
+                finalstocktotal = finalstocktotal + stockvalue; // ou finalstocktotal.add(stockvalue) para BigDecimal
+                prngadgetname = gadgetname;
+                prnvalue = stockvalue;
+                System.out.println(prnstockvalue);
+                // READ GadgetStockFile
+        try {
+            String gadgetstockfileRecordLine = gadgetstockfileReader.readLine();
+            if (gadgetstockfileRecordLine == null) {
+                gadgetstockfileStatus = "10"; // End of file
+                gadgetstockfileEof = true;
+                // AT END
+            } else {
+                gadgetstockfileStatus = "00";
+                gadgetstockfileRecord = gadgetstockfileRecordLine;
+            }
+        } catch (IOException e) {
+            gadgetstockfileStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
+        }
+                wsGadgetEof = true;
+    }
+
+    /**
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        // Parágrafo vazio
+    }
+
+    /**
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        // The filename is hardcoded as "GADGETS" in the COBOL ASSIGN clause.
-        // Ensure a file named GADGETS exists in the execution directory.
-        new Bds0704().run();
+        new Bds0704().endRead();
     }
 
-    /**
-     * Main execution logic, equivalent to 0000-Mainline in COBOL.
-     */
-    public void run() {
-        try {
-            // PERFORM 1000-Begin-Job.
-            beginJob();
-            // PERFORM 2000-Process.
-            process();
-        } catch (IOException e) {
-            System.err.println("An error occurred during file processing: " + e.getMessage());
-            e.printStackTrace();
-        } finally {
-            // PERFORM 3000-End-Job.
-            endJob();
-        }
+    // ========== Getters e Setters ==========
+
+    public Object getWsFileStatus() {
+        return this.wsFileStatus;
+    }
+    
+    public void setWsFileStatus(Object wsFileStatus) {
+        this.wsFileStatus = wsFileStatus;
     }
 
-    /**
-     * Corresponds to the 1000-Begin-Job paragraph.
-     * Opens files and performs the initial read.
-     * @throws IOException if an error occurs opening or reading the file.
-     */
-    private void beginJob() throws IOException {
-        // OPEN INPUT GadgetStockFile.
-        gadgetStockFile = new BufferedReader(new FileReader("GADGETS"));
-        // READ GadgetStockFile AT END SET WS-Gadget-EOF TO TRUE
-        readGadgetStockFile();
+    public Object getPrnstockvalue() {
+        return this.prnstockvalue;
+    }
+    
+    public void setPrnstockvalue(Object prnstockvalue) {
+        this.prnstockvalue = prnstockvalue;
     }
 
-    /**
-     * Corresponds to the 2000-Process paragraph.
-     * Processes records until the end of the file and then prints the total.
-     * @throws IOException if an error occurs during file reading.
-     */
-    private void process() throws IOException {
-        // PERFORM 5010-DisplayGadgetValues UNTIL WS-Gadget-EOF
-        while (!wsGadgetEof) {
-            displayGadgetValues();
-        }
-
-        // MOVE FinalStockTotal TO PrnFinalTotal.
-        String prnFinalTotal = formatCurrency(finalStockTotal);
-
-        // DISPLAY PrnFinalStockTotal.
-        // 01 PrnFinalStockTotal.
-        //    02 FILLER              PIC X(16) VALUE SPACES.
-        //    02 FILLER              PIC X(16) VALUE "Stock Total:".
-        //    02 PrnFinalTotal       PIC $$$,$$9.99.
-        String finalTotalLine = String.format("%16s%-16s%11s", "", "Stock Total:", prnFinalTotal);
-        System.out.println(finalTotalLine);
+    public String getPrngadgetname() {
+        return this.prngadgetname;
+    }
+    
+    public void setPrngadgetname(String prngadgetname) {
+        this.prngadgetname = prngadgetname;
     }
 
-    /**
-     * Corresponds to the 3000-END-Job paragraph.
-     * Closes the file.
-     */
-    private void endJob() {
-        // CLOSE GadgetStockFile.
-        if (gadgetStockFile != null) {
-            try {
-                gadgetStockFile.close();
-            } catch (IOException e) {
-                System.err.println("Failed to close file: " + e.getMessage());
-                e.printStackTrace();
-            }
-        }
+    public String getFiller1267() {
+        return this.filler1267;
+    }
+    
+    public void setFiller1267(String filler1267) {
+        this.filler1267 = filler1267;
     }
 
-    /**
-     * Corresponds to the 5010-DisplayGadgetValues paragraph.
-     * Calculates and displays the value for a single stock record and reads the next one.
-     * @throws IOException if an error occurs reading the next record.
-     */
-    private void displayGadgetValues() throws IOException {
-        // COMPUTE StockValue = Price * QtyInStock
-        stockValue = stockRec.price.multiply(new BigDecimal(stockRec.qtyInStock));
-
-        // ADD StockValue TO FinalStockTotal
-        finalStockTotal = finalStockTotal.add(stockValue);
-
-        // MOVE GadgetName TO PrnGadgetName
-        String prnGadgetName = stockRec.gadgetName;
-        // MOVE StockValue TO PrnValue
-        String prnValue = formatCurrency(stockValue);
-
-        // DISPLAY PrnStockValue
-        // 01 PrnStockValue.
-        //    02 PrnGadgetName      PIC X(30).
-        //    02 FILLER             PIC XX VALUE SPACES.
-        //    02 PrnValue           PIC $$$,$$9.99.
-        String stockValueLine = String.format("%-30s  %11s", prnGadgetName, prnValue);
-        System.out.println(stockValueLine);
-
-        // READ GadgetStockFile AT END SET WS-Gadget-EOF TO TRUE
-        readGadgetStockFile();
+    public String getPrnvalue() {
+        return this.prnvalue;
+    }
+    
+    public void setPrnvalue(String prnvalue) {
+        this.prnvalue = prnvalue;
     }
 
-    /**
-     * Helper method to read a line from the GadgetStockFile and parse it.
-     * Sets the end-of-file flag if no more lines are available.
-     * @throws IOException if a read error occurs.
-     */
-    private void readGadgetStockFile() throws IOException {
-        String line = gadgetStockFile.readLine();
-        if (line == null) {
-            wsGadgetEof = true;
-        } else {
-            stockRec = StockRec.parse(line);
-        }
+    public Object getPrnfinalstocktotal() {
+        return this.prnfinalstocktotal;
+    }
+    
+    public void setPrnfinalstocktotal(Object prnfinalstocktotal) {
+        this.prnfinalstocktotal = prnfinalstocktotal;
     }
 
-    /**
-     * Formats a BigDecimal value into a currency string (e.g., $1,234.56).
-     * Corresponds to PIC $$$,$$9.99.
-     * @param value The BigDecimal value to format.
-     * @return The formatted currency string.
-     */
-    private String formatCurrency(BigDecimal value) {
-        return CURRENCY_FORMAT.format(value);
+    public String getFiller1268() {
+        return this.filler1268;
     }
+    
+    public void setFiller1268(String filler1268) {
+        this.filler1268 = filler1268;
+    }
+
+    public String getFiller1269() {
+        return this.filler1269;
+    }
+    
+    public void setFiller1269(String filler1269) {
+        this.filler1269 = filler1269;
+    }
+
+    public String getPrnfinaltotal() {
+        return this.prnfinaltotal;
+    }
+    
+    public void setPrnfinaltotal(String prnfinaltotal) {
+        this.prnfinaltotal = prnfinaltotal;
+    }
+
+    public BigDecimal getFinalstocktotal() {
+        return this.finalstocktotal;
+    }
+    
+    public void setFinalstocktotal(BigDecimal finalstocktotal) {
+        this.finalstocktotal = finalstocktotal;
+    }
+
+    public BigDecimal getStockvalue() {
+        return this.stockvalue;
+    }
+    
+    public void setStockvalue(BigDecimal stockvalue) {
+        this.stockvalue = stockvalue;
+    }
+
 }

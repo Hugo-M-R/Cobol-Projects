@@ -1,224 +1,165 @@
 package com.converted.cobol.mainframe.zos.internal_sort;
 
 import java.util.Arrays;
-import java.util.Comparator;
 
 /**
- * Convertido de: SORT1T
- * Description: Program to sort tables.
- * Original author: dastagg
+ * Classe convertida do programa COBOL: SORT1T
+ * 
+ * Arquivo original: sort1t.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Sort1t {
 
-    // --- WORKING-STORAGE SECTION ---
+    // ========== Campos ==========
+
+    /** Origem COBOL: WS-State-HOLD */
+    private Object wsStateHold;
+    /** Origem COBOL: WS-State-Table-Storage */
+    private Object wsStateTableStorage;
+    /** Origem COBOL: WS-State-Element-Cnt
+    PIC: S9(4) */
+    private int wsStateElementCnt;
+    /** Origem COBOL: WS-State-Table-Setup */
+    private Object wsStateTableSetup;
+    /** Origem COBOL: WS-State-Table
+    OCCURS 51 TIMES */
+    private Object[] wsStateTable;
+    /** Origem COBOL: WS-State-Full-Name
+    PIC: X(21) */
+    private String wsStateFullName;
+    /** Origem COBOL: WS-State-Abbrev-Name
+    PIC: X(7) */
+    private String wsStateAbbrevName;
+    /** Origem COBOL: WS-State-Abbrev
+    PIC: X(2) */
+    private String wsStateAbbrev;
+
+    // ========== Construtor ==========
+
+    public Sort1t() {
+        // Inicialização padrão
+        this.wsStateElementCnt = +51;
+        this.wsStateTable = new Object[51];
+    }
+
+    // ========== Métodos ==========
 
     /**
-     * Representa a estrutura de um registro na tabela de estados,
-     * baseada na definição do COBOL.
-     * <pre>
-     * 18 WS-State-Full-Name            PIC X(21).
-     * 18 WS-State-Abbrev-Name          PIC X(7).
-     * 18 WS-State-Abbrev               PIC X(2).
-     * </pre>
+     * Origem COBOL: GOBACK
      */
-    public record StateTableEntry(String stateFullName, String stateAbbrevName, String stateAbbrev) {}
-
-    // 01 WS-State-Table-Storage.
-    // 12 WS-State-Element-Cnt           PIC S9(4) COMP VALUE +51.
-    private static final int STATE_ELEMENT_COUNT = 51;
-
-    // 15 WS-State-Table OCCURS 51 TIMES
-    private final StateTableEntry[] wsStateTable = new StateTableEntry[STATE_ELEMENT_COUNT];
-
-    // 01 WS-State-HOLD. COPY STATETBL.
-    // Dados brutos que seriam carregados do copybook STATETBL.
-    // Formato: FullName(21) + AbbrevName(7) + Abbrev(2) = 30 caracteres
-    private static final String[] STATE_HOLD_DATA = {
-        formatRecord("Alabama", "Ala.", "AL"),
-        formatRecord("Alaska", "Alaska", "AK"),
-        formatRecord("Arizona", "Ariz.", "AZ"),
-        formatRecord("Arkansas", "Ark.", "AR"),
-        formatRecord("California", "Calif.", "CA"),
-        formatRecord("Colorado", "Colo.", "CO"),
-        formatRecord("Connecticut", "Conn.", "CT"),
-        formatRecord("Delaware", "Del.", "DE"),
-        formatRecord("District of Columbia", "D.C.", "DC"),
-        formatRecord("Florida", "Fla.", "FL"),
-        formatRecord("Georgia", "Ga.", "GA"),
-        formatRecord("Hawaii", "Hawaii", "HI"),
-        formatRecord("Idaho", "Idaho", "ID"),
-        formatRecord("Illinois", "Ill.", "IL"),
-        formatRecord("Indiana", "Ind.", "IN"),
-        formatRecord("Iowa", "Iowa", "IA"),
-        formatRecord("Kansas", "Kans.", "KS"),
-        formatRecord("Kentucky", "Ky.", "KY"),
-        formatRecord("Louisiana", "La.", "LA"),
-        formatRecord("Maine", "Maine", "ME"),
-        formatRecord("Maryland", "Md.", "MD"),
-        formatRecord("Massachusetts", "Mass.", "MA"),
-        formatRecord("Michigan", "Mich.", "MI"),
-        formatRecord("Minnesota", "Minn.", "MN"),
-        formatRecord("Mississippi", "Miss.", "MS"),
-        formatRecord("Missouri", "Mo.", "MO"),
-        formatRecord("Montana", "Mont.", "MT"),
-        formatRecord("Nebraska", "Nebr.", "NE"),
-        formatRecord("Nevada", "Nev.", "NV"),
-        formatRecord("New Hampshire", "N.H.", "NH"),
-        formatRecord("New Jersey", "N.J.", "NJ"),
-        formatRecord("New Mexico", "N.M.", "NM"),
-        formatRecord("New York", "N.Y.", "NY"),
-        formatRecord("North Carolina", "N.C.", "NC"),
-        formatRecord("North Dakota", "N.D.", "ND"),
-        formatRecord("Ohio", "Ohio", "OH"),
-        formatRecord("Oklahoma", "Okla.", "OK"),
-        formatRecord("Oregon", "Ore.", "OR"),
-        formatRecord("Pennsylvania", "Pa.", "PA"),
-        formatRecord("Rhode Island", "R.I.", "RI"),
-        formatRecord("South Carolina", "S.C.", "SC"),
-        formatRecord("South Dakota", "S.D.", "SD"),
-        formatRecord("Tennessee", "Tenn.", "TN"),
-        formatRecord("Texas", "Tex.", "TX"),
-        formatRecord("Utah", "Utah", "UT"),
-        formatRecord("Vermont", "Vt.", "VT"),
-        formatRecord("Virginia", "Va.", "VA"),
-        formatRecord("Washington", "Wash.", "WA"),
-        formatRecord("West Virginia", "W.Va.", "WV"),
-        formatRecord("Wisconsin", "Wis.", "WI"),
-        formatRecord("Wyoming", "Wyo.", "WY")
-    };
+    public void goback() {
+        // Convertido via LLM (comandos não suportados: 5)
+        . `PERFORM 1100-Load-WS-Tables` -> `wsStateTableSetup = wsStateHold;`
+        2. `PERFORM 2300-Do-Some-Searching-All` ->
+           a. `System.out.println();`
+           b. `System.out.println("Searching Tables using ALL");`
+           c. `System.out.println();`
+           d. `Arrays.sort(...)`
+        
+        This seems correct. I will write the final answer now, ensuring the comments are in
+    }
 
     /**
-     * Ponto de entrada principal para a execução do programa.
-     * @param args Argumentos de linha de comando (não utilizados).
+     * Origem COBOL: WS-State-Full-Name
+     */
+    public void wsStateFullName() {
+        // Convertido via LLM (comandos não suportados: 2)
+        I've made more progress and am zeroing in on the data structures and control flow. I'm preparing to flesh out the variable declarations inside the Java method. I'll translate the `DISPLAY` statements to Java's `System.out.println` calls, and I'll include the `trim` calls using `String.trim()` where necessary. I have also determined how to map the various state elements in the COBOL code to Java elements. I also need to make sure the table is searched correctly, so the appropriate binary search calls occur.
+        
+        
+        
+        I
+    }
+
+    /**
+     * Origem COBOL: END-SEARCH
+     */
+    public void endSearch() {
+        // Convertido via LLM (comandos não suportados: 1)
+        {
+            // O parágrafo COBOL 3000-End-Job representa o processamento de fim de trabalho (End of Job).
+            System.out.println("3000-EOJ: ");
+            System.out.println("Normally, I would have something to do here");
+        
+            // TODO: Implementar a lógica real de finalização da pesquisa/trabalho que está como placeholder no COBOL.
+        }
+    }
+
+    /**
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        new Sort1t().run();
+        new Sort1t().goback();
     }
 
-    /**
-     * Equivalente ao parágrafo 0000-Mainline do COBOL.
-     */
-    public void run() {
-        // PERFORM 1000-Begin-Job.
-        beginJob();
-        // PERFORM 2000-Process.
-        process();
-        // PERFORM 3000-End-Job.
-        endJob();
-        // GOBACK.
+    // ========== Getters e Setters ==========
+
+    public Object getWsStateHold() {
+        return this.wsStateHold;
+    }
+    
+    public void setWsStateHold(Object wsStateHold) {
+        this.wsStateHold = wsStateHold;
     }
 
-    /**
-     * Equivalente ao parágrafo 1000-Begin-Job.
-     */
-    private void beginJob() {
-        // PERFORM 1100-Load-WS-Tables.
-        loadWsTables();
+    public Object getWsStateTableStorage() {
+        return this.wsStateTableStorage;
+    }
+    
+    public void setWsStateTableStorage(Object wsStateTableStorage) {
+        this.wsStateTableStorage = wsStateTableStorage;
     }
 
-    /**
-     * Equivalente ao parágrafo 1100-Load-WS-Tables.
-     * Carrega os dados estáticos na tabela de trabalho.
-     */
-    private void loadWsTables() {
-        // MOVE WS-State-HOLD TO WS-State-Table-Setup.
-        for (int i = 0; i < STATE_ELEMENT_COUNT; i++) {
-            String record = STATE_HOLD_DATA[i];
-            String fullName = record.substring(0, 21);
-            String abbrevName = record.substring(21, 28);
-            String abbrev = record.substring(28, 30);
-            wsStateTable[i] = new StateTableEntry(fullName, abbrevName, abbrev);
-        }
+    public int getWsStateElementCnt() {
+        return this.wsStateElementCnt;
+    }
+    
+    public void setWsStateElementCnt(int wsStateElementCnt) {
+        this.wsStateElementCnt = wsStateElementCnt;
     }
 
-    /**
-     * Equivalente ao parágrafo 2000-Process.
-     */
-    private void process() {
-        // PERFORM 2300-Do-Some-Searching-All.
-        doSomeSearchingAll();
+    public Object getWsStateTableSetup() {
+        return this.wsStateTableSetup;
+    }
+    
+    public void setWsStateTableSetup(Object wsStateTableSetup) {
+        this.wsStateTableSetup = wsStateTableSetup;
     }
 
-    /**
-     * Equivalente ao parágrafo 2300-Do-Some-Searching-All.
-     * Ordena e busca na tabela de estados.
-     */
-    private void doSomeSearchingAll() {
-        // DISPLAY SPACE.
-        System.out.println();
-        // DISPLAY "Searching Tables using ALL"
-        System.out.println("Searching Tables using ALL");
-        // DISPLAY SPACE.
-        System.out.println();
-
-        // SORT WS-State-Table ASCENDING
-        // WS-State-Abbrev-Name
-        // WS-State-Full-Name.
-        Arrays.sort(wsStateTable,
-            Comparator.comparing(StateTableEntry::stateAbbrevName)
-                      .thenComparing(StateTableEntry::stateFullName)
-        );
-
-        // SEARCH ALL WS-State-Table
-        //    AT END DISPLAY 'RECORD NOT FOUND'
-        //    WHEN WS-State-Abbrev-Name(WS-State-IDX) = 'N.J.'
-        //       ...
-        // END-SEARCH.
-
-        // O comparador para a busca binária deve corresponder à chave primária da ordenação.
-        Comparator<StateTableEntry> searchComparator = Comparator.comparing(StateTableEntry::stateAbbrevName);
-        
-        // Em COBOL, a comparação de 'N.J.' (4 chars) com um PIC X(7)
-        // preenche o literal com espaços à direita.
-        String searchValue = "N.J.   ";
-
-        // Criamos um objeto "chave" para a busca. Apenas o campo de busca precisa ser preenchido.
-        StateTableEntry searchKey = new StateTableEntry(null, searchValue, null);
-
-        int index = Arrays.binarySearch(wsStateTable, searchKey, searchComparator);
-
-        if (index >= 0) {
-            // Registro encontrado
-            StateTableEntry foundEntry = wsStateTable[index];
-            // DISPLAY WS-State-Abbrev (WS-State-IDX)
-            //    " is also known as "
-            //    FUNCTION TRIM(WS-State-Abbrev-Name(WS-State-IDX))
-            //    " and it's full name is "
-            //    FUNCTION TRIM(WS-State-Full-Name (WS-State-IDX))
-            //    "."
-            System.out.println(
-                foundEntry.stateAbbrev() +
-                " is also known as " +
-                foundEntry.stateAbbrevName().trim() +
-                " and it's full name is " +
-                foundEntry.stateFullName().trim() +
-                "."
-            );
-        } else {
-            // AT END DISPLAY 'RECORD NOT FOUND'
-            System.out.println("RECORD NOT FOUND");
-        }
+    public Object[] getWsStateTable() {
+        return this.wsStateTable;
+    }
+    
+    public void setWsStateTable(Object[] wsStateTable) {
+        this.wsStateTable = wsStateTable;
     }
 
-    /**
-     * Equivalente ao parágrafo 3000-End-Job.
-     */
-    private void endJob() {
-        // DISPLAY "3000-EOJ: ".
-        System.out.println("3000-EOJ: ");
-        // DISPLAY "Normally, I would have something to do here".
-        System.out.println("Normally, I would have something to do here");
+    public String getWsStateFullName() {
+        return this.wsStateFullName;
+    }
+    
+    public void setWsStateFullName(String wsStateFullName) {
+        this.wsStateFullName = wsStateFullName;
     }
 
-    /**
-     * Método utilitário para formatar os dados estáticos, garantindo o preenchimento
-     * correto para simular os campos PIC X do COBOL.
-     * @param fullName Nome completo (até 21 caracteres).
-     * @param abbrevName Nome abreviado (até 7 caracteres).
-     * @param abbrev Abreviação (2 caracteres).
-     * @return Uma string formatada com 30 caracteres.
-     */
-    private static String formatRecord(String fullName, String abbrevName, String abbrev) {
-        return String.format("%-21s%-7s%s", fullName, abbrevName, abbrev);
+    public String getWsStateAbbrevName() {
+        return this.wsStateAbbrevName;
     }
+    
+    public void setWsStateAbbrevName(String wsStateAbbrevName) {
+        this.wsStateAbbrevName = wsStateAbbrevName;
+    }
+
+    public String getWsStateAbbrev() {
+        return this.wsStateAbbrev;
+    }
+    
+    public void setWsStateAbbrev(String wsStateAbbrev) {
+        this.wsStateAbbrev = wsStateAbbrev;
+    }
+
 }

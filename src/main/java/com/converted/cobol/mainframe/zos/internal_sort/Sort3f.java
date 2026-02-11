@@ -1,276 +1,279 @@
 package com.converted.cobol.mainframe.zos.internal_sort;
 
-import java.io.BufferedReader;
 import java.io.BufferedWriter;
-import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
-import java.nio.file.Files;
-import java.nio.file.Paths;
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.List;
 
 /**
- * Converted from: SORT3F
- * Description: This program reads customer records from an input file,
- * sorts them by state using an in-memory sort, and then writes the
- * sorted records to an output file using a logic block equivalent to
- * a COBOL SORT's OUTPUT PROCEDURE.
+ * Classe convertida do programa COBOL: SORT3F
+ * 
+ * Arquivo original: sort3f.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Sort3f {
 
-    // --- FILE-CONTROL ---
-    private static final String INFILE_PATH = "INFILE.DAT";
-    private static final String OUTFILE_PATH = "OUTFILE.DAT";
+    // ========== Campos ==========
 
-    // File handler for OUTFILE, managed across paragraphs
-    private BufferedWriter outFile;
+    /** Origem COBOL: WS-FILE-STATUS */
+    private Object wsFileStatus;
+    /** Origem COBOL: WS-File-Counters */
+    private Object wsFileCounters;
+    /** Origem COBOL: FD-INFile-Record-Cnt
+    PIC: S9(4) */
+    private int fdInfileRecordCnt;
+    /** Origem COBOL: SD-SORTFile-Record-Cnt
+    PIC: S9(4) */
+    private int sdSortfileRecordCnt;
+    /** Origem COBOL: FD-OUTFile-Record-Cnt
+    PIC: S9(4) */
+    private int fdOutfileRecordCnt;
 
-    // --- WORKING-STORAGE SECTION ---
+    // ========== Construtor ==========
 
-    // 01 WS-FILE-STATUS.
-    // Equivalent to FILE STATUS IS WS-INFile-Status.
-    private String wsInFileStatus = "00";
-    // Equivalent to FILE STATUS IS WS-OUTFile-Status.
-    private String wsOutFileStatus = "00";
-
-    // 01 WS-File-Counters.
-    private int fdOutFileRecordCnt = 0;
-    private int sdSortFileRecordCnt = 0;
-    // fdInFileRecordCnt is not used in the COBOL program but would be here if needed.
-
-    // --- FILE SECTION Records ---
-    // Represents the record structure from 'COPY CUSTOMER'.
-    // Assuming a fixed-width 80-byte record.
-    // 01 CUSTOMER-RECORD.
-    //    05 CUST-ID       PIC 9(5).
-    //    05 FILLER        PIC X(1).
-    //    05 CUST-NAME     PIC X(30).
-    //    05 FILLER        PIC X(1).
-    //    05 CUST-STATE    PIC X(2).
-    //    05 FILLER        PIC X(41).
-    public record CustomerRecord(int custId, String custName, String custState) {
-
-        public static CustomerRecord parse(String line) {
-            if (line.length() < 80) {
-                line = String.format("%-80s", line); // Pad if line is too short
-            }
-            int id = Integer.parseInt(line.substring(0, 5).trim());
-            String name = line.substring(6, 36).trim();
-            String state = line.substring(37, 39);
-            return new CustomerRecord(id, name, state);
-        }
-
-        public String toFixedWidthString() {
-            // Format back to an 80-character fixed-width string
-            return String.format("%05d %-30s %-2s%-41s",
-                custId,
-                custName,
-                custState,
-                ""); // filler4
-        }
+    public Sort3f() {
+        // Inicialização padrão
+        this.fdInfileRecordCnt = 0;
+        this.sdSortfileRecordCnt = 0;
+        this.fdOutfileRecordCnt = 0;
     }
 
-    /**
-     * Main execution method, equivalent to the PROCEDURE DIVISION top level.
-     */
-    public void run() {
-        try {
-            // PROCEDURE DIVISION.
-            // 0000-Mainline.
-            perform1000BeginJob();
-            perform2000Process();
-            perform3000EndJob();
-            // GOBACK.
-        } catch (IOException e) {
-            System.err.println("I/O Error during execution: " + e.getMessage());
-            e.printStackTrace();
-            System.exit(1);
-        } catch (Exception e) {
-            System.err.println("An unexpected error occurred: " + e.getMessage());
-            e.printStackTrace();
-            System.exit(1);
-        }
-    }
+    // ========== Métodos ==========
 
     /**
-     * Equivalent to 1000-Begin-Job paragraph.
+     * Origem COBOL: GOBACK
      */
-    private void perform1000BeginJob() {
-        // 1000-Begin-Job.
+    public void goback() {
+        // Convertido via LLM (comandos não suportados: 3)
+        // 1000-Begin-Job
         System.out.println("1000-Begin-Job: ");
         System.out.println("Normally, I would have something to do here");
-    }
-
-    /**
-     * Equivalent to 2000-Process paragraph.
-     * Handles the SORT verb logic.
-     */
-    private void perform2000Process() throws IOException {
-        // 2000-Process.
-        // SORT SORTFile ON ASCENDING KEY SORTFile-Cust-State
-        //    USING INFile
-        //    OUTPUT PROCEDURE 2200-Output-Procedure.
-
-        // Step 1: Read all records from INFile (the "USING" part)
-        List<CustomerRecord> recordsToSort = new ArrayList<>();
-        try (BufferedReader inFile = new BufferedReader(new FileReader(INFILE_PATH))) {
-            String line;
-            while ((line = inFile.readLine()) != null) {
-                recordsToSort.add(CustomerRecord.parse(line));
-            }
-            wsInFileStatus = "00";
-        } catch (IOException e) {
-            wsInFileStatus = "30"; // Permanent I/O error
-            System.err.println("Error reading INFILE: " + e.getMessage());
-            throw e;
-        }
-
-        // Step 2: Sort the records in memory (the "SORT ON ASCENDING KEY" part)
-        recordsToSort.sort(Comparator.comparing(CustomerRecord::custState));
-        int sortReturn = 0; // 0 indicates success, like COBOL's SORT-RETURN special register.
-
-        // Step 3: Check sort result and execute the output procedure
-        // IF SORT-RETURN > 0
-        if (sortReturn > 0) {
-            System.out.println("*** WARNING ***");
-            System.out.println("  SORT FAILED  ");
-        } else {
-            // The "OUTPUT PROCEDURE" is called with the sorted data.
-            perform2200OutputProcedure(recordsToSort);
-        }
-    }
-
-    /**
-     * Equivalent to 2200-Output-Procedure.
-     * This method processes the sorted list of records.
-     * @param sortedRecords The list of records after sorting.
-     */
-    private void perform2200OutputProcedure(List<CustomerRecord> sortedRecords) throws IOException {
-        // 2200-Output-Procedure.
-        // OPEN OUTPUT OUTFile.
-        outFile = new BufferedWriter(new FileWriter(OUTFILE_PATH));
-        wsOutFileStatus = "00";
-
-        // PERFORM UNTIL WS-SORTFile-EOF
-        // This COBOL loop is replaced by a Java for-each loop over the sorted collection.
-        for (CustomerRecord sortedRecord : sortedRecords) {
-            // Each iteration of this loop represents the combined logic of
-            // 8000-Return-SortFile and 2210-Process-OUTFile-Record.
-
-            // Logic from 8000-Return-SortFile
-            perform8000ReturnSortFile();
-
-            // Logic from 2210-Process-OUTFile-Record
-            perform2210ProcessOutFileRecord(sortedRecord);
-        }
-    }
-
-    /**
-     * Equivalent to 2210-Process-OUTFile-Record.
-     * @param sortFileRecord The current record from the sorted list.
-     */
-    private void perform2210ProcessOutFileRecord(CustomerRecord sortFileRecord) throws IOException {
-        // 2210-Process-OUTFile-Record.
-        // MOVE SORTFile-Customer-Record TO OUTFile-Customer-Record.
-        CustomerRecord outFileRecord = sortFileRecord;
-        // PERFORM 6000-Write-OutFile.
-        perform6000WriteOutFile(outFileRecord);
-    }
-
-    /**
-     * Equivalent to 3000-End-Job paragraph.
-     */
-    private void perform3000EndJob() throws IOException {
-        // 3000-End-Job.
-        System.out.println("3000-End-Job: ");
-        System.out.println("Records returned from sort: " + sdSortFileRecordCnt);
-        System.out.println("Records written to output: " + fdOutFileRecordCnt);
-
-        // CLOSE OUTFile.
-        if (outFile != null) {
-            outFile.close();
-        }
-    }
-
-    /**
-     * Equivalent to 6000-Write-OutFile.
-     * @param record The record to write to the output file.
-     */
-    private void perform6000WriteOutFile(CustomerRecord record) throws IOException {
-        // 6000-Write-OutFile.
+        
+        // 2000-Process
         try {
-            // WRITE OUTFile-Customer-Record.
-            outFile.write(record.toFixedWidthString());
-            outFile.newLine();
-            wsOutFileStatus = "00";
-        } catch (IOException e) {
-            wsOutFileStatus = "30"; // Permanent I/O error
-            // The exception will be caught by the main run() method.
-            // The GOBACK logic is handled by exiting the program.
-            System.out.println("** ERROR **");
-            System.out.println("WRITE OutFile Failed.");
-            System.out.println("File Status: " + wsOutFileStatus);
-            System.exit(1); // Equivalent to GOBACK in an error condition
-        }
-
-        // IF WS-OutFile-Good
-        if ("00".equals(wsOutFileStatus)) {
-            // ADD +1 TO FD-OUTFile-Record-Cnt
-            fdOutFileRecordCnt++;
-        }
-        // The ELSE block is handled by the catch block above.
+            // O verbo SORT do COBOL é uma operação complexa que lê, classifica e processa.
+            // Esta é uma representação de alto nível desse processo em Java.
+        
+            // TODO: Defina uma classe de registro (POJO) para representar a estrutura do INFile e SORTFile.
+            // Exemplo: class SortRecord { private String sortFileCustState; ... getters/setters ... }
+            // List<SortRecord> records = new ArrayList<>();
+        
+            // USING INFile: Lê todos os registros do arquivo de entrada para uma lista.
+            // TODO: Implemente a lógica para ler do "INFile" e popular a lista de registros.
+            // O fdInfileRecordCnt deve ser incrementado aqui para cada registro lido.
+        
+            // ON ASCENDING KEY SORTFile-Cust-State: Classifica a lista.
+            // TODO: Substitua 'SortRecord::getSortFileCustState' pelo getter real do campo de estado.
+            // records.sort(Comparator.comparing(SortRecord::getSortFileCustState));
+        
+            // OUTPUT PROCEDURE 2200-Output-Procedure: Processa os registros classificados.
+            // Em COBOL, este procedimento é chamado para cada registro retornado pelo utilitário de classificação.
+            // Em Java, podemos simular isso iterando pela lista classificada e chamando um método.
+            // TODO: Implemente o método 'outputProcedure' que contém a lógica do
+            // parágrafo COBOL 2200-Output-Procedure.
+            /*
+            for (SortRecord sortedRecord : records) {
+                outputProcedure(sortedRecord); // Este método lidaria com
     }
 
     /**
-     * Equivalent to 8000-Return-SortFile.
-     * In Java, getting the next sorted record is implicit in the for-each loop.
-     * This method simulates the non-I/O parts of the paragraph.
+     * Origem COBOL: END-IF
      */
-    private void perform8000ReturnSortFile() {
-        // 8000-Return-SortFile.
-        // RETURN SORTFile AT END SET WS-SORTFile-EOF TO TRUE
-        // The loop handles the AT END condition.
-
-        // IF WS-SORTFile-Good
-        // We assume the in-memory fetch is always good.
-        // ADD +1 TO SD-SORTFile-Record-Cnt
-        sdSortFileRecordCnt++;
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2200-Output-Procedure
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // OPEN OUTPUT here
+        try {
+            hereWriter = new BufferedWriter(new FileWriter("here.txt"));
+            hereStatus = "00";
+        } catch (IOException e) {
+            hereStatus = "35";
+            throw new RuntimeException("Erro ao criar arquivo: " + e.getMessage());
+        }
+                // CLOSE at
+        try {
+            if (atReader != null) { atReader.close(); atReader = null; }
+            if (atWriter != null) { atWriter.close(); atWriter = null; }
+            atStatus = "00";
+        } catch (IOException e) {
+            atStatus = "30";
+        }
+        // CLOSE End-Job
+        try {
+            if (endJobReader != null) { endJobReader.close(); endJobReader = null; }
+            if (endJobWriter != null) { endJobWriter.close(); endJobWriter = null; }
+            endJobStatus = "00";
+        } catch (IOException e) {
+            endJobStatus = "30";
+        }
+                // OPEN OUTPUT OUTFile
+        try {
+            outfileWriter = new BufferedWriter(new FileWriter("outfile.txt"));
+            outfileStatus = "00";
+        } catch (IOException e) {
+            outfileStatus = "35";
+            throw new RuntimeException("Erro ao criar arquivo: " + e.getMessage());
+        }
+                wsSortfileGood = true;
+                until();
+                var8000ReturnSortfile();
+                var2210ProcessOutfileRecord();
     }
 
     /**
-     * Entry point of the application.
-     * @param args Command line arguments (not used).
+     * Origem COBOL: END-PERFORM
+     */
+    public void endPerform() {
+        // Convertido via LLM (comandos não suportados: 2)
+        {
+            // O parágrafo END-PERFORM em COBOL geralmente contém a lógica de finalização
+            // que é executada após o término de um loop de processamento principal.
+            // Com base nas variáveis fornecidas (contadores de registros), uma ação
+            // comum é exibir um resumo do processamento.
+        
+            // Exibe as contagens finais dos registros processados.
+            // Em um programa COBOL real, isso seria feito com a instrução DISPLAY.
+            System.out.println("Total de registros lidos do arquivo de entrada: " + fdInfileRecordCnt);
+            System.out.println("Total de registros processados pelo sort: " + sdSortfileRecordCnt);
+            System.out.println("Total de registros gravados no arquivo de saída: " + fdOutfileRecordCnt);
+        
+            // TODO: Implementar a lógica para verificar o status final do arquivo (wsFileStatus).
+            // Exemplo: verificar se a última operação de I/O foi bem-sucedida.
+            // if (wsFileStatus.isSuccess()) { ... }
+        
+            // TODO: Implementar o processamento final dos contadores (wsFileCounters).
+            // A estrutura deste objeto é desconhecida, mas poderia envolver a totalização
+            // de valores monetários ou outros contadores.
+        
+            // TODO: Adicionar lógica para fechar arquivos e outros recursos,
+            // o que seria feito com a instrução CLOSE em COBOL.
+        }
+    }
+
+    /**
+     * Origem COBOL: OUTFile-Customer-Record
+     */
+    public void outfileCustomerRecord() {
+        var6000WriteOutfile();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 3000-End-Job
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println("3000-End-Job: ");
+                // CLOSE OUTFile
+        try {
+            if (outfileReader != null) { outfileReader.close(); outfileReader = null; }
+            if (outfileWriter != null) { outfileWriter.close(); outfileWriter = null; }
+            outfileStatus = "00";
+        } catch (IOException e) {
+            outfileStatus = "30";
+        }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6000-Write-OutFile
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE OUTFile-Customer-Record
+        try {
+            outfileCustomerRecordWriter.write(outfileCustomerRecord.toString());
+            outfileCustomerRecordWriter.newLine();
+            outfileCustomerRecordStatus = "00";
+        } catch (IOException e) {
+            outfileCustomerRecordStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                if (wsOutfileGood) {
+                fdOutfileRecordCnt = fdOutfileRecordCnt + +1; // ou fdOutfileRecordCnt.add(+1) para BigDecimal
+                } else {
+                System.out.println("** ERROR **");
+                System.out.println("WRITE OutFile Failed);
+                System.out.println("File Status: " WS-OutFile-Status GOBACK);
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 8000-Return-SortFile
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                wsSortfileEof = true;
+    }
+
+    /**
+     * Origem COBOL: END-RETURN
+     */
+    public void endReturn() {
+        if (wsSortfileGood) {
+                sdSortfileRecordCnt = sdSortfileRecordCnt + +1; // ou sdSortfileRecordCnt.add(+1) para BigDecimal
+                } else {
+                if (wsSortfileEof next sentence) {
+                } else {
+                System.out.println("** ERROR **: 8000-Return-SortFile");
+                System.out.println("Return SORTFile Failed);
+                System.out.println("File Status: " SORT-RETURN);
+                return; // GOBACK
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        // Parágrafo vazio
+    }
+
+    /**
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        System.out.println("Starting SORT3F program conversion.");
-        createDummyInfile();
-        new Sort3f().run();
-        System.out.println("SORT3F program conversion finished.");
+        new Sort3f().goback();
     }
 
-    /**
-     * Helper method to create a dummy input file for testing purposes.
-     */
-    private static void createDummyInfile() {
-        System.out.println("Creating dummy file: " + INFILE_PATH);
-        // Using a record to create the fixed-width string
-        List<String> lines = List.of(
-            new CustomerRecord(101, "JOHN SMITH", "CA").toFixedWidthString(),
-            new CustomerRecord(102, "JANE DOE", "NY").toFixedWidthString(),
-            new CustomerRecord(103, "PETER JONES", "FL").toFixedWidthString(),
-            new CustomerRecord(104, "MARY BROWN", "CA").toFixedWidthString(),
-            new CustomerRecord(105, "BILL WILLIAMS", "TX").toFixedWidthString(),
-            new CustomerRecord(106, "SUE DAVIS", "NY").toFixedWidthString(),
-            new CustomerRecord(107, "CHARLES MILLER", "FL").toFixedWidthString()
-        );
-        try {
-            Files.write(Paths.get(INFILE_PATH), lines);
-        } catch (IOException e) {
-            System.err.println("Failed to create dummy input file: " + e.getMessage());
-            e.printStackTrace();
-            System.exit(1);
-        }
+    // ========== Getters e Setters ==========
+
+    public Object getWsFileStatus() {
+        return this.wsFileStatus;
     }
+    
+    public void setWsFileStatus(Object wsFileStatus) {
+        this.wsFileStatus = wsFileStatus;
+    }
+
+    public Object getWsFileCounters() {
+        return this.wsFileCounters;
+    }
+    
+    public void setWsFileCounters(Object wsFileCounters) {
+        this.wsFileCounters = wsFileCounters;
+    }
+
+    public int getFdInfileRecordCnt() {
+        return this.fdInfileRecordCnt;
+    }
+    
+    public void setFdInfileRecordCnt(int fdInfileRecordCnt) {
+        this.fdInfileRecordCnt = fdInfileRecordCnt;
+    }
+
+    public int getSdSortfileRecordCnt() {
+        return this.sdSortfileRecordCnt;
+    }
+    
+    public void setSdSortfileRecordCnt(int sdSortfileRecordCnt) {
+        this.sdSortfileRecordCnt = sdSortfileRecordCnt;
+    }
+
+    public int getFdOutfileRecordCnt() {
+        return this.fdOutfileRecordCnt;
+    }
+    
+    public void setFdOutfileRecordCnt(int fdOutfileRecordCnt) {
+        this.fdOutfileRecordCnt = fdOutfileRecordCnt;
+    }
+
 }

@@ -4,261 +4,288 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 import java.math.BigDecimal;
-import java.math.MathContext;
 import java.math.RoundingMode;
-import java.text.DecimalFormat;
 
 /**
- * Convertido de: FILECALC
- * This program reads a file of input values into a working storage structure.
- * The operation read into the structure drives the arithmetic.
+ * Classe convertida do programa COBOL: FILECALC
+ * 
+ * Arquivo original: WS64.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Filecalc {
 
-    // --- WORKING-STORAGE SECTION ---
+    // ========== Campos ==========
 
-    /**
-     * Represents the INVALS-WS structure.
-     * 01 INVALS-WS.
-     *     05 OPERATION             PIC X(01).
-     *        88 DO-ADD                      VALUE "A".
-     *        88 DO-SUB                      VALUE "S".
-     *        88 DO-MUL                      VALUE "M".
-     *        88 DO-DIV                      VALUE "D".
-     *        88 DO-SQR                      VALUE "R".
-     *     05  INVALS-1             PIC S99V99.
-     *     05  INVALS-2             PIC S99.
-     *     05  INVALS-RESULT        PIC S99999V99.
-     */
-    static class InvalsWs {
-        char operation;
-        BigDecimal invals1 = BigDecimal.ZERO;
-        BigDecimal invals2 = BigDecimal.ZERO;
-        BigDecimal invalsResult = BigDecimal.ZERO;
+    /** Origem COBOL: INVALS-EOF
+    PIC: X(01) */
+    private String invalsEof;
+    /** Origem COBOL: INVALS-WS */
+    private Object invalsWs;
+    /** Origem COBOL: OPERATION
+    PIC: X(01) */
+    private String operation;
+    /** Origem COBOL: DO-ADD */
+    private Object doAdd;
+    /** Origem COBOL: DO-SUB */
+    private Object doSub;
+    /** Origem COBOL: DO-MUL */
+    private Object doMul;
+    /** Origem COBOL: DO-DIV */
+    private Object doDiv;
+    /** Origem COBOL: DO-SQR */
+    private Object doSqr;
+    /** Origem COBOL: INVALS-1
+    PIC: S99V99 */
+    private BigDecimal invals1;
+    /** Origem COBOL: INVALS-2
+    PIC: S99 */
+    private int invals2;
+    /** Origem COBOL: INVALS-RESULT
+    PIC: S99999V99 */
+    private BigDecimal invalsResult;
+    /** Origem COBOL: INVALS-RESULT-DIS
+    PIC: 99999 */
+    private int invalsResultDis;
+
+    // ========== Construtor ==========
+
+    public Filecalc() {
+        // Inicialização padrão
+        this.invalsEof = "";
+        this.doAdd = A;
+        this.doSub = S;
+        this.doMul = M;
+        this.doDiv = D;
+        this.doSqr = R;
     }
 
-    // End of File switch for INVALS file
-    // 01 INVALS-EOF PIC X(01) VALUE SPACE.
-    private boolean invalsEof = false;
-
-    // Working storage record structure
-    private InvalsWs invalsWs;
-
-    // File reader for INVALS file
-    private BufferedReader invalsReader;
-    private static final String INVALS_FILE_PATH = "invals.dat";
+    // ========== Métodos ==========
 
     /**
-     * Ponto de entrada do programa.
-     * Cria uma instância da classe e executa o método run().
+     * Origem COBOL: GOBACK
+     */
+    public void goback() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 000-Housekeeping
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // INITIALIZE sem variável
+                var300OpenFiles();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: Read
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                var400ReadInvals();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 100-Main
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (doAdd) {
+                var501Add();
+                } else {
+                if (doSub) {
+                var502Subtract();
+                } else {
+                if (doMul) {
+                var503Multiply();
+                } else {
+                if (doDiv) {
+                var504Divide();
+                } else {
+                if (doSqr) {
+                var505Sqrt();
+                System.out.println(invalsResult);
+                System.out.println(invalsResultDis);
+                var400ReadInvals();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 300-Open-Files
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // OPEN INPUT INVALS
+        try {
+            invalsReader = new BufferedReader(new FileReader("invals.txt"));
+            invalsStatus = "00";
+        } catch (IOException e) {
+            invalsStatus = "35"; // Arquivo não encontrado
+            throw new RuntimeException("Erro ao abrir arquivo: " + e.getMessage());
+        }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 400-Read-INVALS
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // READ INVALS
+        try {
+            String invalsRecordLine = invalsReader.readLine();
+            if (invalsRecordLine == null) {
+                invalsStatus = "10"; // End of file
+                invalsEof = true;
+            } else {
+                invalsStatus = "00";
+                invalsWs = invalsRecordLine;
+            }
+        } catch (IOException e) {
+            invalsStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
+        }
+                // TODO: SET não reconhecido: Set AT END Switch AT END
+                invalsEof = "Y";
+    }
+
+    /**
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 501-ADD
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println("Add");
+                // ADD não parseado
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 502-SUBTRACT
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println("Subtract");
+                invals1 = invals1 - invals2; // ou invals1.subtract(invals2) para BigDecimal
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 503-MULTIPLY
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println("Mulitply");
+                invalsResult = invals1 * invals2; // ou invals1.multiply(invals2) para BigDecimal
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 504-DIVIDE
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println("Divide");
+                invalsResult = invals2 / invals1; // ou invals2.divide(invals1, RoundingMode.HALF_UP) para BigDecimal
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 505-SQRT
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println("Square Root");
+                // COMPUTE sem operandos suficientes
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 900-CLOSE-FILES
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // CLOSE INVALS
+        try {
+            if (invalsReader != null) { invalsReader.close(); invalsReader = null; }
+            if (invalsWriter != null) { invalsWriter.close(); invalsWriter = null; }
+            invalsStatus = "00";
+        } catch (IOException e) {
+            invalsStatus = "30";
+        }
+    }
+
+    /**
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        try {
-            new Filecalc().run();
-        } catch (IOException e) {
-            System.err.println("Erro ao processar o arquivo: " + e.getMessage());
-            e.printStackTrace();
-        }
+        new Filecalc().goback();
     }
 
-    /**
-     * Método principal que executa a lógica do programa COBOL.
-     * Equivalente à PROCEDURE DIVISION.
-     */
-    public void run() throws IOException {
-        // O bloco try-with-resources lida com OPEN e CLOSE de arquivos.
-        try (BufferedReader reader = new BufferedReader(new FileReader(INVALS_FILE_PATH))) {
-            this.invalsReader = reader;
+    // ========== Getters e Setters ==========
 
-            // PERFORM 000-Housekeeping.
-            housekeeping();
-
-            // PERFORM 100-Main UNTIL INVALS-EOF = 'Y'.
-            while (!invalsEof) {
-                mainLogic();
-            }
-
-            // PERFORM 900-CLOSE-FILES. (Implícito pelo try-with-resources)
-        }
-        // GOBACK. (Fim do método)
+    public String getInvalsEof() {
+        return this.invalsEof;
+    }
+    
+    public void setInvalsEof(String invalsEof) {
+        this.invalsEof = invalsEof;
     }
 
-    /**
-     * Equivalente ao parágrafo 000-Housekeeping.
-     * Inicializa variáveis e realiza a primeira leitura do arquivo.
-     */
-    private void housekeeping() throws IOException {
-        // INITIALIZE INVALS-WS.
-        this.invalsWs = new InvalsWs();
-
-        // PERFORM 300-OPEN-FILES. (Realizado pelo try-with-resources)
-
-        // Priming Read
-        // PERFORM 400-Read-INVALS.
-        readInvals();
+    public Object getInvalsWs() {
+        return this.invalsWs;
+    }
+    
+    public void setInvalsWs(Object invalsWs) {
+        this.invalsWs = invalsWs;
     }
 
-    /**
-     * Equivalente ao parágrafo 100-Main.
-     * Processa um registro lido do arquivo.
-     */
-    private void mainLogic() throws IOException {
-        // IF DO-ADD PERFORM 501-ADD
-        // ELSE IF DO-SUB PERFORM 502-SUBTRACT
-        // ...
-        switch (invalsWs.operation) {
-            case 'A': // 88 DO-ADD
-                add();
-                break;
-            case 'S': // 88 DO-SUB
-                subtract();
-                break;
-            case 'M': // 88 DO-MUL
-                multiply();
-                break;
-            case 'D': // 88 DO-DIV
-                divide();
-                break;
-            case 'R': // 88 DO-SQR
-                sqrt();
-                break;
-            default:
-                System.err.println("Operação inválida: " + invalsWs.operation);
-                break;
-        }
-
-        // DISPLAY INVALS-RESULT.
-        System.out.println(invalsWs.invalsResult.toPlainString());
-
-        // DISPLAY INVALS-RESULT-DIS.
-        System.out.println(formatResultDisplay(invalsWs.invalsResult));
-
-        // PERFORM 400-Read-INVALS.
-        readInvals();
+    public String getOperation() {
+        return this.operation;
+    }
+    
+    public void setOperation(String operation) {
+        this.operation = operation;
     }
 
-    /**
-     * Equivalente ao parágrafo 400-Read-INVALS.
-     * Lê uma linha do arquivo de entrada e a parseia para a estrutura InvalsWs.
-     */
-    private void readInvals() throws IOException {
-        // READ INVALS INTO INVALS-WS
-        String line = invalsReader.readLine();
-
-        if (line == null) {
-            // AT END MOVE "Y" TO INVALS-EOF
-            this.invalsEof = true;
-        } else {
-            if (line.length() >= 7) {
-                // Parse OPERATION PIC X(01)
-                invalsWs.operation = line.charAt(0);
-                // Parse INVALS-1 PIC S99V99 (4 chars)
-                invalsWs.invals1 = parsePicS9(line.substring(1, 5), 2);
-                // Parse INVALS-2 PIC S99 (2 chars)
-                invalsWs.invals2 = parsePicS9(line.substring(5, 7), 0);
-            } else {
-                System.err.println("Registro inválido, muito curto: " + line);
-                // Trata como fim de arquivo para evitar loop infinito
-                this.invalsEof = true;
-            }
-        }
-        // END-READ.
+    public Object getDoAdd() {
+        return this.doAdd;
+    }
+    
+    public void setDoAdd(Object doAdd) {
+        this.doAdd = doAdd;
     }
 
-    /**
-     * Equivalente ao parágrafo 501-ADD.
-     */
-    private void add() {
-        // DISPLAY "Add".
-        System.out.println("Add");
-        // ADD INVALS-1, INVALS-2 GIVING INVALS-RESULT
-        invalsWs.invalsResult = invalsWs.invals1.add(invalsWs.invals2);
+    public Object getDoSub() {
+        return this.doSub;
+    }
+    
+    public void setDoSub(Object doSub) {
+        this.doSub = doSub;
     }
 
-    /**
-     * Equivalente ao parágrafo 502-SUBTRACT.
-     */
-    private void subtract() {
-        // DISPLAY "Subtract".
-        System.out.println("Subtract");
-        // SUBTRACT INVALS-2 FROM INVALS-1 GIVING INVALS-RESULT
-        invalsWs.invalsResult = invalsWs.invals1.subtract(invalsWs.invals2);
+    public Object getDoMul() {
+        return this.doMul;
+    }
+    
+    public void setDoMul(Object doMul) {
+        this.doMul = doMul;
     }
 
-    /**
-     * Equivalente ao parágrafo 503-MULTIPLY.
-     */
-    private void multiply() {
-        // DISPLAY "Mulitply".
-        System.out.println("Multiply");
-        // MULTIPLY INVALS-1 BY INVALS-2 GIVING INVALS-RESULT
-        invalsWs.invalsResult = invalsWs.invals1.multiply(invalsWs.invals2);
+    public Object getDoDiv() {
+        return this.doDiv;
+    }
+    
+    public void setDoDiv(Object doDiv) {
+        this.doDiv = doDiv;
     }
 
-    /**
-     * Equivalente ao parágrafo 504-DIVIDE.
-     */
-    private void divide() {
-        // DISPLAY "Divide".
-        System.out.println("Divide");
-        if (invalsWs.invals1.signum() == 0) {
-            System.err.println("Erro: Divisão por zero.");
-            invalsWs.invalsResult = BigDecimal.ZERO;
-        } else {
-            // DIVIDE INVALS-2 BY INVALS-1 GIVING INVALS-RESULT
-            // O resultado PIC S99999V99 tem 2 casas decimais.
-            invalsWs.invalsResult = invalsWs.invals2.divide(invalsWs.invals1, 2, RoundingMode.HALF_UP);
-        }
+    public Object getDoSqr() {
+        return this.doSqr;
+    }
+    
+    public void setDoSqr(Object doSqr) {
+        this.doSqr = doSqr;
     }
 
-    /**
-     * Equivalente ao parágrafo 505-SQRT.
-     */
-    private void sqrt() {
-        // DISPLAY "Square Root".
-        System.out.println("Square Root");
-        if (invalsWs.invals1.signum() < 0) {
-            System.err.println("Erro: Raiz quadrada de número negativo.");
-            invalsWs.invalsResult = BigDecimal.ZERO;
-        } else {
-            // COMPUTE INVALS-RESULT = FUNCTION SQRT(INVALS-1).
-            // MathContext define a precisão para o cálculo intermediário.
-            // setScale ajusta o resultado final para 2 casas decimais.
-            invalsWs.invalsResult = invalsWs.invals1.sqrt(new MathContext(15))
-                                                    .setScale(2, RoundingMode.HALF_UP);
-        }
+    public BigDecimal getInvals1() {
+        return this.invals1;
+    }
+    
+    public void setInvals1(BigDecimal invals1) {
+        this.invals1 = invals1;
     }
 
-    // --- Métodos Utilitários ---
-
-    /**
-     * Faz o parsing de uma string numérica (sem sinal explícito) para BigDecimal,
-     * aplicando a escala apropriada (casas decimais).
-     * @param text A string contendo apenas dígitos.
-     * @param scale O número de casas decimais (posição do 'V' na PIC).
-     * @return O valor BigDecimal correspondente.
-     */
-    private BigDecimal parsePicS9(String text, int scale) {
-        try {
-            long longValue = Long.parseLong(text.trim());
-            return BigDecimal.valueOf(longValue).movePointLeft(scale);
-        } catch (NumberFormatException e) {
-            System.err.println("Erro de formatação numérica ao parsear: " + text);
-            return BigDecimal.ZERO;
-        }
+    public int getInvals2() {
+        return this.invals2;
+    }
+    
+    public void setInvals2(int invals2) {
+        this.invals2 = invals2;
     }
 
-    /**
-     * Formata um valor BigDecimal de acordo com a máscara COBOL PIC 99999.99+.
-     * O sinal '+' ou '-' é exibido no final.
-     * @param value O valor a ser formatado.
-     * @return A string formatada.
-     */
-    private String formatResultDisplay(BigDecimal value) {
-        // Formato para 5 dígitos inteiros e 2 decimais, preenchido com zeros.
-        DecimalFormat df = new DecimalFormat("00000.00");
-        String formattedNumber = df.format(value.abs());
-        String sign = (value.signum() < 0) ? "-" : "+";
-        return formattedNumber + sign;
+    public BigDecimal getInvalsResult() {
+        return this.invalsResult;
     }
+    
+    public void setInvalsResult(BigDecimal invalsResult) {
+        this.invalsResult = invalsResult;
+    }
+
+    public int getInvalsResultDis() {
+        return this.invalsResultDis;
+    }
+    
+    public void setInvalsResultDis(int invalsResultDis) {
+        this.invalsResultDis = invalsResultDis;
+    }
+
 }

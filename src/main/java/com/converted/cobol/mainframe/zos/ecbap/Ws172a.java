@@ -6,488 +6,1538 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.math.BigDecimal;
-import java.math.RoundingMode;
-import java.text.DecimalFormat;
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
 import java.util.Arrays;
-import java.util.Set;
 
 /**
- * Convertido de: WS172A
- * Description: Program to print Student Course Records.
+ * Classe convertida do programa COBOL: WS172A
+ * 
+ * Arquivo original: WS172A.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Ws172a {
 
-    // --- File Configuration ---
-    private static final String STCOURS_FILENAME = "STCOURS.dat";
-    private static final String ERRFILE_FILENAME = "ERRFILE.dat";
-    private static final String RPTFILE_FILENAME = "student-grade-report.rpt";
+    // ========== Campos ==========
 
-    // --- Data Structures for File Records ---
+    /** Origem COBOL: WS-FILE-STATUS */
+    private Object wsFileStatus;
+    /** Origem COBOL: WS-File-Counters */
+    private Object wsFileCounters;
+    /** Origem COBOL: FD-STCOURS-Record-Cnt
+    PIC: S9(4) */
+    private int fdStcoursRecordCnt;
+    /** Origem COBOL: FD-ERRFILE-Record-Cnt
+    PIC: S9(4) */
+    private int fdErrfileRecordCnt;
+    /** Origem COBOL: FD-Report-Record-Cnt
+    PIC: S9(4) */
+    private int fdReportRecordCnt;
+    /** Origem COBOL: WS-Program-Storage */
+    private Object wsProgramStorage;
+    /** Origem COBOL: WS-Total-Courses-Cnt
+    PIC: S9(4) */
+    private int wsTotalCoursesCnt;
+    /** Origem COBOL: WS-Total-Grades-Cnt
+    PIC: S9(4) */
+    private int wsTotalGradesCnt;
+    /** Origem COBOL: WS-Hold-QPA
+    PIC: S9V99 */
+    private BigDecimal wsHoldQpa;
+    /** Origem COBOL: WS-Highest-QPA
+    PIC: S9V99 */
+    private BigDecimal wsHighestQpa;
+    /** Origem COBOL: WS-High-Name
+    PIC: X(20) */
+    private String wsHighName;
+    /** Origem COBOL: WS-Lowest-QPA
+    PIC: S9V99 */
+    private BigDecimal wsLowestQpa;
+    /** Origem COBOL: WS-Low-Name
+    PIC: X(20) */
+    private String wsLowName;
+    /** Origem COBOL: WS-Stdt-Course-Table-Storage */
+    private Object wsStdtCourseTableStorage;
+    /** Origem COBOL: WS-Student-Sub
+    PIC: 99 */
+    private int wsStudentSub;
+    /** Origem COBOL: WS-Courses-Sub
+    PIC: 99 */
+    private int wsCoursesSub;
+    /** Origem COBOL: WS-Stdt-Course-Counters
+    OCCURS 5 TIMES */
+    private Object[] wsStdtCourseCounters;
+    /** Origem COBOL: WS-Stdt-Course-Cnt
+    PIC: S9(4) */
+    private int wsStdtCourseCnt;
+    /** Origem COBOL: WS-Stdt-Grade-Tot
+    PIC: S9(4) */
+    private int wsStdtGradeTot;
+    /** Origem COBOL: WS-Stdt-Course-Table
+    OCCURS 5 TIMES */
+    private Object[] wsStdtCourseTable;
+    /** Origem COBOL: WS-Student-Name
+    PIC: X(20) */
+    private String wsStudentName;
+    /** Origem COBOL: WS-Student-Courses */
+    private Object wsStudentCourses;
+    /** Origem COBOL: WS-Student-Course-Table
+    OCCURS 6 TIMES */
+    private Object[] wsStudentCourseTable;
+    /** Origem COBOL: WS-Course-Nbr
+    PIC: X(7) */
+    private String wsCourseNbr;
+    /** Origem COBOL: WS-Course-Grade
+    PIC: X(1) */
+    private String wsCourseGrade;
+    /** Origem COBOL: WS-Valid-Grade */
+    private Object wsValidGrade;
+    /** Origem COBOL: CURRENT-DATE-AND-TIME */
+    private Object currentDateAndTime;
+    /** Origem COBOL: R1-Counters */
+    private Object r1Counters;
+    /** Origem COBOL: R1-Max-Lines
+    PIC: S9(4) */
+    private int r1MaxLines;
+    /** Origem COBOL: R1-Line-Count
+    PIC: S9(4) */
+    private int r1LineCount;
+    /** Origem COBOL: R1-Line-Advance
+    PIC: S9(4) */
+    private int r1LineAdvance;
+    /** Origem COBOL: R1-Page-Count
+    PIC: S9(4) */
+    private int r1PageCount;
+    /** Origem COBOL: R1-Lines-Written
+    PIC: S9(4) */
+    private int r1LinesWritten;
+    /** Origem COBOL: R1-Page-Header */
+    private Object r1PageHeader;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(006) */
+    private String filler783;
+    /** Origem COBOL: R1-HDR-DATE */
+    private Object r1HdrDate;
+    /** Origem COBOL: R1-HDR-YY
+    PIC: 9(4) */
+    private int r1HdrYy;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(1) */
+    private String filler784;
+    /** Origem COBOL: R1-HDR-MM
+    PIC: 9(2) */
+    private int r1HdrMm;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(1) */
+    private String filler785;
+    /** Origem COBOL: R1-HDR-DD
+    PIC: 9(2) */
+    private int r1HdrDd;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(014) */
+    private String filler786;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(024) */
+    private String filler787;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(016) */
+    private String filler788;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(005) */
+    private String filler789;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(001) */
+    private String filler790;
+    /** Origem COBOL: R1-HDR-Page-Count
+    PIC: ZZ9 */
+    private String r1HdrPageCount;
+    /** Origem COBOL: R1-Column-Header1 */
+    private Object r1ColumnHeader1;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(080) */
+    private String filler791;
+    /** Origem COBOL: R1-Detail-Line1 */
+    private Object r1DetailLine1;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(013) */
+    private String filler792;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(001) */
+    private String filler793;
+    /** Origem COBOL: R1-Student-Name
+    PIC: X(020) */
+    private String r1StudentName;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(046) */
+    private String filler794;
+    /** Origem COBOL: R1-Detail-Line2 */
+    private Object r1DetailLine2;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(006) */
+    private String filler795;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(007) */
+    private String filler796;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(001) */
+    private String filler797;
+    /** Origem COBOL: R1-Course-Name
+    PIC: X(007) */
+    private String r1CourseName;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(005) */
+    private String filler798;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(006) */
+    private String filler799;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(001) */
+    private String filler800;
+    /** Origem COBOL: R1-Grade
+    PIC: X */
+    private String r1Grade;
+    /** Origem COBOL: R1-Grade-Valid
+    PIC: X */
+    private String r1GradeValid;
+    /** Origem COBOL: R1-Detail-Line3 */
+    private Object r1DetailLine3;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(031) */
+    private String filler801;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler802;
+    /** Origem COBOL: R1-Stdt-Avg-QPA
+    PIC: 9 */
+    private int r1StdtAvgQpa;
+    /** Origem COBOL: R1-Footer1 */
+    private Object r1Footer1;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(031) */
+    private String filler803;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler804;
+    /** Origem COBOL: R1-Total-Recs-Read
+    PIC: ZZ9 */
+    private String r1TotalRecsRead;
+    /** Origem COBOL: R1-Footer2 */
+    private Object r1Footer2;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(031) */
+    private String filler805;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler806;
+    /** Origem COBOL: R1-Stdt-High-QPA
+    PIC: X(20) */
+    private String r1StdtHighQpa;
+    /** Origem COBOL: R1-Footer3 */
+    private Object r1Footer3;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(031) */
+    private String filler807;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler808;
+    /** Origem COBOL: R1-Stdt-Low-QPA
+    PIC: X(20) */
+    private String r1StdtLowQpa;
+    /** Origem COBOL: R1-Footer4 */
+    private Object r1Footer4;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(031) */
+    private String filler809;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler810;
+    /** Origem COBOL: R1-Avg-QPA
+    PIC: 9 */
+    private int r1AvgQpa;
+    /** Origem COBOL: R1-Footer-Type-Print-Line */
+    private Object r1FooterTypePrintLine;
+    /** Origem COBOL: R1-Footer-Print-Message */
+    private Object r1FooterPrintMessage;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(19) */
+    private String filler811;
+    /** Origem COBOL: R1-Footer-Type
+    PIC: X(10) */
+    private String r1FooterType;
+    /** Origem COBOL: R1-Footer-End
+    PIC: X(02) */
+    private String r1FooterEnd;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler812;
+    /** Origem COBOL: R1-Footer-Print-Number
+    PIC: ZZ9 */
+    private String r1FooterPrintNumber;
+    /** Origem COBOL: EOJ-Display-Messages */
+    private Object eojDisplayMessages;
+    /** Origem COBOL: EOJ-End-Message
+    PIC: X(040) */
+    private String eojEndMessage;
+    /** Origem COBOL: EOJ-Print-Message
+    PIC: X(40) */
+    private String eojPrintMessage;
+    /** Origem COBOL: EOJ-Print-Number
+    PIC: ZZ,ZZ9 */
+    private String eojPrintNumber;
+    /** Origem COBOL: EOJ-Print-Money
+    PIC: $$,$$9 */
+    private String eojPrintMoney;
 
-    /**
-     * Represents a course record from the input file.
-     * Corresponds to FD-Student-Course-Table OCCURS 6 TIMES.
-     */
-    private static class FdStudentCourse {
-        String fdCourseNbr = ""; // PIC X(7)
-        String fdCourseGrade = ""; // PIC X(1)
-    }
+    // ========== Construtor ==========
 
-    /**
-     * Represents a full student record from the STCOURS file.
-     * Corresponds to 01 FD-Student-Record.
-     */
-    private static class FdStudentRecord {
-        String fdStudentName = ""; // PIC X(20)
-        FdStudentCourse[] fdStudentCourses = new FdStudentCourse[6];
-        String filler1 = ""; // PIC X(12)
-
-        public FdStudentRecord() {
-            for (int i = 0; i < 6; i++) {
-                fdStudentCourses[i] = new FdStudentCourse();
-            }
-        }
-
-        public static FdStudentRecord fromString(String line) {
-            FdStudentRecord rec = new FdStudentRecord();
-            if (line.length() >= 80) {
-                rec.fdStudentName = line.substring(0, 20);
-                for (int i = 0; i < 6; i++) {
-                    int base = 20 + (i * 8);
-                    rec.fdStudentCourses[i].fdCourseNbr = line.substring(base, base + 7);
-                    rec.fdStudentCourses[i].fdCourseGrade = line.substring(base + 7, base + 8);
-                }
-                rec.filler1 = line.substring(68, 80);
-            }
-            return rec;
-        }
-    }
-
-    // --- Data Structures for Working-Storage ---
-
-    /**
-     * Corresponds to WS-Student-Course-Table OCCURS 6 TIMES (nested).
-     */
-    private static class WsStudentCourse {
-        String wsCourseNbr = ""; // PIC X(7)
-        String wsCourseGrade = ""; // PIC X(1)
-    }
-
-    /**
-     * Corresponds to WS-Stdt-Course-Table OCCURS 5 TIMES.
-     */
-    private static class WsStdtCourseTable {
-        String wsStudentName = ""; // PIC X(20)
-        WsStudentCourse[] wsStudentCourses = new WsStudentCourse[6];
-
-        public WsStdtCourseTable() {
-            for (int i = 0; i < 6; i++) {
-                wsStudentCourses[i] = new WsStudentCourse();
-            }
-        }
-    }
-
-    /**
-     * Corresponds to WS-Stdt-Course-Counters OCCURS 5 TIMES.
-     */
-    private static class WsStdtCourseCounters {
-        int wsStdtCourseCnt = 0; // PIC S9(4) COMP
-        int wsStdtGradeTot = 0; // PIC S9(4) COMP
-    }
-
-    // --- Working-Storage Variables ---
-
-    // WS-FILE-STATUS
-    private boolean wsStcoursEof = false;
-
-    // WS-File-Counters
-    private int fdStcoursRecordCnt = 0;
-    private int fdErrfileRecordCnt = 0;
-    // private int fdReportRecordCnt = 0; // Not used in logic
-
-    // WS-Program-Storage
-    private int wsTotalCoursesCnt = 0;
-    private int wsTotalGradesCnt = 0;
-    private BigDecimal wsHoldQpa = BigDecimal.ZERO;
-    private BigDecimal wsHighestQpa = BigDecimal.ZERO;
-    private String wsHighName = "";
-    private BigDecimal wsLowestQpa = new BigDecimal("9.99");
-    private String wsLowName = "";
-
-    // WS-Stdt-Course-Table-Storage
-    private int wsStudentSub; // Loop counter (1-based)
-    private int wsCoursesSub; // Loop counter (1-based)
-    private final WsStdtCourseCounters[] wsStdtCourseCounters = new WsStdtCourseCounters[5];
-    private final WsStdtCourseTable[] wsStdtCourseTable = new WsStdtCourseTable[5];
-
-    // CURRENT-DATE-AND-TIME
-    private LocalDate currentDate;
-
-    // R1-Counters
-    private static final int R1_MAX_LINES = 60;
-    private int r1LineCount = 0;
-    private int r1PageCount = 0;
-    // private int r1LinesWritten = 0; // Not used in logic
-
-    // 88 level condition for WS-Valid-Grade
-    private static final Set<String> VALID_GRADES = Set.of("A", "B", "C", "D", "F");
-
-    // Parsed record from input file
-    private FdStudentRecord fdStudentRecord;
-
-    // --- Formatters for Edited PIC clauses ---
-    private static final DateTimeFormatter DATE_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd");
-    private static final DecimalFormat PAGE_FORMAT = new DecimalFormat("##0");
-    private static final DecimalFormat QPA_FORMAT = new DecimalFormat("0.00");
-    private static final DecimalFormat TOTAL_RECS_FORMAT = new DecimalFormat("##0");
-
-    /**
-     * Constructor to initialize arrays.
-     */
     public Ws172a() {
-        for (int i = 0; i < 5; i++) {
-            wsStdtCourseCounters[i] = new WsStdtCourseCounters();
-            wsStdtCourseTable[i] = new WsStdtCourseTable();
-        }
+        // Inicialização padrão
+        this.fdStcoursRecordCnt = 0;
+        this.fdErrfileRecordCnt = 0;
+        this.fdReportRecordCnt = 0;
+        this.wsTotalCoursesCnt = 0;
+        this.wsTotalGradesCnt = 0;
+        this.wsHoldQpa = new BigDecimal("0");
+        this.wsHighestQpa = new BigDecimal("0");
+        this.wsHighName = "";
+        this.wsLowestQpa = new BigDecimal("9");
+        this.wsLowName = "";
+        this.wsStudentSub = 0;
+        this.wsCoursesSub = 0;
+        this.wsStdtCourseCounters = new Object[5];
+        this.wsStdtCourseCnt = 0;
+        this.wsStdtGradeTot = 0;
+        this.wsStdtCourseTable = new Object[5];
+        this.wsStudentCourseTable = new Object[6];
+        this.r1MaxLines = 60;
+        this.r1LineCount = 0;
+        this.r1LineAdvance = 0;
+        this.r1PageCount = 0;
+        this.r1LinesWritten = 0;
+        this.filler783 = "Date:";
+        this.filler784 = "-";
+        this.filler785 = "-";
+        this.filler786 = "";
+        this.filler788 = "";
+        this.filler789 = "Page:";
+        this.filler790 = "";
+        this.filler791 = "";
+        this.filler793 = "";
+        this.filler794 = "";
+        this.filler795 = "";
+        this.filler797 = "";
+        this.filler798 = "";
+        this.filler800 = "";
+        this.filler802 = "";
+        this.filler804 = "";
+        this.filler806 = "";
+        this.filler808 = "";
+        this.filler810 = "";
+        this.filler811 = "";
+        this.filler812 = "";
+        this.r1FooterPrintNumber = "ZERO";
+        this.eojPrintMessage = "";
+        this.eojPrintNumber = "ZERO";
+        this.eojPrintMoney = "ZERO";
     }
 
-    /**
-     * Main execution logic, equivalent to PROCEDURE DIVISION.
-     */
-    public void run() {
-        try (BufferedReader stcoursReader = new BufferedReader(new FileReader(STCOURS_FILENAME));
-             BufferedWriter errfileWriter = new BufferedWriter(new FileWriter(ERRFILE_FILENAME));
-             BufferedWriter rptfileWriter = new BufferedWriter(new FileWriter(RPTFILE_FILENAME))) {
-
-            // Corresponds to 0000-Mainline
-            perform1000BeginJob(rptfileWriter);
-            perform2000Process(stcoursReader, errfileWriter, rptfileWriter);
-            perform3000EndJob(rptfileWriter);
-
-        } catch (IOException e) {
-            System.err.println("Error during file processing: " + e.getMessage());
-            e.printStackTrace();
-        }
-        // Corresponds to GOBACK
-        System.out.println("*** Program WS172A - End of Run ***");
-    }
+    // ========== Métodos ==========
 
     /**
-     * Corresponds to 1000-Begin-Job.
+     * Origem COBOL: GOBACK
      */
-    private void perform1000BeginJob(BufferedWriter rptfileWriter) throws IOException {
-        // OPEN statements are handled by try-with-resources
-        perform6101SetupR1();
-        perform6110WriteR1PageHeader(rptfileWriter);
-        perform5000ReadStcours(stcoursReader);
-    }
-
-    /**
-     * Corresponds to 2000-Process.
-     */
-    private void perform2000Process(BufferedReader stcoursReader, BufferedWriter errfileWriter, BufferedWriter rptfileWriter) throws IOException {
-        // PERFORM 2100-Process-STCOURS-Records VARYING WS-Student-Sub FROM 1 BY 1 UNTIL WS-STCOURS-EOF OR WS-Student-Sub > 5
-        for (wsStudentSub = 1; wsStudentSub <= 5 && !wsStcoursEof; wsStudentSub++) {
-            perform2100ProcessStcoursRecords(stcoursReader, errfileWriter, rptfileWriter);
-        }
-    }
-
-    /**
-     * Corresponds to 2100-Process-STCOURS-Records.
-     */
-    private void perform2100ProcessStcoursRecords(BufferedReader stcoursReader, BufferedWriter errfileWriter, BufferedWriter rptfileWriter) throws IOException {
-        // INITIALIZE WS-Stdt-Course-Table(WS-Student-Sub)
-        int studentIdx = wsStudentSub - 1;
-        wsStdtCourseTable[studentIdx] = new WsStdtCourseTable();
-        wsStdtCourseCounters[studentIdx] = new WsStdtCourseCounters();
-
-        // MOVE FD-Student-Record TO WS-Stdt-Course-Table(WS-Student-Sub)
-        wsStdtCourseTable[studentIdx].wsStudentName = fdStudentRecord.fdStudentName;
-        for (int i = 0; i < 6; i++) {
-            wsStdtCourseTable[studentIdx].wsStudentCourses[i].wsCourseNbr = fdStudentRecord.fdStudentCourses[i].fdCourseNbr;
-            wsStdtCourseTable[studentIdx].wsStudentCourses[i].wsCourseGrade = fdStudentRecord.fdStudentCourses[i].fdCourseGrade;
-        }
-
-        perform2110PrintStdtDetailReport(stcoursReader, errfileWriter, rptfileWriter);
-        perform2110PrintStdtTotalReport(rptfileWriter);
-    }
-
-    /**
-     * Corresponds to 2110-Print-Stdt-Detail-Report.
-     */
-    private void perform2110PrintStdtDetailReport(BufferedReader stcoursReader, BufferedWriter errfileWriter, BufferedWriter rptfileWriter) throws IOException {
-        int studentIdx = wsStudentSub - 1;
-
-        // Format and write R1-Detail-Line1
-        String studentName = wsStdtCourseTable[studentIdx].wsStudentName;
-        String detailLine1 = String.format("%-13s %-20s%46s", "Student Name:", studentName, "");
-        perform6100WriteR1(rptfileWriter, detailLine1, 1);
-
-        // PERFORM VARYING WS-Courses-Sub FROM 1 BY 1 UNTIL WS-Courses-Sub > 6
-        for (wsCoursesSub = 1; wsCoursesSub <= 6; wsCoursesSub++) {
-            int courseIdx = wsCoursesSub - 1;
-            String courseNbr = wsStdtCourseTable[studentIdx].wsStudentCourses[courseIdx].wsCourseNbr;
-
-            if (!courseNbr.isBlank()) {
-                String courseGrade = wsStdtCourseTable[studentIdx].wsStudentCourses[courseIdx].wsCourseGrade;
-                String gradeValidMarker = " ";
-
-                if (VALID_GRADES.contains(courseGrade)) {
-                    perform2120CalculateGrades();
-                } else {
-                    gradeValidMarker = "*";
-                    System.out.println("There was an incorrect grade assigned.");
-                    System.out.println("Please check the report for the *.");
-                    System.out.println("And the ERRFILE for the actual record.");
-                    perform6200WriteErrfile(errfileWriter, "INVALID GRADE");
-                    // Reconstruct the original record string to write to the error file
-                    StringBuilder originalRecord = new StringBuilder(80);
-                    originalRecord.append(String.format("%-20s", fdStudentRecord.fdStudentName));
-                    for(FdStudentCourse course : fdStudentRecord.fdStudentCourses) {
-                        originalRecord.append(String.format("%-7s", course.fdCourseNbr));
-                        originalRecord.append(String.format("%-1s", course.fdCourseGrade));
-                    }
-                    originalRecord.append(String.format("%-12s", fdStudentRecord.filler1));
-                    perform6200WriteErrfile(errfileWriter, originalRecord.toString());
-                }
-                // Format and write R1-Detail-Line2
-                String detailLine2 = String.format("%6s%-7s %-7s%5s%-6s %-1s%s",
-                        "", "Course:", courseNbr, "", "Grade:", courseGrade, gradeValidMarker);
-                perform6100WriteR1(rptfileWriter, detailLine2, 1);
-            } else {
-                // MOVE 7 TO WS-Courses-Sub (Breaks the loop)
-                break;
+    public void goback() {
+        // Convertido via LLM (comandos não suportados: 1)
+        {
+            // O parágrafo COBOL '1000-Begin-Job' normalmente lida com a inicialização.
+            // A instrução 'OPEN' em COBOL é traduzida para a criação de leitores/escritores de arquivos em Java.
+            // O uso de um bloco try-with-resources é recomendado para garantir que os arquivos sejam fechados.
+        
+            try {
+                // OPEN INPUT STCOURS
+                // TODO: Especifique o caminho real e a classe Reader apropriada para o arquivo STCOURS.
+                // Exemplo: stcoursReader = new BufferedReader(new FileReader("STCOURS.DAT"));
+                System.out.println("Abrindo o arquivo STCOURS para entrada.");
+        
+                // OPEN OUTPUT ERRFILE
+                // TODO: Especifique o caminho real e a classe Writer apropriada para o arquivo ERRFILE.
+                // Exemplo: errfileWriter = new BufferedWriter(new FileWriter("ERRFILE.DAT"));
+                System.out.println("Abrindo o arquivo ERRFILE para saída.");
+        
+                // Em COBOL, o status do arquivo (wsFileStatus) seria verificado aqui.
+                // Em Java, uma exceção (IOException) é lançada em caso de falha,
+                // que é capturada no bloco catch abaixo.
+                // wsFileStatus = "00"; // Supondo sucesso
+        
+            } catch (java.io.IOException e) {
+                System.err.println("Erro ao abrir os arquivos: " + e.getMessage());
+                // TODO: Defina wsFileStatus com um código de erro apropriado, espelhando a lógica COBOL.
+                // wsFileStatus = "39"; // Exemplo de código de erro para falha na abertura
+                
+                // TODO: Implemente a lógica de tratamento de erro ou encerramento do programa.
+                e.printStackTrace();
             }
         }
-        perform5000ReadStcours(stcoursReader);
     }
 
     /**
-     * Corresponds to 2120-Calculate-Grades.
+     * Origem COBOL: RPTFILE
      */
-    private void perform2120CalculateGrades() {
-        int studentIdx = wsStudentSub - 1;
-        int courseIdx = wsCoursesSub - 1;
-        String grade = wsStdtCourseTable[studentIdx].wsStudentCourses[courseIdx].wsCourseGrade;
-
-        switch (grade) {
-            case "A":
-                wsTotalGradesCnt += 4;
-                wsStdtCourseCounters[studentIdx].wsStdtGradeTot += 4;
-                wsTotalCoursesCnt++;
-                wsStdtCourseCounters[studentIdx].wsStdtCourseCnt++;
-                break;
-            case "B":
-                wsTotalGradesCnt += 3;
-                wsStdtCourseCounters[studentIdx].wsStdtGradeTot += 3;
-                wsTotalCoursesCnt++;
-                wsStdtCourseCounters[studentIdx].wsStdtCourseCnt++;
-                break;
-            case "C":
-                wsTotalGradesCnt += 2;
-                wsStdtCourseCounters[studentIdx].wsStdtGradeTot += 2;
-                wsTotalCoursesCnt++;
-                wsStdtCourseCounters[studentIdx].wsStdtCourseCnt++;
-                break;
-            case "D":
-                wsTotalGradesCnt += 1;
-                wsStdtCourseCounters[studentIdx].wsStdtGradeTot += 1;
-                wsTotalCoursesCnt++;
-                wsStdtCourseCounters[studentIdx].wsStdtCourseCnt++;
-                break;
-            case "F":
-                wsTotalCoursesCnt++;
-                wsStdtCourseCounters[studentIdx].wsStdtCourseCnt++;
-                break;
-            default:
-                // CONTINUE
-                break;
-        }
+    public void rptfile() {
+        var6101SetupR1();
+                var6110WriteR1PageHeader();
+                var5000ReadStcours();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2000-Process
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                for (wsStudentSub = 1; !(wsStcoursEof || wsStudentSub > var5); wsStudentSub += 1) { var2100ProcessStcoursRecords(); }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2100-Process-STCOURS-Records
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // INITIALIZE sem variável
+                wsStdtCourseTable(wsStudentSub) = fdStudentRecord;
+                var2110PrintStdtDetailReport();
+                var2110PrintStdtTotalReport();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2110-Print-Stdt-Detail-Report
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // MOVE sem operandos suficientes
     }
 
     /**
-     * Corresponds to 2110-Print-Stdt-Total-Report.
+     * Origem COBOL: R1-Student-Name
      */
-    private void perform2110PrintStdtTotalReport(BufferedWriter rptfileWriter) throws IOException {
-        int studentIdx = wsStudentSub - 1;
-        int gradeTot = wsStdtCourseCounters[studentIdx].wsStdtGradeTot;
-        int courseCnt = wsStdtCourseCounters[studentIdx].wsStdtCourseCnt;
-
-        // COMPUTE WS-Hold-QPA
-        if (courseCnt > 0) {
-            wsHoldQpa = new BigDecimal(gradeTot)
-                    .divide(new BigDecimal(courseCnt), 2, RoundingMode.HALF_UP);
-        } else {
-            wsHoldQpa = BigDecimal.ZERO;
-        }
-
-        // Format and write R1-Detail-Line3
-        String detailLine3 = String.format("%31s %s", "Student's QPA:", QPA_FORMAT.format(wsHoldQpa));
-        perform6100WriteR1(rptfileWriter, detailLine3, 1);
-        perform6100WriteR1(rptfileWriter, "", 1); // Blank line
-
-        // Check for highest QPA
-        if (wsHoldQpa.compareTo(wsHighestQpa) > 0) {
-            wsHighestQpa = wsHoldQpa;
-            wsHighName = wsStdtCourseTable[studentIdx].wsStudentName;
-        }
-
-        // Check for lowest QPA
-        if (wsHoldQpa.compareTo(wsLowestQpa) < 0) {
-            wsLowestQpa = wsHoldQpa;
-            wsLowName = wsStdtCourseTable[studentIdx].wsStudentName;
-        }
+    public void r1StudentName() {
+        r1PrintLine = r1DetailLine1;
+                var6100WriteR1();
+                varying();
+                if (wsCourseNbr (wsStudentSub, wsCoursesSub) > spaces) {
+                r1CourseName = wsCourseNbr (wsStudentSub, wsCoursesSub);
+                r1Grade = wsCourseGrade (wsStudentSub, wsCoursesSub);
+                if (wsValidGrade (wsStudentSub, wsCoursesSub)) {
+                r1GradeValid = "";
+                var2120CalculateGrades();
+                } else {
+                r1GradeValid = "*";
+                System.out.println("There was an incorrect grade assigned);
+                System.out.println("Please check the report for the *);
+                System.out.println("And the ERRFILE for the actual record);
+                fdErrfileRecord = "INVALID GRADE";
+                var6200WriteErrfile();
+                fdErrfileRecord = fdStudentRecord;
+                var6200WriteErrfile();
+                }
+                r1PrintLine = r1DetailLine2;
+                var6100WriteR1();
+                } else {
+                wsCoursesSub = var7;
+        endIf = var7;
     }
 
     /**
-     * Corresponds to 3000-End-Job.
+     * Origem COBOL: END-PERFORM
      */
-    private void perform3000EndJob(BufferedWriter rptfileWriter) throws IOException {
-        BigDecimal avgQpa;
-        if (wsTotalCoursesCnt > 0) {
-            avgQpa = new BigDecimal(wsTotalGradesCnt)
-                    .divide(new BigDecimal(wsTotalCoursesCnt), 2, RoundingMode.HALF_UP);
-        } else {
-            avgQpa = BigDecimal.ZERO;
-        }
-
-        perform6130WriteR1Footer(rptfileWriter, avgQpa);
-        // CLOSE statements are handled by try-with-resources
+    public void endPerform() {
+        var5000ReadStcours();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2120-Calculate-Grades
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                switch (wsCourseGrade(wsStudentSub, wsCoursesSub)) {
+                case 'A':
+                wsTotalGradesCnt = wsTotalGradesCnt + +4; // ou wsTotalGradesCnt.add(+4) para BigDecimal
+                wsTotalCoursesCnt = wsTotalCoursesCnt + +1; // ou wsTotalCoursesCnt.add(+1) para BigDecimal
+                case 'B':
+                wsTotalGradesCnt = wsTotalGradesCnt + +3; // ou wsTotalGradesCnt.add(+3) para BigDecimal
+                wsTotalCoursesCnt = wsTotalCoursesCnt + +1; // ou wsTotalCoursesCnt.add(+1) para BigDecimal
+                case 'C':
+                wsTotalGradesCnt = wsTotalGradesCnt + +2; // ou wsTotalGradesCnt.add(+2) para BigDecimal
+                wsTotalCoursesCnt = wsTotalCoursesCnt + +1; // ou wsTotalCoursesCnt.add(+1) para BigDecimal
+                case 'D':
+                wsTotalGradesCnt = wsTotalGradesCnt + +1; // ou wsTotalGradesCnt.add(+1) para BigDecimal
+                wsTotalCoursesCnt = wsTotalCoursesCnt + +1; // ou wsTotalCoursesCnt.add(+1) para BigDecimal
+                case 'F':
+                wsTotalCoursesCnt = wsTotalCoursesCnt + +1; // ou wsTotalCoursesCnt.add(+1) para BigDecimal
+                case OTHER CONTINUE:
     }
 
     /**
-     * Corresponds to 5000-Read-STCOURS.
+     * Origem COBOL: END-EVALUATE
      */
-    private void perform5000ReadStcours(BufferedReader stcoursReader) throws IOException {
-        String line = stcoursReader.readLine();
-        if (line == null) {
-            wsStcoursEof = true;
-        } else {
-            fdStcoursRecordCnt++;
-            fdStudentRecord = FdStudentRecord.fromString(line);
-        }
+    public void endEvaluate() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2110-Print-Stdt-Total-Report
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // COMPUTE sem operandos suficientes
     }
 
     /**
-     * Corresponds to 6100-Write-R1.
+     * Origem COBOL: END-COMPUTE
      */
-    private void perform6100WriteR1(BufferedWriter writer, String line, int advance) throws IOException {
-        if (r1LineCount + advance > R1_MAX_LINES) {
-            perform6110WriteR1PageHeader(writer);
-        }
-        perform6120WriteR1Detail(writer, line, advance);
+    public void endCompute() {
+        r1StdtAvgQpa = wsHoldQpa;
+                r1PrintLine = r1DetailLine3;
+                var6100WriteR1();
+                r1PrintLine = "";
+                var6100WriteR1();
+                if (wsHoldQpa > wsHighestQpa) {
+                wsHighestQpa = wsHoldQpa;
+                wsHighName = wsStudentName(wsStudentSub);
     }
 
     /**
-     * Corresponds to 6101-Setup-R1.
+     * Origem COBOL: END-IF
      */
-    private void perform6101SetupR1() {
-        currentDate = LocalDate.now();
+    public void endIf() {
+        if (wsHoldQpa < wsLowestQpa) {
+                wsLowestQpa = wsHoldQpa;
+                wsLowName = wsStudentName(wsStudentSub);
     }
 
     /**
-     * Corresponds to 6110-Write-R1-Page-Header.
+     * Origem COBOL: END-IF
      */
-    private void perform6110WriteR1PageHeader(BufferedWriter writer) throws IOException {
-        r1PageCount++;
-        String formattedDate = DATE_FORMAT.format(currentDate);
-        String formattedPage = PAGE_FORMAT.format(r1PageCount);
-
-        // R1-Page-Header
-        String header = String.format("Date: %-10s%14s%-24s%16sPage: %3s",
-                formattedDate, "", "Student Courses Breakout", "", formattedPage);
-
-        // WRITE AFTER ADVANCING PAGE
-        if (r1PageCount > 1) {
-            writer.write("\f");
-        }
-        writer.write(header);
-        writer.newLine();
-
-        // R1-Column-Header1 (blank)
-        writer.newLine(); // AFTER ADVANCING 1
-
-        r1LineCount = 2;
-    }
-
-    /**
-     * Corresponds to 6120-Write-R1-Detail.
-     */
-    private void perform6120WriteR1Detail(BufferedWriter writer, String line, int advance) throws IOException {
-        for (int i = 0; i < advance - 1; i++) {
-            writer.newLine();
-        }
-        writer.write(line);
-        writer.newLine();
-        r1LineCount += advance;
-    }
-
-    /**
-     * Corresponds to 6130-Write-R1-Footer.
-     */
-    private void perform6130WriteR1Footer(BufferedWriter writer, BigDecimal avgQpa) throws IOException {
-        if (r1LineCount + 5 > R1_MAX_LINES) {
-            perform6110WriteR1PageHeader(writer);
-        }
-
-        // R1-Footer1
-        String footer1 = String.format("%31s %s", "Number of Input Records Read:", TOTAL_RECS_FORMAT.format(fdStcoursRecordCnt));
-        perform6120WriteR1Detail(writer, footer1, 2);
-
-        // R1-Footer2
-        String footer2 = String.format("%31s %-20s", "Student with highest QPA:", wsHighName);
-        perform6120WriteR1Detail(writer, footer2, 1);
-
-        // R1-Footer3
-        String footer3 = String.format("%31s %-20s", "Student with lowest QPA:", wsLowName);
-        perform6120WriteR1Detail(writer, footer3, 1);
-
-        // R1-Footer4
-        String footer4 = String.format("%31s %s", "Average QPA for all students:", QPA_FORMAT.format(avgQpa));
-        perform6120WriteR1Detail(writer, footer4, 1);
-
-        // perform6140DisplayEojMessages(); // This is now handled in the main run() method's exit
-    }
-
-    /**
-     * Corresponds to 6200-Write-ERRFILE.
-     */
-    private void perform6200WriteErrfile(BufferedWriter writer, String line) {
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 3000-End-Job
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                r1StdtHighQpa = wsHighName;
+                r1StdtLowQpa = wsLowName;
+                // COMPUTE sem operandos suficientes
+                var6130WriteR1Footer();
+                // CLOSE STCOURS
         try {
-            writer.write(line);
-            writer.newLine();
-            fdErrfileRecordCnt++;
+            if (stcoursReader != null) { stcoursReader.close(); stcoursReader = null; }
+            if (stcoursWriter != null) { stcoursWriter.close(); stcoursWriter = null; }
+            stcoursStatus = "00";
         } catch (IOException e) {
-            System.err.println("** ERROR **");
-            System.err.println("WRITE ERRFILE Failed.");
-            System.err.println("Exception: " + e.getMessage());
-            // In COBOL this was a GOBACK, here we'll throw a runtime exception to stop execution
-            throw new RuntimeException("Failed to write to ERRFILE", e);
+            stcoursStatus = "30";
+        }
+        // CLOSE ERRFILE
+        try {
+            if (errfileReader != null) { errfileReader.close(); errfileReader = null; }
+            if (errfileWriter != null) { errfileWriter.close(); errfileWriter = null; }
+            errfileStatus = "00";
+        } catch (IOException e) {
+            errfileStatus = "30";
         }
     }
 
     /**
-     * Entry point for the application.
+     * Origem COBOL: RPTFILE
+     */
+    public void rptfile() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 5000-Read-STCOURS
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // READ STCOURS
+        try {
+            String stcoursRecordLine = stcoursReader.readLine();
+            if (stcoursRecordLine == null) {
+                stcoursStatus = "10"; // End of file
+                stcoursEof = true;
+                // AT END
+            } else {
+                stcoursStatus = "00";
+                stcoursRecord = stcoursRecordLine;
+            }
+        } catch (IOException e) {
+            stcoursStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
+        }
+                wsStcoursEof = true;
+    }
+
+    /**
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        if (wsStcoursGood) {
+                fdStcoursRecordCnt = fdStcoursRecordCnt + +1; // ou fdStcoursRecordCnt.add(+1) para BigDecimal
+                } else {
+                if (wsStcoursEof next sentence) {
+                } else {
+                System.out.println("** ERROR **: 5000-Read-STCOURS");
+                System.out.println("Read STCOURS Failed);
+                System.out.println("File Status: " WS-STCOURS-Status);
+                return; // GOBACK
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6100-Write-R1
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (r1LineCount + r1LineAdvance > r1MaxLines) {
+                var6110WriteR1PageHeader();
+                var6120WriteR1Detail();
+                } else {
+                var6120WriteR1Detail();
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6101-Setup-R1
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                currentDateAndTime = function currentDate;
+                r1HdrYy = cdtYear;
+                r1HdrMm = cdtMonth;
+                r1HdrDd = cdtDay;
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6110-Write-R1-Page-Header
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                r1PageCount = r1PageCount + +1; // ou r1PageCount.add(+1) para BigDecimal
+                r1HdrPageCount = r1PageCount;
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1PageHeader.toString());
+            r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1ColumnHeader1.toString());
+            r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: * Remember to double-check this number
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                r1LineCount = var2;
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6120-Write-R1-Detail
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1PrintLine.toString());
+            r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                r1LineCount = r1LineCount + r1LineAdvance; // ou r1LineCount.add(r1LineAdvance) para BigDecimal
+                r1LinesWritten = r1LinesWritten + +1; // ou r1LinesWritten.add(+1) para BigDecimal
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6130-Write-R1-Footer
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                r1TotalRecsRead = fdStcoursRecordCnt;
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: * Remember to double-check this number
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (r1LineCount + var5 > r1MaxLines) {
+                var6110WriteR1PageHeader();
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        r1PrintLine = r1Footer1;
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1PrintLine.toString());
+            for (int i = 0; i < 2; i++) r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                r1PrintLine = r1Footer2;
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1PrintLine.toString());
+            for (int i = 0; i < 1; i++) r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                r1PrintLine = r1Footer3;
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1PrintLine.toString());
+            for (int i = 0; i < 1; i++) r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                r1PrintLine = r1Footer4;
+                // WRITE R1-Print-Line
+        try {
+            r1PrintLineWriter.write(r1PrintLine.toString());
+            for (int i = 0; i < 1; i++) r1PrintLineWriter.newLine();
+            r1PrintLineStatus = "00";
+        } catch (IOException e) {
+            r1PrintLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                var6140DisplayEojMessages();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6140-Display-EOJ-Messages
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                System.out.println(eojEndMessage);
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6200-Write-ERRFILE
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE FD-ERRFILE-Record
+        try {
+            fdErrfileRecordWriter.write(fdErrfileRecord.toString());
+            fdErrfileRecordWriter.newLine();
+            fdErrfileRecordStatus = "00";
+        } catch (IOException e) {
+            fdErrfileRecordStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                if (wsErrfileGood) {
+                fdErrfileRecordCnt = fdErrfileRecordCnt + +1; // ou fdErrfileRecordCnt.add(+1) para BigDecimal
+                } else {
+                System.out.println("** ERROR **");
+                System.out.println("WRITE ERRFILE Failed);
+                System.out.println("File Status: " WS-ERRFILE-Status GOBACK);
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        // Parágrafo vazio
+    }
+
+    /**
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        // Create dummy input file for testing if it doesn't exist
-        try (BufferedWriter writer = new BufferedWriter(new FileWriter(STCOURS_FILENAME, false))) {
-            writer.write(String.format("%-80s", "SMITH, JOHN         CPSC101AENGL101BPSYC201AMATH101C"));
-            writer.newLine();
-            writer.write(String.format("%-80s", "DOE, JANE           CPSC202BCPSC301AENGL202CMATH202D"));
-            writer.newLine();
-            writer.write(String.format("%-80s", "PETERSON, MIKE      HIST101AENGL101AART 101AMUSC101A"));
-            writer.newLine();
-            writer.write(String.format("%-80s", "WILLIAMS, SARA      CPSC404FCPSC450F"));
-            writer.newLine();
-            writer.write(String.format("%-80s", "INVALID, GRADE      CPSC101Z")); // Invalid grade record
-            writer.newLine();
-        } catch (IOException e) {
-            System.err.println("Could not create dummy input file: " + e.getMessage());
-        }
-
-        new Ws172a().run();
+        new Ws172a().goback();
     }
+
+    // ========== Getters e Setters ==========
+
+    public Object getWsFileStatus() {
+        return this.wsFileStatus;
+    }
+    
+    public void setWsFileStatus(Object wsFileStatus) {
+        this.wsFileStatus = wsFileStatus;
+    }
+
+    public Object getWsFileCounters() {
+        return this.wsFileCounters;
+    }
+    
+    public void setWsFileCounters(Object wsFileCounters) {
+        this.wsFileCounters = wsFileCounters;
+    }
+
+    public int getFdStcoursRecordCnt() {
+        return this.fdStcoursRecordCnt;
+    }
+    
+    public void setFdStcoursRecordCnt(int fdStcoursRecordCnt) {
+        this.fdStcoursRecordCnt = fdStcoursRecordCnt;
+    }
+
+    public int getFdErrfileRecordCnt() {
+        return this.fdErrfileRecordCnt;
+    }
+    
+    public void setFdErrfileRecordCnt(int fdErrfileRecordCnt) {
+        this.fdErrfileRecordCnt = fdErrfileRecordCnt;
+    }
+
+    public int getFdReportRecordCnt() {
+        return this.fdReportRecordCnt;
+    }
+    
+    public void setFdReportRecordCnt(int fdReportRecordCnt) {
+        this.fdReportRecordCnt = fdReportRecordCnt;
+    }
+
+    public Object getWsProgramStorage() {
+        return this.wsProgramStorage;
+    }
+    
+    public void setWsProgramStorage(Object wsProgramStorage) {
+        this.wsProgramStorage = wsProgramStorage;
+    }
+
+    public int getWsTotalCoursesCnt() {
+        return this.wsTotalCoursesCnt;
+    }
+    
+    public void setWsTotalCoursesCnt(int wsTotalCoursesCnt) {
+        this.wsTotalCoursesCnt = wsTotalCoursesCnt;
+    }
+
+    public int getWsTotalGradesCnt() {
+        return this.wsTotalGradesCnt;
+    }
+    
+    public void setWsTotalGradesCnt(int wsTotalGradesCnt) {
+        this.wsTotalGradesCnt = wsTotalGradesCnt;
+    }
+
+    public BigDecimal getWsHoldQpa() {
+        return this.wsHoldQpa;
+    }
+    
+    public void setWsHoldQpa(BigDecimal wsHoldQpa) {
+        this.wsHoldQpa = wsHoldQpa;
+    }
+
+    public BigDecimal getWsHighestQpa() {
+        return this.wsHighestQpa;
+    }
+    
+    public void setWsHighestQpa(BigDecimal wsHighestQpa) {
+        this.wsHighestQpa = wsHighestQpa;
+    }
+
+    public String getWsHighName() {
+        return this.wsHighName;
+    }
+    
+    public void setWsHighName(String wsHighName) {
+        this.wsHighName = wsHighName;
+    }
+
+    public BigDecimal getWsLowestQpa() {
+        return this.wsLowestQpa;
+    }
+    
+    public void setWsLowestQpa(BigDecimal wsLowestQpa) {
+        this.wsLowestQpa = wsLowestQpa;
+    }
+
+    public String getWsLowName() {
+        return this.wsLowName;
+    }
+    
+    public void setWsLowName(String wsLowName) {
+        this.wsLowName = wsLowName;
+    }
+
+    public Object getWsStdtCourseTableStorage() {
+        return this.wsStdtCourseTableStorage;
+    }
+    
+    public void setWsStdtCourseTableStorage(Object wsStdtCourseTableStorage) {
+        this.wsStdtCourseTableStorage = wsStdtCourseTableStorage;
+    }
+
+    public int getWsStudentSub() {
+        return this.wsStudentSub;
+    }
+    
+    public void setWsStudentSub(int wsStudentSub) {
+        this.wsStudentSub = wsStudentSub;
+    }
+
+    public int getWsCoursesSub() {
+        return this.wsCoursesSub;
+    }
+    
+    public void setWsCoursesSub(int wsCoursesSub) {
+        this.wsCoursesSub = wsCoursesSub;
+    }
+
+    public Object[] getWsStdtCourseCounters() {
+        return this.wsStdtCourseCounters;
+    }
+    
+    public void setWsStdtCourseCounters(Object[] wsStdtCourseCounters) {
+        this.wsStdtCourseCounters = wsStdtCourseCounters;
+    }
+
+    public int getWsStdtCourseCnt() {
+        return this.wsStdtCourseCnt;
+    }
+    
+    public void setWsStdtCourseCnt(int wsStdtCourseCnt) {
+        this.wsStdtCourseCnt = wsStdtCourseCnt;
+    }
+
+    public int getWsStdtGradeTot() {
+        return this.wsStdtGradeTot;
+    }
+    
+    public void setWsStdtGradeTot(int wsStdtGradeTot) {
+        this.wsStdtGradeTot = wsStdtGradeTot;
+    }
+
+    public Object[] getWsStdtCourseTable() {
+        return this.wsStdtCourseTable;
+    }
+    
+    public void setWsStdtCourseTable(Object[] wsStdtCourseTable) {
+        this.wsStdtCourseTable = wsStdtCourseTable;
+    }
+
+    public String getWsStudentName() {
+        return this.wsStudentName;
+    }
+    
+    public void setWsStudentName(String wsStudentName) {
+        this.wsStudentName = wsStudentName;
+    }
+
+    public Object getWsStudentCourses() {
+        return this.wsStudentCourses;
+    }
+    
+    public void setWsStudentCourses(Object wsStudentCourses) {
+        this.wsStudentCourses = wsStudentCourses;
+    }
+
+    public Object[] getWsStudentCourseTable() {
+        return this.wsStudentCourseTable;
+    }
+    
+    public void setWsStudentCourseTable(Object[] wsStudentCourseTable) {
+        this.wsStudentCourseTable = wsStudentCourseTable;
+    }
+
+    public String getWsCourseNbr() {
+        return this.wsCourseNbr;
+    }
+    
+    public void setWsCourseNbr(String wsCourseNbr) {
+        this.wsCourseNbr = wsCourseNbr;
+    }
+
+    public String getWsCourseGrade() {
+        return this.wsCourseGrade;
+    }
+    
+    public void setWsCourseGrade(String wsCourseGrade) {
+        this.wsCourseGrade = wsCourseGrade;
+    }
+
+    public Object getWsValidGrade() {
+        return this.wsValidGrade;
+    }
+    
+    public void setWsValidGrade(Object wsValidGrade) {
+        this.wsValidGrade = wsValidGrade;
+    }
+
+    public Object getCurrentDateAndTime() {
+        return this.currentDateAndTime;
+    }
+    
+    public void setCurrentDateAndTime(Object currentDateAndTime) {
+        this.currentDateAndTime = currentDateAndTime;
+    }
+
+    public Object getR1Counters() {
+        return this.r1Counters;
+    }
+    
+    public void setR1Counters(Object r1Counters) {
+        this.r1Counters = r1Counters;
+    }
+
+    public int getR1MaxLines() {
+        return this.r1MaxLines;
+    }
+    
+    public void setR1MaxLines(int r1MaxLines) {
+        this.r1MaxLines = r1MaxLines;
+    }
+
+    public int getR1LineCount() {
+        return this.r1LineCount;
+    }
+    
+    public void setR1LineCount(int r1LineCount) {
+        this.r1LineCount = r1LineCount;
+    }
+
+    public int getR1LineAdvance() {
+        return this.r1LineAdvance;
+    }
+    
+    public void setR1LineAdvance(int r1LineAdvance) {
+        this.r1LineAdvance = r1LineAdvance;
+    }
+
+    public int getR1PageCount() {
+        return this.r1PageCount;
+    }
+    
+    public void setR1PageCount(int r1PageCount) {
+        this.r1PageCount = r1PageCount;
+    }
+
+    public int getR1LinesWritten() {
+        return this.r1LinesWritten;
+    }
+    
+    public void setR1LinesWritten(int r1LinesWritten) {
+        this.r1LinesWritten = r1LinesWritten;
+    }
+
+    public Object getR1PageHeader() {
+        return this.r1PageHeader;
+    }
+    
+    public void setR1PageHeader(Object r1PageHeader) {
+        this.r1PageHeader = r1PageHeader;
+    }
+
+    public String getFiller783() {
+        return this.filler783;
+    }
+    
+    public void setFiller783(String filler783) {
+        this.filler783 = filler783;
+    }
+
+    public Object getR1HdrDate() {
+        return this.r1HdrDate;
+    }
+    
+    public void setR1HdrDate(Object r1HdrDate) {
+        this.r1HdrDate = r1HdrDate;
+    }
+
+    public int getR1HdrYy() {
+        return this.r1HdrYy;
+    }
+    
+    public void setR1HdrYy(int r1HdrYy) {
+        this.r1HdrYy = r1HdrYy;
+    }
+
+    public String getFiller784() {
+        return this.filler784;
+    }
+    
+    public void setFiller784(String filler784) {
+        this.filler784 = filler784;
+    }
+
+    public int getR1HdrMm() {
+        return this.r1HdrMm;
+    }
+    
+    public void setR1HdrMm(int r1HdrMm) {
+        this.r1HdrMm = r1HdrMm;
+    }
+
+    public String getFiller785() {
+        return this.filler785;
+    }
+    
+    public void setFiller785(String filler785) {
+        this.filler785 = filler785;
+    }
+
+    public int getR1HdrDd() {
+        return this.r1HdrDd;
+    }
+    
+    public void setR1HdrDd(int r1HdrDd) {
+        this.r1HdrDd = r1HdrDd;
+    }
+
+    public String getFiller786() {
+        return this.filler786;
+    }
+    
+    public void setFiller786(String filler786) {
+        this.filler786 = filler786;
+    }
+
+    public String getFiller787() {
+        return this.filler787;
+    }
+    
+    public void setFiller787(String filler787) {
+        this.filler787 = filler787;
+    }
+
+    public String getFiller788() {
+        return this.filler788;
+    }
+    
+    public void setFiller788(String filler788) {
+        this.filler788 = filler788;
+    }
+
+    public String getFiller789() {
+        return this.filler789;
+    }
+    
+    public void setFiller789(String filler789) {
+        this.filler789 = filler789;
+    }
+
+    public String getFiller790() {
+        return this.filler790;
+    }
+    
+    public void setFiller790(String filler790) {
+        this.filler790 = filler790;
+    }
+
+    public String getR1HdrPageCount() {
+        return this.r1HdrPageCount;
+    }
+    
+    public void setR1HdrPageCount(String r1HdrPageCount) {
+        this.r1HdrPageCount = r1HdrPageCount;
+    }
+
+    public Object getR1ColumnHeader1() {
+        return this.r1ColumnHeader1;
+    }
+    
+    public void setR1ColumnHeader1(Object r1ColumnHeader1) {
+        this.r1ColumnHeader1 = r1ColumnHeader1;
+    }
+
+    public String getFiller791() {
+        return this.filler791;
+    }
+    
+    public void setFiller791(String filler791) {
+        this.filler791 = filler791;
+    }
+
+    public Object getR1DetailLine1() {
+        return this.r1DetailLine1;
+    }
+    
+    public void setR1DetailLine1(Object r1DetailLine1) {
+        this.r1DetailLine1 = r1DetailLine1;
+    }
+
+    public String getFiller792() {
+        return this.filler792;
+    }
+    
+    public void setFiller792(String filler792) {
+        this.filler792 = filler792;
+    }
+
+    public String getFiller793() {
+        return this.filler793;
+    }
+    
+    public void setFiller793(String filler793) {
+        this.filler793 = filler793;
+    }
+
+    public String getR1StudentName() {
+        return this.r1StudentName;
+    }
+    
+    public void setR1StudentName(String r1StudentName) {
+        this.r1StudentName = r1StudentName;
+    }
+
+    public String getFiller794() {
+        return this.filler794;
+    }
+    
+    public void setFiller794(String filler794) {
+        this.filler794 = filler794;
+    }
+
+    public Object getR1DetailLine2() {
+        return this.r1DetailLine2;
+    }
+    
+    public void setR1DetailLine2(Object r1DetailLine2) {
+        this.r1DetailLine2 = r1DetailLine2;
+    }
+
+    public String getFiller795() {
+        return this.filler795;
+    }
+    
+    public void setFiller795(String filler795) {
+        this.filler795 = filler795;
+    }
+
+    public String getFiller796() {
+        return this.filler796;
+    }
+    
+    public void setFiller796(String filler796) {
+        this.filler796 = filler796;
+    }
+
+    public String getFiller797() {
+        return this.filler797;
+    }
+    
+    public void setFiller797(String filler797) {
+        this.filler797 = filler797;
+    }
+
+    public String getR1CourseName() {
+        return this.r1CourseName;
+    }
+    
+    public void setR1CourseName(String r1CourseName) {
+        this.r1CourseName = r1CourseName;
+    }
+
+    public String getFiller798() {
+        return this.filler798;
+    }
+    
+    public void setFiller798(String filler798) {
+        this.filler798 = filler798;
+    }
+
+    public String getFiller799() {
+        return this.filler799;
+    }
+    
+    public void setFiller799(String filler799) {
+        this.filler799 = filler799;
+    }
+
+    public String getFiller800() {
+        return this.filler800;
+    }
+    
+    public void setFiller800(String filler800) {
+        this.filler800 = filler800;
+    }
+
+    public String getR1Grade() {
+        return this.r1Grade;
+    }
+    
+    public void setR1Grade(String r1Grade) {
+        this.r1Grade = r1Grade;
+    }
+
+    public String getR1GradeValid() {
+        return this.r1GradeValid;
+    }
+    
+    public void setR1GradeValid(String r1GradeValid) {
+        this.r1GradeValid = r1GradeValid;
+    }
+
+    public Object getR1DetailLine3() {
+        return this.r1DetailLine3;
+    }
+    
+    public void setR1DetailLine3(Object r1DetailLine3) {
+        this.r1DetailLine3 = r1DetailLine3;
+    }
+
+    public String getFiller801() {
+        return this.filler801;
+    }
+    
+    public void setFiller801(String filler801) {
+        this.filler801 = filler801;
+    }
+
+    public String getFiller802() {
+        return this.filler802;
+    }
+    
+    public void setFiller802(String filler802) {
+        this.filler802 = filler802;
+    }
+
+    public int getR1StdtAvgQpa() {
+        return this.r1StdtAvgQpa;
+    }
+    
+    public void setR1StdtAvgQpa(int r1StdtAvgQpa) {
+        this.r1StdtAvgQpa = r1StdtAvgQpa;
+    }
+
+    public Object getR1Footer1() {
+        return this.r1Footer1;
+    }
+    
+    public void setR1Footer1(Object r1Footer1) {
+        this.r1Footer1 = r1Footer1;
+    }
+
+    public String getFiller803() {
+        return this.filler803;
+    }
+    
+    public void setFiller803(String filler803) {
+        this.filler803 = filler803;
+    }
+
+    public String getFiller804() {
+        return this.filler804;
+    }
+    
+    public void setFiller804(String filler804) {
+        this.filler804 = filler804;
+    }
+
+    public String getR1TotalRecsRead() {
+        return this.r1TotalRecsRead;
+    }
+    
+    public void setR1TotalRecsRead(String r1TotalRecsRead) {
+        this.r1TotalRecsRead = r1TotalRecsRead;
+    }
+
+    public Object getR1Footer2() {
+        return this.r1Footer2;
+    }
+    
+    public void setR1Footer2(Object r1Footer2) {
+        this.r1Footer2 = r1Footer2;
+    }
+
+    public String getFiller805() {
+        return this.filler805;
+    }
+    
+    public void setFiller805(String filler805) {
+        this.filler805 = filler805;
+    }
+
+    public String getFiller806() {
+        return this.filler806;
+    }
+    
+    public void setFiller806(String filler806) {
+        this.filler806 = filler806;
+    }
+
+    public String getR1StdtHighQpa() {
+        return this.r1StdtHighQpa;
+    }
+    
+    public void setR1StdtHighQpa(String r1StdtHighQpa) {
+        this.r1StdtHighQpa = r1StdtHighQpa;
+    }
+
+    public Object getR1Footer3() {
+        return this.r1Footer3;
+    }
+    
+    public void setR1Footer3(Object r1Footer3) {
+        this.r1Footer3 = r1Footer3;
+    }
+
+    public String getFiller807() {
+        return this.filler807;
+    }
+    
+    public void setFiller807(String filler807) {
+        this.filler807 = filler807;
+    }
+
+    public String getFiller808() {
+        return this.filler808;
+    }
+    
+    public void setFiller808(String filler808) {
+        this.filler808 = filler808;
+    }
+
+    public String getR1StdtLowQpa() {
+        return this.r1StdtLowQpa;
+    }
+    
+    public void setR1StdtLowQpa(String r1StdtLowQpa) {
+        this.r1StdtLowQpa = r1StdtLowQpa;
+    }
+
+    public Object getR1Footer4() {
+        return this.r1Footer4;
+    }
+    
+    public void setR1Footer4(Object r1Footer4) {
+        this.r1Footer4 = r1Footer4;
+    }
+
+    public String getFiller809() {
+        return this.filler809;
+    }
+    
+    public void setFiller809(String filler809) {
+        this.filler809 = filler809;
+    }
+
+    public String getFiller810() {
+        return this.filler810;
+    }
+    
+    public void setFiller810(String filler810) {
+        this.filler810 = filler810;
+    }
+
+    public int getR1AvgQpa() {
+        return this.r1AvgQpa;
+    }
+    
+    public void setR1AvgQpa(int r1AvgQpa) {
+        this.r1AvgQpa = r1AvgQpa;
+    }
+
+    public Object getR1FooterTypePrintLine() {
+        return this.r1FooterTypePrintLine;
+    }
+    
+    public void setR1FooterTypePrintLine(Object r1FooterTypePrintLine) {
+        this.r1FooterTypePrintLine = r1FooterTypePrintLine;
+    }
+
+    public Object getR1FooterPrintMessage() {
+        return this.r1FooterPrintMessage;
+    }
+    
+    public void setR1FooterPrintMessage(Object r1FooterPrintMessage) {
+        this.r1FooterPrintMessage = r1FooterPrintMessage;
+    }
+
+    public String getFiller811() {
+        return this.filler811;
+    }
+    
+    public void setFiller811(String filler811) {
+        this.filler811 = filler811;
+    }
+
+    public String getR1FooterType() {
+        return this.r1FooterType;
+    }
+    
+    public void setR1FooterType(String r1FooterType) {
+        this.r1FooterType = r1FooterType;
+    }
+
+    public String getR1FooterEnd() {
+        return this.r1FooterEnd;
+    }
+    
+    public void setR1FooterEnd(String r1FooterEnd) {
+        this.r1FooterEnd = r1FooterEnd;
+    }
+
+    public String getFiller812() {
+        return this.filler812;
+    }
+    
+    public void setFiller812(String filler812) {
+        this.filler812 = filler812;
+    }
+
+    public String getR1FooterPrintNumber() {
+        return this.r1FooterPrintNumber;
+    }
+    
+    public void setR1FooterPrintNumber(String r1FooterPrintNumber) {
+        this.r1FooterPrintNumber = r1FooterPrintNumber;
+    }
+
+    public Object getEojDisplayMessages() {
+        return this.eojDisplayMessages;
+    }
+    
+    public void setEojDisplayMessages(Object eojDisplayMessages) {
+        this.eojDisplayMessages = eojDisplayMessages;
+    }
+
+    public String getEojEndMessage() {
+        return this.eojEndMessage;
+    }
+    
+    public void setEojEndMessage(String eojEndMessage) {
+        this.eojEndMessage = eojEndMessage;
+    }
+
+    public String getEojPrintMessage() {
+        return this.eojPrintMessage;
+    }
+    
+    public void setEojPrintMessage(String eojPrintMessage) {
+        this.eojPrintMessage = eojPrintMessage;
+    }
+
+    public String getEojPrintNumber() {
+        return this.eojPrintNumber;
+    }
+    
+    public void setEojPrintNumber(String eojPrintNumber) {
+        this.eojPrintNumber = eojPrintNumber;
+    }
+
+    public String getEojPrintMoney() {
+        return this.eojPrintMoney;
+    }
+    
+    public void setEojPrintMoney(String eojPrintMoney) {
+        this.eojPrintMoney = eojPrintMoney;
+    }
+
 }

@@ -1,99 +1,123 @@
 package com.converted.cobol.mainframe.zos.ecbap;
 
-import java.io.IOException;
-import java.math.BigDecimal;
-import java.text.DecimalFormat;
-import java.util.Arrays;
+import java.util.Objects;
 
 /**
- * Convertido de: SUB05
+ * Serviço de aplicação principal que orquestra a execução da lógica
+ * portada do programa COBOL SUB05.
+ * <p>
+ * Este serviço simula o ambiente de um programa chamador, preparando os dados
+ * de entrada (parâmetros da LINKAGE SECTION), invocando o serviço de domínio
+ * que contém a lógica de negócio e, por fim, exibindo o resultado.
  */
-public class Sub05 {
+public class Sub05ApplicationService {
+
+    private final SubprogramLogicService subprogramLogicService;
 
     /**
-     * Classe interna para simular um campo COBOL PIC X de tamanho fixo na LINKAGE SECTION.
-     * Isso permite a simulação da passagem de parâmetros por referência, onde o método
-     * chamado (subprograma) pode modificar o valor no chamador.
+     * Construtor que inicializa os serviços de domínio necessários.
+     * A injeção de dependência seria usada em um framework moderno.
      */
-    static class LinkageField {
-        private final char[] buffer;
-
-        public LinkageField(int length) {
-            this.buffer = new char[length];
-            Arrays.fill(this.buffer, ' '); // Campos PIC X são inicializados com espaços
-        }
-
-        public String get() {
-            return new String(this.buffer);
-        }
-
-        public void set(String value) {
-            // Limpa o buffer com espaços antes de definir o novo valor
-            Arrays.fill(this.buffer, ' ');
-            // Determina o número de caracteres a serem copiados (trunca se for maior)
-            int lengthToCopy = Math.min(value.length(), this.buffer.length);
-            // Copia os caracteres da string de origem para o buffer (alinhado à esquerda)
-            value.getChars(0, lengthToCopy, this.buffer, 0);
-        }
-
-        @Override
-        public String toString() {
-            return get();
-        }
+    public Sub05ApplicationService() {
+        this.subprogramLogicService = new SubprogramLogicService();
     }
 
     /**
-     * Método principal que executa a lógica do programa.
-     * Para um subprograma como este, o método 'run' atua como um programa
-     * chamador (test harness) para demonstrar a funcionalidade.
+     * Ponto de entrada para a execução da lógica de negócio.
+     * Orquestra o fluxo:
+     * 1. Prepara os dados de entrada (simulando um programa chamador).
+     * 2. Executa a lógica de negócio do subprograma.
+     * 3. Exibe os resultados.
      */
     public void run() {
-        // Simulação da definição de variáveis no programa chamador
-        // COBOL: 01 LF-K PIC X(05).
-        LinkageField lfK = new LinkageField(5);
-        // COBOL: 01 LF-L PIC X(05).
-        LinkageField lfL = new LinkageField(5);
-        // COBOL: 01 LF-M PIC X(05).
-        LinkageField lfM = new LinkageField(5);
+        // 1. Simula a preparação dos dados que seriam passados via LINKAGE SECTION.
+        // Inicializamos com valores para demonstrar que eles são modificados.
+        LinkageParameters params = new LinkageParameters("AAAAA", "BBBBB", "CCCCC");
+        System.out.println("In Java: Before call - Link fields: " + params);
 
-        System.out.println("Simulando chamada para SUB05...");
-        System.out.println("Valores antes da chamada: LF-K='" + lfK + "', LF-L='" + lfL + "', LF-M='" + lfM + "'");
+        // 2. Invoca o serviço que contém a lógica do subprograma.
+        subprogramLogicService.execute(params);
 
-        // Simulação da chamada ao subprograma
-        // COBOL: CALL 'SUB05' USING LF-K, LF-L, LF-M.
-        procedureDivision(lfK, lfL, lfM);
-
-        System.out.println("Retornou de SUB05.");
-        System.out.println("Valores após a chamada:  LF-K='" + lfK + "', LF-L='" + lfL + "', LF-M='" + lfM + "'");
+        // 3. Exibe o resultado, simulando a instrução DISPLAY do COBOL.
+        // A lógica de exibição permanece no serviço de aplicação, separada da regra de negócio.
+        System.out.println(params.getDisplayMessage());
     }
 
     /**
-     * Este método contém a lógica convertida da PROCEDURE DIVISION do programa SUB05.
-     * @param lfK Equivalente a 'LINKAGE SECTION. 01 LF-K PIC X(05).'
-     * @param lfL Equivalente a 'LINKAGE SECTION. 01 LF-L PIC X(05).'
-     * @param lfM Equivalente a 'LINKAGE SECTION. 01 LF-M PIC X(05).'
-     */
-    private void procedureDivision(LinkageField lfK, LinkageField lfL, LinkageField lfM) {
-        // COBOL: PROCEDURE DIVISION USING LF-K, LF-L, LF-M.
-
-        // COBOL: MOVE 'SUB5' TO LF-K, LF-L, LF-M.
-        lfK.set("SUB5");
-        lfL.set("SUB5");
-        lfM.set("SUB5");
-
-        // COBOL: DISPLAY "In SUB05:After MOVE - Link fields: ", LF-K, LF-L, LF-M.
-        // O DISPLAY do COBOL concatena os itens exibidos sem espaços intermediários.
-        System.out.println("In SUB05:After MOVE - Link fields: " + lfK.get() + lfL.get() + lfM.get());
-
-        // COBOL: GOBACK.
-        // O fim do método em Java retorna o controle para o método chamador.
-    }
-
-    /**
-     * Ponto de entrada da aplicação Java.
-     * @param args Argumentos da linha de comando (não utilizados).
+     * Método main, o ponto de entrada da aplicação Java.
+     * Sua única responsabilidade é instanciar e iniciar o serviço de aplicação.
+     *
+     * @param args Argumentos de linha de comando (não utilizados).
      */
     public static void main(String[] args) {
-        new Sub05().run();
+        new Sub05ApplicationService().run();
     }
 }
+
+/**
+ * Representa a estrutura de dados da LINKAGE SECTION do programa COBOL SUB05.
+ * <p>
+ * Esta classe atua como um Data Transfer Object (DTO) ou um objeto de parâmetro,
+ * agrupando os campos que são passados para o subprograma. É uma classe mutável,
+
+ * pois o propósito do programa COBOL original é modificar esses campos.
+ */
+class LinkageParameters {
+
+    /**
+     * Mapeia para: 01 LF-K PIC X(05).
+     */
+    private String lfK;
+
+    /**
+     * Mapeia para: 01 LF-L PIC X(05).
+     */
+    private String lfL;
+
+    /**
+     * Mapeia para: 01 LF-M PIC X(05).
+     */
+    private String lfM;
+
+    /**
+     * Construtor para inicializar os parâmetros.
+     *
+     * @param lfK Valor inicial para LF-K.
+     * @param lfL Valor inicial para LF-L.
+     * @param lfM Valor inicial para LF-M.
+     */
+    public LinkageParameters(String lfK, String lfL, String lfM) {
+        this.lfK = lfK;
+        this.lfL = lfL;
+        this.lfM = lfM;
+    }
+
+    // Getters e Setters para permitir a modificação pelo serviço de domínio.
+
+    public String getLfK() {
+        return lfK;
+    }
+
+    public void setLfK(String lfK) {
+        this.lfK = lfK;
+    }
+
+    public String getLfL() {
+        return lfL;
+    }
+
+    public void setLfL(String lfL) {
+        this.lfL = lfL;
+    }
+
+    public String getLfM() {
+        return lfM;
+    }
+
+    public void setLfM(String lfM) {
+        this.lfM = lfM;
+    }
+
+    /**
+     * Gera a mensagem de display formatada, similar à saída do COBOL.
+     * Corresponde a: DISPLAY "

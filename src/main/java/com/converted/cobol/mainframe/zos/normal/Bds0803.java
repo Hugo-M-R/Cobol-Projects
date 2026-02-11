@@ -1,301 +1,363 @@
 package com.converted.cobol.mainframe.zos.normal;
 
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.File;
-import java.io.FileReader;
-import java.io.FileWriter;
 import java.io.IOException;
-import java.nio.charset.StandardCharsets;
 
 /**
- * Convertido de: BDS0803
- * <p>
- * Este programa Java é uma conversão do programa COBOL BDS0803.
- * Ele lê um arquivo de membros sequencial (MEMBERS.txt) e produz um
- * relatório de associação formatado (MEMRPT.txt) com cabeçalhos,
- * rodapés de página e numeração de página.
+ * Classe convertida do programa COBOL: BDS0803
+ * 
+ * Arquivo original: BDS0803.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Bds0803 {
 
-    // --- Constantes de Arquivo ---
-    private static final String MEMBER_FILE_PATH = "MEMBERS.txt";
-    private static final String MEMBERSHIP_REPORT_PATH = "MEMRPT.txt";
-    private static final int REPORT_LINE_WIDTH = 44;
+    // ========== Campos ==========
 
-    // --- Buffers de I/O ---
-    private BufferedReader memberFile;
-    private BufferedWriter membershipReport;
+    /** Origem COBOL: WS-FILE-STATUS */
+    private Object wsFileStatus;
+    /** Origem COBOL: Page-Heading */
+    private Object pageHeading;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(44) */
+    private String filler1275;
+    /** Origem COBOL: Page-Footing */
+    private Object pageFooting;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(15) */
+    private String filler1276;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(7) */
+    private String filler1277;
+    /** Origem COBOL: PrnPageNum
+    PIC: Z9 */
+    private String prnpagenum;
+    /** Origem COBOL: Column-Headings
+    PIC: X(41) */
+    private String columnHeadings;
+    /** Origem COBOL: Member-Detail-Line */
+    private Object memberDetailLine;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler1278;
+    /** Origem COBOL: PrnMemberId
+    PIC: X(5) */
+    private String prnmemberid;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(4) */
+    private String filler1279;
+    /** Origem COBOL: PrnMemberName
+    PIC: X(20) */
+    private String prnmembername;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: XX */
+    private String filler1280;
+    /** Origem COBOL: PrnMemberType
+    PIC: X */
+    private String prnmembertype;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(4) */
+    private String filler1281;
+    /** Origem COBOL: PrnGender
+    PIC: X */
+    private String prngender;
+    /** Origem COBOL: Report-Footing
+    PIC: X(38) */
+    private String reportFooting;
+    /** Origem COBOL: Line-Count
+    PIC: 99 */
+    private int lineCount;
+    /** Origem COBOL: NewPageRequired */
+    private Object newpagerequired;
+    /** Origem COBOL: Page-Count
+    PIC: 99 */
+    private int pageCount;
 
-    // --- Estruturas de Dados (de FILE SECTION e WORKING-STORAGE) ---
+    // ========== Construtor ==========
 
-    /**
-     * Representa o layout do registro no Member-File (FD Member-File).
-     * 01 MemberRec.
-     *    12 MemberId      PIC X(5).
-     *    12 MemberName    PIC X(20).
-     *    12 MemberType    PIC 9.
-     *    12 Gender        PIC X.
-     */
-    static class MemberRec {
-        String memberId;
-        String memberName;
-        String memberType;
-        String gender;
+    public Bds0803() {
+        // Inicialização padrão
+        this.filler1276 = "";
+        this.filler1277 = "Page";
+        this.filler1278 = "";
+        this.filler1279 = "";
+        this.filler1280 = "";
+        this.filler1281 = "";
+        this.lineCount = 0;
+        this.newpagerequired = 40;
+        this.pageCount = 0;
     }
 
-    // Registro de membro atualmente em processamento
-    private MemberRec currentMemberRec;
-
-    // 01 WS-FILE-STATUS. (Apenas o flag de fim de arquivo é necessário)
-    private boolean wsMembFileEof = false;
-
-    // 01 Page-Heading.
-    private static final String PAGE_HEADING = "Rolling Greens Golf Club - Membership Report";
-
-    // 01 Column-Headings.
-    private static final String COLUMN_HEADINGS = "MemberID  Member Name         Type Gender";
-
-    // 01 Report-Footing.
-    private static final String REPORT_FOOTING = "**** End of Membership Report ****";
-
-    // 01 Line-Count PIC 99 VALUE ZEROS.
-    private int lineCount = 0;
-    // 88 NewPageRequired VALUE 40 THRU 99. (Será verificado com: lineCount >= 40)
-
-    // 01 Page-Count PIC 99 VALUE ZEROS.
-    private int pageCount = 0;
+    // ========== Métodos ==========
 
     /**
-     * Ponto de entrada principal. Cria uma instância da classe e executa o processo.
-     * @param args Argumentos da linha de comando (não utilizados).
+     * Origem COBOL: GOBACK
+     */
+    public void goback() {
+        // Convertido via LLM (comandos não suportados: 4)
+        Final check of the rules:
+        1. `public void goback()` -> Yes, this is the body for it.
+        2. `BigDecimal` -> Yes, added a comment.
+        3. `camelCase` -> Yes, variables are implicitly used from the class scope.
+        4. `// TODO:` -> Yes, added for uncertainties.
+        5. Return ONLY the body -> Yes, I will copy just the content of the method.
+        
+        The final code is ready.```java
+        {
+            // O parágrafo GOBACK em COBOL normalmente significa o fim
+    }
+
+    /**
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6010-PrintPageHeadings
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE Print-Line
+        try {
+            printLineWriter.write(pageHeading.toString());
+            printLineWriter.newLine();
+            printLineStatus = "00";
+        } catch (IOException e) {
+            printLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // WRITE Print-Line
+        try {
+            printLineWriter.write(columnHeadings.toString());
+            for (int i = 0; i < 2; i++) printLineWriter.newLine();
+            printLineStatus = "00";
+        } catch (IOException e) {
+            printLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                lineCount = var3;
+                pageCount = pageCount + var1; // ou pageCount.add(var1) para BigDecimal
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6020-Print-Report-Body
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (newpagerequired) {
+                prnpagenum = pageCount;
+                // WRITE Print-Line
+        try {
+            printLineWriter.write(pageFooting.toString());
+            for (int i = 0; i < 5; i++) printLineWriter.newLine();
+            printLineStatus = "00";
+        } catch (IOException e) {
+            printLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                var6010Printpageheadings();
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        prnmemberid = memberid;
+                prnmembername = membername;
+                prnmembertype = membertype;
+                prngender = gender;
+                // WRITE Print-Line
+        try {
+            printLineWriter.write(memberDetailLine.toString());
+            for (int i = 0; i < 1; i++) printLineWriter.newLine();
+            printLineStatus = "00";
+        } catch (IOException e) {
+            printLineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                lineCount = lineCount + var1; // ou lineCount.add(var1) para BigDecimal
+                var5000ReadMemberFile();
+    }
+
+    /**
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        // Cria um arquivo de entrada de exemplo se ele não existir, para garantir a funcionalidade.
-        createDummyInputFile();
-        
-        try {
-            new Bds0803().run();
-            System.out.println("Processo concluído com sucesso. Relatório gerado em: " + MEMBERSHIP_REPORT_PATH);
-        } catch (IOException e) {
-            System.err.println("Ocorreu um erro durante o processamento do arquivo: " + e.getMessage());
-            e.printStackTrace();
-        }
+        new Bds0803().goback();
     }
 
-    /**
-     * Orquestra a execução do programa, similar à PROCEDURE DIVISION principal.
-     * @throws IOException se ocorrer um erro de I/O.
-     */
-    public void run() throws IOException {
-        // O try-with-resources gerencia OPEN e CLOSE dos arquivos.
-        try (BufferedReader reader = new BufferedReader(new FileReader(MEMBER_FILE_PATH, StandardCharsets.ISO_8859_1));
-             BufferedWriter writer = new BufferedWriter(new FileWriter(MEMBERSHIP_REPORT_PATH, StandardCharsets.ISO_8859_1))) {
-            
-            this.memberFile = reader;
-            this.membershipReport = writer;
+    // ========== Getters e Setters ==========
 
-            // Equivalente a: PERFORM 1000-BOJ.
-            boj1000();
-            // Equivalente a: PERFORM 2000-Process.
-            process2000();
-            // Equivalente a: PERFORM 3000-EOJ.
-            eoj3000();
-        }
+    public Object getWsFileStatus() {
+        return this.wsFileStatus;
+    }
+    
+    public void setWsFileStatus(Object wsFileStatus) {
+        this.wsFileStatus = wsFileStatus;
     }
 
-    /**
-     * Equivalente ao parágrafo 1000-BOJ (Beginning of Job).
-     * Inicializa o processo, imprime o primeiro cabeçalho e lê o primeiro registro.
-     */
-    private void boj1000() throws IOException {
-        // OPEN INPUT/OUTPUT são tratados pelo try-with-resources.
-        printPageHeadings6010();
-        readMemberFile5000();
+    public Object getPageHeading() {
+        return this.pageHeading;
+    }
+    
+    public void setPageHeading(Object pageHeading) {
+        this.pageHeading = pageHeading;
     }
 
-    /**
-     * Equivalente ao parágrafo 2000-Process.
-     * Processa os registros até o final do arquivo.
-     */
-    private void process2000() throws IOException {
-        // Equivalente a: PERFORM 6020-Print-Report-Body UNTIL WS-Memb-File-EOF.
-        while (!wsMembFileEof) {
-            printReportBody6020();
-        }
+    public String getFiller1275() {
+        return this.filler1275;
+    }
+    
+    public void setFiller1275(String filler1275) {
+        this.filler1275 = filler1275;
     }
 
-    /**
-     * Equivalente ao parágrafo 3000-EOJ (End of Job).
-     * Finaliza o relatório e fecha os arquivos.
-     */
-    private void eoj3000() throws IOException {
-        // Equivalente a: WRITE Print-Line FROM Report-Footing AFTER ADVANCING 5 LINES.
-        writeLines(REPORT_FOOTING, 5);
-        // CLOSE Member-File, Membership-Report são tratados pelo try-with-resources.
+    public Object getPageFooting() {
+        return this.pageFooting;
+    }
+    
+    public void setPageFooting(Object pageFooting) {
+        this.pageFooting = pageFooting;
     }
 
-    /**
-     * Equivalente ao parágrafo 5000-Read-Member-File.
-     * Lê uma linha do arquivo de membros e a parseia no registro 'currentMemberRec'.
-     * Define o flag de fim de arquivo se não houver mais linhas.
-     */
-    private void readMemberFile5000() throws IOException {
-        String line = memberFile.readLine();
-        // Equivalente a: AT END SET WS-Memb-File-EOF TO TRUE
-        if (line == null) {
-            wsMembFileEof = true;
-        } else {
-            currentMemberRec = new MemberRec();
-            currentMemberRec.memberId = safeSubstring(line, 0, 5);
-            currentMemberRec.memberName = safeSubstring(line, 5, 25);
-            currentMemberRec.memberType = safeSubstring(line, 25, 26);
-            currentMemberRec.gender = safeSubstring(line, 26, 27);
-        }
+    public String getFiller1276() {
+        return this.filler1276;
+    }
+    
+    public void setFiller1276(String filler1276) {
+        this.filler1276 = filler1276;
     }
 
-    /**
-     * Equivalente ao parágrafo 6010-PrintPageHeadings.
-     * Imprime o cabeçalho da página e os títulos das colunas.
-     */
-    private void printPageHeadings6010() throws IOException {
-        // Equivalente a: WRITE Print-Line FROM Page-Heading AFTER ADVANCING PAGE
-        membershipReport.write('\f'); // Form-feed para nova página
-        writeLines(PAGE_HEADING, 0); // 0 para não avançar linhas extras
-
-        // Equivalente a: WRITE Print-Line FROM Column-Headings AFTER ADVANCING 2 LINES
-        writeLines(COLUMN_HEADINGS, 2);
-
-        // Equivalente a: MOVE 3 TO Line-Count
-        lineCount = 3;
-        // Equivalente a: ADD 1 TO Page-Count
-        pageCount++;
+    public String getFiller1277() {
+        return this.filler1277;
+    }
+    
+    public void setFiller1277(String filler1277) {
+        this.filler1277 = filler1277;
     }
 
-    /**
-     * Equivalente ao parágrafo 6020-Print-Report-Body.
-     * Verifica a necessidade de uma nova página, formata e imprime a linha de detalhe,
-     * e lê o próximo registro.
-     */
-    private void printReportBody6020() throws IOException {
-        // Equivalente a: IF NewPageRequired
-        if (lineCount >= 40) {
-            String pageFooting = formatPageFooting();
-            // Equivalente a: WRITE Print-Line FROM Page-Footing AFTER ADVANCING 5 LINES
-            writeLines(pageFooting, 5);
-            // Equivalente a: PERFORM 6010-PrintPageHeadings
-            printPageHeadings6010();
-        }
-
-        // Equivalente a: MOVEs para a linha de detalhe
-        String detailLine = formatMemberDetailLine();
-        // Equivalente a: WRITE Print-Line FROM Member-Detail-Line AFTER ADVANCING 1 LINE
-        writeLines(detailLine, 1);
-
-        // Equivalente a: ADD 1 TO Line-Count
-        lineCount++;
-        // Equivalente a: PERFORM 5000-Read-Member-File
-        readMemberFile5000();
+    public String getPrnpagenum() {
+        return this.prnpagenum;
+    }
+    
+    public void setPrnpagenum(String prnpagenum) {
+        this.prnpagenum = prnpagenum;
     }
 
-    // --- Métodos Utilitários ---
-
-    /**
-     * Formata a linha de detalhe do membro (01 Member-Detail-Line).
-     * @return A string formatada da linha de detalhe.
-     */
-    private String formatMemberDetailLine() {
-        // 12 FILLER        PIC X  VALUE SPACES.
-        // 12 PrnMemberId   PIC X(5).
-        // 12 FILLER        PIC X(4) VALUE SPACES.
-        // 12 PrnMemberName PIC X(20).
-        // 12 FILLER        PIC XX VALUE SPACES.
-        // 12 PrnMemberType PIC X.
-        // 12 FILLER        PIC X(4) VALUE SPACES.
-        // 12 PrnGender     PIC X.
-        return String.format(" %-5s    %-20s  %s    %s",
-                currentMemberRec.memberId,
-                currentMemberRec.memberName,
-                currentMemberRec.memberType,
-                currentMemberRec.gender);
+    public String getColumnHeadings() {
+        return this.columnHeadings;
+    }
+    
+    public void setColumnHeadings(String columnHeadings) {
+        this.columnHeadings = columnHeadings;
     }
 
-    /**
-     * Formata a linha de rodapé da página (01 Page-Footing).
-     * @return A string formatada do rodapé.
-     */
-    private String formatPageFooting() {
-        // 12 FILLER        PIC X(15) VALUE SPACES.
-        // 12 FILLER        PIC X(7)  VALUE "Page : ".
-        // 12 PrnPageNum    PIC Z9.
-        String prnPageNum = String.format("%2d", pageCount).stripLeading();
-        return String.format("%15s%s%s", " ", "Page : ", prnPageNum);
+    public Object getMemberDetailLine() {
+        return this.memberDetailLine;
+    }
+    
+    public void setMemberDetailLine(Object memberDetailLine) {
+        this.memberDetailLine = memberDetailLine;
     }
 
-    /**
-     * Escreve uma linha no arquivo de relatório, avançando um número especificado de linhas.
-     * @param content A string a ser escrita.
-     * @param linesToAdvance O número de linhas a avançar (1 = próxima linha, 2 = pular uma linha, etc.).
-     */
-    private void writeLines(String content, int linesToAdvance) throws IOException {
-        if (linesToAdvance > 0) {
-            for (int i = 0; i < linesToAdvance - 1; i++) {
-                membershipReport.newLine();
-            }
-        }
-        membershipReport.write(padRight(content, REPORT_LINE_WIDTH));
-        membershipReport.newLine();
+    public String getFiller1278() {
+        return this.filler1278;
+    }
+    
+    public void setFiller1278(String filler1278) {
+        this.filler1278 = filler1278;
     }
 
-    /**
-     * Garante que uma string tenha um comprimento fixo, preenchendo com espaços à direita.
-     * @param s A string de entrada.
-     * @param n O comprimento desejado.
-     * @return A string preenchida.
-     */
-    private String padRight(String s, int n) {
-        return String.format("%-" + n + "s", s);
+    public String getPrnmemberid() {
+        return this.prnmemberid;
+    }
+    
+    public void setPrnmemberid(String prnmemberid) {
+        this.prnmemberid = prnmemberid;
     }
 
-    /**
-     * Extrai uma substring de forma segura, evitando IndexOutOfBoundsException.
-     * @param s A string de origem.
-     * @param begin O índice inicial.
-     * @param end O índice final.
-     * @return A substring ou uma string vazia se os índices estiverem fora dos limites.
-     */
-    private String safeSubstring(String s, int begin, int end) {
-        int len = s.length();
-        if (begin >= len) return "";
-        return s.substring(begin, Math.min(end, len));
+    public String getFiller1279() {
+        return this.filler1279;
+    }
+    
+    public void setFiller1279(String filler1279) {
+        this.filler1279 = filler1279;
     }
 
-    /**
-     * Cria um arquivo de entrada de exemplo (MEMBERS.txt) se ele não existir.
-     * Isso torna o programa Java executável e testável imediatamente.
-     */
-    private static void createDummyInputFile() {
-        File file = new File(MEMBER_FILE_PATH);
-        if (!file.exists()) {
-            System.out.println("Arquivo de entrada não encontrado. Criando arquivo de exemplo: " + MEMBER_FILE_PATH);
-            try (BufferedWriter writer = new BufferedWriter(new FileWriter(file, StandardCharsets.ISO_8859_1))) {
-                // Layout do MemberRec: X(5) X(20) 9 X
-                writer.write(padRight("10001John Smith          1M", 27)); writer.newLine();
-                writer.write(padRight("10002Jane Doe            2F", 27)); writer.newLine();
-                writer.write(padRight("10003Peter Jones         1M", 27)); writer.newLine();
-                // Adiciona registros suficientes para testar a paginação
-                for (int i = 4; i <= 50; i++) {
-                    String record = String.format("%-5s%-20s%1d%1s",
-                        "20" + String.format("%03d", i),
-                        "Member Name " + i,
-                        (i % 3) + 1,
-                        (i % 2 == 0) ? "F" : "M");
-                    writer.write(padRight(record, 27));
-                    writer.newLine();
-                }
-            } catch (IOException e) {
-                System.err.println("Não foi possível criar o arquivo de entrada de exemplo: " + e.getMessage());
-            }
-        }
+    public String getPrnmembername() {
+        return this.prnmembername;
     }
+    
+    public void setPrnmembername(String prnmembername) {
+        this.prnmembername = prnmembername;
+    }
+
+    public String getFiller1280() {
+        return this.filler1280;
+    }
+    
+    public void setFiller1280(String filler1280) {
+        this.filler1280 = filler1280;
+    }
+
+    public String getPrnmembertype() {
+        return this.prnmembertype;
+    }
+    
+    public void setPrnmembertype(String prnmembertype) {
+        this.prnmembertype = prnmembertype;
+    }
+
+    public String getFiller1281() {
+        return this.filler1281;
+    }
+    
+    public void setFiller1281(String filler1281) {
+        this.filler1281 = filler1281;
+    }
+
+    public String getPrngender() {
+        return this.prngender;
+    }
+    
+    public void setPrngender(String prngender) {
+        this.prngender = prngender;
+    }
+
+    public String getReportFooting() {
+        return this.reportFooting;
+    }
+    
+    public void setReportFooting(String reportFooting) {
+        this.reportFooting = reportFooting;
+    }
+
+    public int getLineCount() {
+        return this.lineCount;
+    }
+    
+    public void setLineCount(int lineCount) {
+        this.lineCount = lineCount;
+    }
+
+    public Object getNewpagerequired() {
+        return this.newpagerequired;
+    }
+    
+    public void setNewpagerequired(Object newpagerequired) {
+        this.newpagerequired = newpagerequired;
+    }
+
+    public int getPageCount() {
+        return this.pageCount;
+    }
+    
+    public void setPageCount(int pageCount) {
+        this.pageCount = pageCount;
+    }
+
 }

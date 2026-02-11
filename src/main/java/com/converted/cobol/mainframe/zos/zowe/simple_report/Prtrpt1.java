@@ -1,265 +1,511 @@
 package com.converted.cobol.mainframe.zos.zowe.simple_report;
 
 import java.io.BufferedReader;
-import java.io.BufferedWriter;
 import java.io.FileReader;
-import java.io.FileWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
-import java.text.DecimalFormat;
 
 /**
- * Convertido de: PRTRPT1
- * REMARKS:
- * This is an extension of Michael Coughlan's
- * report program from the Apress book
- * "Beginning COBOL for Programers"
- * Chapter 8.
- * I have added a basic structure and error checking.
+ * Classe convertida do programa COBOL: PRTRPT1
+ * 
+ * Arquivo original: prtrpt1.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Prtrpt1 {
 
-    //<editor-fold desc="File and Record Structures">
+    // ========== Campos ==========
 
-    // FD MemberFile
+    /** Origem COBOL: WS-File-Status */
+    private Object wsFileStatus;
+    /** Origem COBOL: PageHeading */
+    private Object pageheading;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(44) */
+    private String filler1371;
+    /** Origem COBOL: PageFooting */
+    private Object pagefooting;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(15) */
+    private String filler1372;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(7) */
+    private String filler1373;
+    /** Origem COBOL: PrnPageNum
+    PIC: Z9 */
+    private String prnpagenum;
+    /** Origem COBOL: ColumnHeadings
+    PIC: X(41) */
+    private String columnheadings;
+    /** Origem COBOL: MemberDetailLine */
+    private Object memberdetailline;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X */
+    private String filler1374;
+    /** Origem COBOL: PrnMemberId
+    PIC: X(5) */
+    private String prnmemberid;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(4) */
+    private String filler1375;
+    /** Origem COBOL: PrnMemberName
+    PIC: X(20) */
+    private String prnmembername;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: XX */
+    private String filler1376;
+    /** Origem COBOL: PrnMemberType
+    PIC: X */
+    private String prnmembertype;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(4) */
+    private String filler1377;
+    /** Origem COBOL: PrnMemberGender
+    PIC: X */
+    private String prnmembergender;
+    /** Origem COBOL: ReportFooting
+    PIC: X(44) */
+    private String reportfooting;
+    /** Origem COBOL: Abnormal-Line */
+    private Object abnormalLine;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(9) */
+    private String filler1378;
+    /** Origem COBOL: Abn-Paragraph
+    PIC: X(4) */
+    private String abnParagraph;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(21) */
+    private String filler1379;
+    /** Origem COBOL: Abn-Code
+    PIC: X(02) */
+    private String abnCode;
+    /** Origem COBOL: LineCount
+    PIC: 99 */
+    private int linecount;
+    /** Origem COBOL: NewPageRequired */
+    private Object newpagerequired;
+    /** Origem COBOL: PageCount
+    PIC: 99 */
+    private int pagecount;
+
+    // ========== Construtor ==========
+
+    public Prtrpt1() {
+        // Inicialização padrão
+        this.filler1372 = "";
+        this.filler1373 = "Page";
+        this.filler1374 = "";
+        this.filler1375 = "";
+        this.filler1376 = "";
+        this.filler1377 = "";
+        this.filler1378 = "**ERROR:";
+        this.linecount = 0;
+        this.newpagerequired = 40;
+        this.pagecount = 0;
+    }
+
+    // ========== Métodos ==========
+
     /**
-     * Represents the 01 MemberRec structure.
+     * Origem COBOL: END-EVALUATE
      */
-    static record MemberRec(String memberId, String memberName, int memberType, String memberGender) {
-        /**
-         * Parses a fixed-width string from members.dat into a MemberRec object.
-         * 02 MemberId      PIC X(5).
-         * 02 MemberName    PIC X(20).
-         * 02 MemberType    PIC 9.
-         * 02 MemberGender  PIC X.
-         */
-        public static MemberRec fromString(String line) {
-            if (line.length() < 27) {
-                // Handle short lines to prevent exceptions, maybe return a default/error record
-                // For this conversion, we assume valid data as per COBOL's behavior before an I/O error.
-                line = String.format("%-27s", line);
+    public void endEvaluate() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 1020-Open-Member-File
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // OPEN INPUT MemberFile
+        try {
+            memberfileReader = new BufferedReader(new FileReader("memberfile.txt"));
+            memberfileStatus = "00";
+        } catch (IOException e) {
+            memberfileStatus = "35"; // Arquivo não encontrado
+            throw new RuntimeException("Erro ao abrir arquivo: " + e.getMessage());
+        }
+                switch (true) {
+                case WS-Member-Good CONTINUE:
+                default:
+                abnParagraph = "1020";
+                abnCode = wsMemberStatus;
+                var9000AbnormalEnd();
+    }
+
+    /**
+     * Origem COBOL: END-EVALUATE
+     */
+    public void endEvaluate() {
+        // Convertido via LLM (comandos não suportados: 2)
+        {
+            // A lógica do parágrafo 2000-Process (PERFORM UNTIL) é tipicamente
+            // tratada em um método de processamento principal que então chama este método.
+            // Este método implementa a lógica de finalização do parágrafo 3000-End-Job.
+        
+            // COBOL: WRITE PrintLine FROM ReportFooting AFTER ADVANCING 5 LINES.
+            // TODO: Assumindo que existe um objeto 'reportWriter' (ex: PrintWriter) para escrever no arquivo de saída.
+            // "AFTER ADVANCING 5 LINES" significa imprimir 4 linhas em branco antes do conteúdo.
+            for (int
+    }
+
+    /**
+     * Origem COBOL: MembershipReport
+     */
+    public void membershipreport() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 5000-Read-Member-File
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // READ MemberFile
+        try {
+            String memberfileRecordLine = memberfileReader.readLine();
+            if (memberfileRecordLine == null) {
+                memberfileStatus = "10"; // End of file
+                memberfileEof = true;
+                // AT END
+            } else {
+                memberfileStatus = "00";
+                memberfileRecord = memberfileRecordLine;
             }
-            String memberId = line.substring(0, 5);
-            String memberName = line.substring(5, 25);
-            int memberType = Integer.parseInt(line.substring(25, 26));
-            String memberGender = line.substring(26, 27);
-            return new MemberRec(memberId, memberName, memberType, memberGender);
+        } catch (IOException e) {
+            memberfileStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
+        }
+                wsMemberEof = true;
+    }
+
+    /**
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        switch (true) {
+                case WS-Member-Okay CONTINUE:
+                default:
+                abnParagraph = "5000";
+                abnCode = wsMemberStatus;
+                var9000AbnormalEnd();
+    }
+
+    /**
+     * Origem COBOL: END-EVALUATE
+     */
+    public void endEvaluate() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6100-Print-Page-Headings
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE PrintLine
+        try {
+            printlineWriter.write(pageheading.toString());
+            printlineWriter.newLine();
+            printlineStatus = "00";
+        } catch (IOException e) {
+            printlineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // WRITE PrintLine
+        try {
+            printlineWriter.write(columnheadings.toString());
+            for (int i = 0; i < 2; i++) printlineWriter.newLine();
+            printlineStatus = "00";
+        } catch (IOException e) {
+            printlineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                linecount = var3;
+                pagecount = pagecount + var1; // ou pagecount.add(var1) para BigDecimal
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6200-Print-Report-Body
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (newpagerequired) {
+                prnpagenum = pagecount;
+                // WRITE PrintLine
+        try {
+            printlineWriter.write(pagefooting.toString());
+            for (int i = 0; i < 5; i++) printlineWriter.newLine();
+            printlineStatus = "00";
+        } catch (IOException e) {
+            printlineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                var6100PrintPageHeadings();
+    }
+
+    /**
+     * Origem COBOL: END-IF
+     */
+    public void endIf() {
+        prnmemberid = memberid;
+                prnmembername = membername;
+                prnmembertype = membertype;
+                prnmembergender = membergender;
+                // WRITE PrintLine
+        try {
+            printlineWriter.write(memberdetailline.toString());
+            for (int i = 0; i < 1; i++) printlineWriter.newLine();
+            printlineStatus = "00";
+        } catch (IOException e) {
+            printlineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                linecount = linecount + var1; // ou linecount.add(var1) para BigDecimal
+                var5000ReadMemberFile();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 9000-Abnormal-End
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE PrintLine
+        try {
+            printlineWriter.write(abnormalLine.toString());
+            printlineWriter.newLine();
+            printlineStatus = "00";
+        } catch (IOException e) {
+            printlineStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // CLOSE MemberFile
+        try {
+            if (memberfileReader != null) { memberfileReader.close(); memberfileReader = null; }
+            if (memberfileWriter != null) { memberfileWriter.close(); memberfileWriter = null; }
+            memberfileStatus = "00";
+        } catch (IOException e) {
+            memberfileStatus = "30";
         }
     }
 
-    //</editor-fold>
-
-    //<editor-fold desc="Working-Storage Section">
-
-    // File Status flags - In Java, these are largely replaced by exceptions and null checks.
-    // WS-File-Status is simulated with boolean flags and exception handling.
-    private boolean wsMemberEof = false;
-
-    // Report layout constants
-    private static final String PAGE_HEADING = "Rolling Greens Golf Club - Membership Report";
-    private static final String COLUMN_HEADINGS = "MemberID  Member Name         Type Gender";
-    private static final String REPORT_FOOTING = "**** End - Rolling Greens Member Report ****";
-
-    // Counters
-    private int lineCount = 0;
-    private int pageCount = 0;
-
-    // Condition for NewPageRequired (VALUE 40 THRU 99)
-    private static final int LINES_PER_PAGE = 40;
-
-    // Current record being processed
-    private MemberRec currentMemberRec;
-
-    // File I/O resources
-    private BufferedReader memberFileReader;
-    private BufferedWriter reportWriter;
-
-    //</editor-fold>
+    /**
+     * Origem COBOL: MembershipReport
+     */
+    public void membershipreport() {
+        return; // STOP RUN
+    }
 
     /**
-     * Main entry point for the application.
+     * Ponto de entrada do programa
      */
     public static void main(String[] args) {
-        new Prtrpt1().run();
+        new Prtrpt1().endEvaluate();
     }
 
-    /**
-     * Executes the main logic of the COBOL program.
-     * It uses try-with-resources to manage file resources, which handles
-     * OPEN, CLOSE, and I/O errors, replacing the COBOL file status checks.
-     */
-    public void run() {
-        try (
-            BufferedWriter writer = new BufferedWriter(new FileWriter("../spool/roster.rpt"));
-            BufferedReader reader = new BufferedReader(new FileReader("../data/members.dat"))
-        ) {
-            this.reportWriter = writer;
-            this.memberFileReader = reader;
+    // ========== Getters e Setters ==========
 
-            // The successful opening of files in try-with-resources is equivalent to
-            // the checks for WS-Report-Good and WS-Member-Good in COBOL.
-            // If opening fails, an IOException is thrown and caught below.
-
-            mainline();
-
-        } catch (IOException e) {
-            // This catch block serves the purpose of the 9000-Abnormal-End paragraph
-            // for file-related errors. It reports the error and terminates.
-            System.err.println("**ERROR: A critical file I/O error occurred.");
-            System.err.println("File Status Code is: " + e.getClass().getSimpleName());
-            System.err.println("Message: " + e.getMessage());
-        }
+    public Object getWsFileStatus() {
+        return this.wsFileStatus;
+    }
+    
+    public void setWsFileStatus(Object wsFileStatus) {
+        this.wsFileStatus = wsFileStatus;
     }
 
-    /**
-     * Corresponds to 0000-Mainline in COBOL.
-     * The main control flow of the program.
-     */
-    private void mainline() throws IOException {
-        beginJob();
-        process();
-        endJob();
+    public Object getPageheading() {
+        return this.pageheading;
+    }
+    
+    public void setPageheading(Object pageheading) {
+        this.pageheading = pageheading;
     }
 
-    /**
-     * Corresponds to 1000-Begin-Job.
-     * Initializes the report and performs the first read.
-     */
-    private void beginJob() throws IOException {
-        // 1010-Open-Report and 1020-Open-Member-File are handled by try-with-resources in run()
-        printPageHeadings();
-        readMemberFile();
+    public String getFiller1371() {
+        return this.filler1371;
+    }
+    
+    public void setFiller1371(String filler1371) {
+        this.filler1371 = filler1371;
     }
 
-    /**
-     * Corresponds to 2000-Process.
-     * Processes records until the end of the member file is reached.
-     */
-    private void process() throws IOException {
-        // PERFORM 6200-Print-Report-Body UNTIL WS-Member-EOF
-        while (!wsMemberEof) {
-            printReportBody();
-        }
+    public Object getPagefooting() {
+        return this.pagefooting;
+    }
+    
+    public void setPagefooting(Object pagefooting) {
+        this.pagefooting = pagefooting;
     }
 
-    /**
-     * Corresponds to 3000-End-Job.
-     * Writes the final report footer. File closing is handled by try-with-resources.
-     */
-    private void endJob() throws IOException {
-        // WRITE PrintLine FROM ReportFooting AFTER ADVANCING 5 LINES
-        writeLine(REPORT_FOOTING, 5);
+    public String getFiller1372() {
+        return this.filler1372;
+    }
+    
+    public void setFiller1372(String filler1372) {
+        this.filler1372 = filler1372;
     }
 
-    /**
-     * Corresponds to 5000-Read-Member-File.
-     * Reads a record from the member file and sets the EOF flag.
-     * I/O errors are thrown and caught by the main run() method.
-     */
-    private void readMemberFile() throws IOException {
-        String line = memberFileReader.readLine();
-        // AT END SET WS-Member-EOF TO TRUE
-        if (line == null) {
-            wsMemberEof = true;
-        } else {
-            // The EVALUATE TRUE WHEN WS-Member-Okay is implicit.
-            // If readLine() succeeds, the status is "Okay".
-            // If it fails, it throws an IOException, which is the "OTHER" case.
-            currentMemberRec = MemberRec.fromString(line);
-        }
+    public String getFiller1373() {
+        return this.filler1373;
+    }
+    
+    public void setFiller1373(String filler1373) {
+        this.filler1373 = filler1373;
     }
 
-    /**
-     * Corresponds to 6100-Print-Page-Headings.
-     * Prints the main page and column headers for a new page.
-     */
-    private void printPageHeadings() throws IOException {
-        // WRITE PrintLine FROM PageHeading AFTER ADVANCING PAGE
-        writeLine(PAGE_HEADING, -1); // -1 signifies new page
-        // WRITE PrintLine FROM ColumnHeadings AFTER ADVANCING 2 LINES
-        writeLine(COLUMN_HEADINGS, 2);
-        // MOVE 3 TO LineCount
-        lineCount = 3; // 1 for heading + 2 for columns (1 text, 1 blank)
-        // ADD 1 TO PageCount
-        pageCount++;
+    public String getPrnpagenum() {
+        return this.prnpagenum;
+    }
+    
+    public void setPrnpagenum(String prnpagenum) {
+        this.prnpagenum = prnpagenum;
     }
 
-    /**
-     * Corresponds to 6200-Print-Report-Body.
-     * Handles page breaks and prints a single member detail line.
-     */
-    private void printReportBody() throws IOException {
-        // IF NewPageRequired
-        if (lineCount >= LINES_PER_PAGE) {
-            // MOVE PageCount TO PrnPageNum
-            // WRITE PrintLine FROM PageFooting AFTER ADVANCING 5 LINES
-            writeLine(formatPageFooting(pageCount), 5);
-            // PERFORM 6100-Print-Page-Headings
-            printPageHeadings();
-        }
-
-        // MOVE MemberId TO PrnMemberId, etc.
-        String detailLine = formatMemberDetailLine(currentMemberRec);
-        // WRITE PrintLine FROM MemberDetailLine AFTER ADVANCING 1 LINE
-        writeLine(detailLine, 1);
-        // ADD 1 TO LineCount
-        lineCount++;
-        // PERFORM 5000-Read-Member-File
-        readMemberFile();
+    public String getColumnheadings() {
+        return this.columnheadings;
+    }
+    
+    public void setColumnheadings(String columnheadings) {
+        this.columnheadings = columnheadings;
     }
 
-    //<editor-fold desc="Formatting and I/O Helper Methods">
-
-    /**
-     * Formats the page footing line.
-     * 01  PageFooting.
-     *     02 FILLER        PIC X(15) VALUE SPACES.
-     *     02 FILLER        PIC X(7)  VALUE "Page : ".
-     *     02 PrnPageNum    PIC Z9.
-     */
-    private String formatPageFooting(int pageNum) {
-        // Z9 format: leading zero is replaced by a space.
-        String formattedPageNum = String.format("%2d", pageNum);
-        return String.format("%15s%s%s", "", "Page : ", formattedPageNum);
+    public Object getMemberdetailline() {
+        return this.memberdetailline;
+    }
+    
+    public void setMemberdetailline(Object memberdetailline) {
+        this.memberdetailline = memberdetailline;
     }
 
-    /**
-     * Formats the member detail line.
-     * 01  MemberDetailLine.
-     *     02 FILLER        PIC X  VALUE SPACES.
-     *     02 PrnMemberId   PIC X(5).
-     *     02 FILLER        PIC X(4) VALUE SPACES.
-     *     02 PrnMemberName PIC X(20).
-     *     02 FILLER        PIC XX VALUE SPACES.
-     *     02 PrnMemberType PIC X.
-     *     02 FILLER        PIC X(4) VALUE SPACES.
-     *     02 PrnMemberGender     PIC X.
-     */
-    private String formatMemberDetailLine(MemberRec rec) {
-        return String.format(" %-5s    %-20s  %d    %s",
-            rec.memberId(),
-            rec.memberName(),
-            rec.memberType(),
-            rec.memberGender());
+    public String getFiller1374() {
+        return this.filler1374;
+    }
+    
+    public void setFiller1374(String filler1374) {
+        this.filler1374 = filler1374;
     }
 
-    /**
-     * Helper method to write a line to the report with COBOL-style line advancing.
-     * @param text The text to write.
-     * @param linesToAdvance Number of lines to advance. 1 is next line, 2 is one blank line, etc.
-     *                       A value of -1 signifies ADVANCING PAGE.
-     */
-    private void writeLine(String text, int linesToAdvance) throws IOException {
-        if (linesToAdvance == -1) { // ADVANCING PAGE
-            reportWriter.write('\f');
-        } else {
-            for (int i = 1; i < linesToAdvance; i++) {
-                reportWriter.newLine();
-            }
-        }
-        reportWriter.write(text);
-        reportWriter.newLine();
+    public String getPrnmemberid() {
+        return this.prnmemberid;
+    }
+    
+    public void setPrnmemberid(String prnmemberid) {
+        this.prnmemberid = prnmemberid;
     }
 
-    //</editor-fold>
+    public String getFiller1375() {
+        return this.filler1375;
+    }
+    
+    public void setFiller1375(String filler1375) {
+        this.filler1375 = filler1375;
+    }
+
+    public String getPrnmembername() {
+        return this.prnmembername;
+    }
+    
+    public void setPrnmembername(String prnmembername) {
+        this.prnmembername = prnmembername;
+    }
+
+    public String getFiller1376() {
+        return this.filler1376;
+    }
+    
+    public void setFiller1376(String filler1376) {
+        this.filler1376 = filler1376;
+    }
+
+    public String getPrnmembertype() {
+        return this.prnmembertype;
+    }
+    
+    public void setPrnmembertype(String prnmembertype) {
+        this.prnmembertype = prnmembertype;
+    }
+
+    public String getFiller1377() {
+        return this.filler1377;
+    }
+    
+    public void setFiller1377(String filler1377) {
+        this.filler1377 = filler1377;
+    }
+
+    public String getPrnmembergender() {
+        return this.prnmembergender;
+    }
+    
+    public void setPrnmembergender(String prnmembergender) {
+        this.prnmembergender = prnmembergender;
+    }
+
+    public String getReportfooting() {
+        return this.reportfooting;
+    }
+    
+    public void setReportfooting(String reportfooting) {
+        this.reportfooting = reportfooting;
+    }
+
+    public Object getAbnormalLine() {
+        return this.abnormalLine;
+    }
+    
+    public void setAbnormalLine(Object abnormalLine) {
+        this.abnormalLine = abnormalLine;
+    }
+
+    public String getFiller1378() {
+        return this.filler1378;
+    }
+    
+    public void setFiller1378(String filler1378) {
+        this.filler1378 = filler1378;
+    }
+
+    public String getAbnParagraph() {
+        return this.abnParagraph;
+    }
+    
+    public void setAbnParagraph(String abnParagraph) {
+        this.abnParagraph = abnParagraph;
+    }
+
+    public String getFiller1379() {
+        return this.filler1379;
+    }
+    
+    public void setFiller1379(String filler1379) {
+        this.filler1379 = filler1379;
+    }
+
+    public String getAbnCode() {
+        return this.abnCode;
+    }
+    
+    public void setAbnCode(String abnCode) {
+        this.abnCode = abnCode;
+    }
+
+    public int getLinecount() {
+        return this.linecount;
+    }
+    
+    public void setLinecount(int linecount) {
+        this.linecount = linecount;
+    }
+
+    public Object getNewpagerequired() {
+        return this.newpagerequired;
+    }
+    
+    public void setNewpagerequired(Object newpagerequired) {
+        this.newpagerequired = newpagerequired;
+    }
+
+    public int getPagecount() {
+        return this.pagecount;
+    }
+    
+    public void setPagecount(int pagecount) {
+        this.pagecount = pagecount;
+    }
+
 }

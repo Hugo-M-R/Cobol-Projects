@@ -8,7 +8,7 @@ package com.converted.cobol.mainframe.zos.normal;
  * ⚠️ Conversão via regras - revisar manualmente
  *
  * @generated Conversão automática COBOL → Java 21
- * @since 2026-01-29
+ * @since 2026-02-11
  */
 public class Unknown {
 

@@ -6,347 +6,984 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.math.BigDecimal;
-import java.math.BigInteger;
-import java.text.DecimalFormat;
-import java.time.LocalDate;
+import java.util.Arrays;
 
 /**
- * Convertido de: ODS0106
- * <p>
- * This Java program is a conversion of the COBOL program ODS0106.
- * It reads an account record file (ACCTREC), processes each record,
- * and generates a financial report (PRTLINE).
- * <p>
- * ASSUMPTIONS:
- * 1. The input file 'ACCTREC' is a fixed-length text file.
- * 2. The packed decimal fields (COMP-3) are represented as right-justified,
- *    zero-padded numeric strings in the text file (e.g., 9 characters for S9(7)V99).
+ * Classe convertida do programa COBOL: ODS0106
+ * 
+ * Arquivo original: ODS0106.cbl
+ * 
+ * ⚠️ Conversão via regras - revisar manualmente
+ *
+ * @generated Conversão automática COBOL → Java 21
+ * @since 2026-02-11
  */
 public class Ods0106 {
 
-    // --- FILE SECTION Data Structures (as inner classes) ---
+    // ========== Campos ==========
 
-    /**
-     * Represents the record structure of the input file ACCT-REC.
-     * Corresponds to FD ACCT-REC.
-     */
-    static class AcctRec {
-        String acctNo;          // PIC X(8)
-        BigDecimal acctLimit;   // PIC S9(7)V99 COMP-3
-        BigDecimal acctBalance; // PIC S9(7)V99 COMP-3
-        String lastName;        // PIC X(20)
-        String firstName;       // PIC X(15)
-        ClientAddr clientAddr = new ClientAddr();
-        String reserved;        // PIC X(7)
-        String comments;        // PIC X(50)
-
-        /**
-         * Represents the nested CLIENT-ADDR structure.
-         */
-        static class ClientAddr {
-            String streetAddr;  // PIC X(25)
-            String cityCounty;  // PIC X(20)
-            String usaState;    // PIC X(15)
-        }
-    }
-
-    /**
-     * Represents the record structure for accounts that are over their limit.
-     * Corresponds to 01 OVERLIMIT.
-     */
-    static class OverlimitRecord {
-        String olAcctNo;        // PIC X(8)
-        BigDecimal olAcctLimit; // PIC S9(7)V99 COMP-3
-        BigDecimal olAcctBalance; // PIC S9(7)V99 COMP-3
-        String olLastname;      // PIC X(20)
-        String olFirstname;     // PIC X(15)
-    }
-
-    // --- WORKING-STORAGE SECTION Variables ---
-
-    // 01 FILLER
-    private char lastrec = ' ';
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação */
+    private Object filler1342;
+    /** Origem COBOL: LASTREC
+    PIC: X */
+    private String lastrec;
+    /** Origem COBOL: DISP-SUB1
+    PIC: 9999 */
     private int dispSub1;
+    /** Origem COBOL: SUB1
+    PIC: 99 */
     private int sub1;
+    /** Origem COBOL: OVERLIMIT */
+    private Object overlimit;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    OCCURS 45 TIMES */
+    private Object[] filler1343;
+    /** Origem COBOL: OL-ACCT-NO
+    PIC: X(8) */
+    private String olAcctNo;
+    /** Origem COBOL: OL-ACCT-LIMIT
+    PIC: S9(7)V99 */
+    private BigDecimal olAcctLimit;
+    /** Origem COBOL: OL-ACCT-BALANCE
+    PIC: S9(7)V99 */
+    private BigDecimal olAcctBalance;
+    /** Origem COBOL: OL-LASTNAME
+    PIC: X(20) */
+    private String olLastname;
+    /** Origem COBOL: OL-FIRSTNAME
+    PIC: X(15) */
+    private String olFirstname;
+    /** Origem COBOL: CLIENTS-PER-STATE */
+    private Object clientsPerState;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(19) */
+    private String filler1344;
+    /** Origem COBOL: VIRGINIA-CLIENTS
+    PIC: 9(3) */
+    private int virginiaClients;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(59) */
+    private String filler1345;
+    /** Origem COBOL: OVERLIMIT-STATUS */
+    private Object overlimitStatus;
+    /** Origem COBOL: OLS-STATUS
+    PIC: X(30) */
+    private String olsStatus;
+    /** Origem COBOL: OLS-ACCTNUM
+    PIC: XXXX */
+    private String olsAcctnum;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(45) */
+    private String filler1346;
+    /** Origem COBOL: HEADER-1 */
+    private Object header1;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(20) */
+    private String filler1347;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(60) */
+    private String filler1348;
+    /** Origem COBOL: HEADER-2 */
+    private Object header2;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(05) */
+    private String filler1349;
+    /** Origem COBOL: HDR-YR
+    PIC: 9(04) */
+    private int hdrYr;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(02) */
+    private String filler1350;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(06) */
+    private String filler1351;
+    /** Origem COBOL: HDR-MO
+    PIC: X(02) */
+    private String hdrMo;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(02) */
+    private String filler1352;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(04) */
+    private String filler1353;
+    /** Origem COBOL: HDR-DAY
+    PIC: X(02) */
+    private String hdrDay;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(56) */
+    private String filler1354;
+    /** Origem COBOL: HEADER-3 */
+    private Object header3;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(08) */
+    private String filler1355;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(02) */
+    private String filler1356;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(10) */
+    private String filler1357;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(15) */
+    private String filler1358;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(06) */
+    private String filler1359;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(06) */
+    private String filler1360;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(08) */
+    private String filler1361;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(40) */
+    private String filler1362;
+    /** Origem COBOL: HEADER-4 */
+    private Object header4;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(08) */
+    private String filler1363;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(02) */
+    private String filler1364;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(10) */
+    private String filler1365;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(15) */
+    private String filler1366;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(10) */
+    private String filler1367;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(02) */
+    private String filler1368;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(13) */
+    private String filler1369;
+    /** Origem COBOL: FILLER
+    FILLER - usado para espaçamento/formatação
+    PIC: X(40) */
+    private String filler1370;
+    /** Origem COBOL: WS-CURRENT-DATE-DATA */
+    private Object wsCurrentDateData;
+    /** Origem COBOL: WS-CURRENT-DATE */
+    private Object wsCurrentDate;
+    /** Origem COBOL: WS-CURRENT-YEAR
+    PIC: 9(04) */
+    private int wsCurrentYear;
+    /** Origem COBOL: WS-CURRENT-MONTH
+    PIC: 9(02) */
+    private int wsCurrentMonth;
+    /** Origem COBOL: WS-CURRENT-DAY
+    PIC: 9(02) */
+    private int wsCurrentDay;
+    /** Origem COBOL: WS-CURRENT-TIME */
+    private Object wsCurrentTime;
+    /** Origem COBOL: WS-CURRENT-HOURS
+    PIC: 9(02) */
+    private int wsCurrentHours;
+    /** Origem COBOL: WS-CURRENT-MINUTE
+    PIC: 9(02) */
+    private int wsCurrentMinute;
+    /** Origem COBOL: WS-CURRENT-SECOND
+    PIC: 9(02) */
+    private int wsCurrentSecond;
+    /** Origem COBOL: WS-CURRENT-MILLISECONDS
+    PIC: 9(02) */
+    private int wsCurrentMilliseconds;
 
-    // 01 OVERLIMIT (Array for OCCURS)
-    private final OverlimitRecord[] overlimit = new OverlimitRecord[45];
+    // ========== Construtor ==========
 
-    // 01 CLIENTS-PER-STATE
-    private int virginiaClients = 0;
-
-    // 01 OVERLIMIT-STATUS
-    private String olsStatus = "NO Accounts Overlimit ";
-    private String olsAcctnum = "    ";
-
-    // 01 HEADER constants
-    private static final String HEADER_1 = "Financial REPORT FOR" + " ".repeat(60);
-    private static final String HEADER_3 = "Account   LAST Name               LIMIT       Balance     " + " ".repeat(35);
-    private static final String HEADER_4 = "--------  ----------              ----------  ------------- " + " ".repeat(35);
-
-    // Holds the current record being processed from the input file
-    private AcctRec acctRec;
-
-    // Formatting for currency fields (PIC $$,$$$,$$9.99)
-    private static final DecimalFormat CURRENCY_FORMAT = new DecimalFormat("$##,###,##0.00");
-
-    /**
-     * Entry point of the program.
-     * Corresponds to the execution of the COBOL program.
-     * @param args Command line arguments: input file name, output file name.
-     */
-    public static void main(String[] args) {
-        String inputFile = (args.length > 0) ? args[0] : "ACCTREC";
-        String outputFile = (args.length > 1) ? args[1] : "PRTLINE";
-        System.out.printf("Starting conversion process. Input: %s, Output: %s%n", inputFile, outputFile);
-        new Ods0106().run(inputFile, outputFile);
-        System.out.println("Processing complete.");
+    public Ods0106() {
+        // Inicialização padrão
+        this.lastrec = "";
+        this.filler1343 = new Object[45];
+        this.virginiaClients = 0;
+        this.filler1345 = "";
+        this.olsAcctnum = "";
+        this.filler1346 = "";
+        this.filler1347 = "Financial";
+        this.filler1348 = "";
+        this.filler1349 = "Year";
+        this.filler1350 = "";
+        this.filler1351 = "Month";
+        this.filler1352 = "";
+        this.filler1353 = "DAY";
+        this.filler1354 = "";
+        this.filler1355 = "Account";
+        this.filler1356 = "";
+        this.filler1357 = "LAST";
+        this.filler1358 = "";
+        this.filler1359 = "LIMIT";
+        this.filler1360 = "";
+        this.filler1361 = "Balance";
+        this.filler1362 = "";
+        this.filler1363 = "--------";
+        this.filler1364 = "";
+        this.filler1365 = "----------";
+        this.filler1366 = "";
+        this.filler1367 = "----------";
+        this.filler1368 = "";
+        this.filler1369 = "-------------";
+        this.filler1370 = "";
     }
 
+    // ========== Métodos ==========
+
     /**
-     * Main execution flow, equivalent to 0000-MAINLINE.
-     * @param inputFileName The name of the input file (e.g., "ACCTREC").
-     * @param outputFileName The name of the output file (e.g., "PRTLINE").
+     * Origem COBOL: GOBACK
      */
-    public void run(String inputFileName, String outputFileName) {
-        // try-with-resources handles OPEN and CLOSE for files
-        try (BufferedReader acctRecReader = new BufferedReader(new FileReader(inputFileName));
-             BufferedWriter printLineWriter = new BufferedWriter(new FileWriter(outputFileName))) {
-
-            // PERFORM 1000-BOJ
-            boj1000(printLineWriter);
-            // PERFORM 2000-PROCESS
-            process2000(acctRecReader, printLineWriter);
-            // PERFORM 3000-EOJ
-            eoj3000(printLineWriter);
-
+    public void goback() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 1000-BOJ
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // OPEN INPUT ACCT-REC
+        try {
+            acctRecReader = new BufferedReader(new FileReader("acct-rec.txt"));
+            acctRecStatus = "00";
         } catch (IOException e) {
-            System.err.println("An error occurred during file processing: " + e.getMessage());
-            e.printStackTrace();
+            acctRecStatus = "35"; // Arquivo não encontrado
+            throw new RuntimeException("Erro ao abrir arquivo: " + e.getMessage());
         }
-        // GOBACK is implicit when the method ends
-    }
-
-    // --- PROCEDURE DIVISION Paragraphs (as methods) ---
-
-    /**
-     * Corresponds to 1000-BOJ (Beginning of Job).
-     */
-    private void boj1000(BufferedWriter writer) throws IOException {
-        // OPEN INPUT/OUTPUT is handled by try-with-resources in run()
-        // PERFORM 6010-WRITE-HEADERS
-        writeHeaders6010(writer);
-    }
-
-    /**
-     * Corresponds to 2000-PROCESS.
-     */
-    private void process2000(BufferedReader reader, BufferedWriter writer) throws IOException {
-        // PERFORM 5000-READ-RECORD
-        readRecord5000(reader);
-        // PERFORM UNTIL LASTREC = 'Y'
-        while (lastrec != 'Y') {
-            // PERFORM 2210-IS-STATE-VIRGINIA
-            isStateVirginia2210();
-            // PERFORM 2220-IS-OVERLIMIT
-            isOverlimit2220();
-            // PERFORM 6000-WRITE-RECORD
-            writeRecord6000(writer);
-            // PERFORM 5000-READ-RECORD
-            readRecord5000(reader);
+                // OPEN OUTPUT PRINT-LINE
+        try {
+            printLineWriter = new BufferedWriter(new FileWriter("print-line.txt"));
+            printLineStatus = "00";
+        } catch (IOException e) {
+            printLineStatus = "35";
+            throw new RuntimeException("Erro ao criar arquivo: " + e.getMessage());
         }
+                var6010WriteHeaders();
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2000-PROCESS
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                var5000ReadRecord();
+                until();
+                var2210IsStateVirginia();
+                var2220IsOverlimit();
+                var6000WriteRecord();
+                var5000ReadRecord();
     }
 
     /**
-     * Corresponds to 2210-IS-STATE-VIRGINIA.
+     * Origem COBOL: END-PERFORM
      */
-    private void isStateVirginia2210() {
-        if (acctRec != null && "Virginia".equalsIgnoreCase(acctRec.clientAddr.usaState.trim())) {
-            // ADD 1 TO VIRGINIA-CLIENTS
-            virginiaClients++;
-        }
-    }
-
-    /**
-     * Corresponds to 2220-IS-OVERLIMIT.
-     */
-    private void isOverlimit2220() {
-        // IF ACCT-LIMIT < ACCT-BALANCE
-        if (acctRec != null && acctRec.acctLimit.compareTo(acctRec.acctBalance) < 0) {
-            if (sub1 < overlimit.length) {
-                // ADD 1 TO SUB1
-                sub1++;
-                OverlimitRecord olRecord = new OverlimitRecord();
-                // MOVE ACCT-LIMIT TO OL-ACCT-LIMIT(SUB1)
-                olRecord.olAcctLimit = acctRec.acctLimit;
-                // MOVE ACCT-BALANCE TO OL-ACCT-BALANCE(SUB1)
-                olRecord.olAcctBalance = acctRec.acctBalance;
-                // MOVE LAST-NAME TO OL-LASTNAME(SUB1)
-                olRecord.olLastname = acctRec.lastName;
-                // MOVE FIRST-NAME TO OL-FIRSTNAME(SUB1)
-                olRecord.olFirstname = acctRec.firstName;
-                // Note: The COBOL program does not move ACCT-NO to OL-ACCT-NO.
-                // This conversion faithfully reproduces that logic.
-                overlimit[sub1 - 1] = olRecord; // Java arrays are 0-based
+    public void endPerform() {
+        // Convertido via LLM (comandos não suportados: 1)
+        {
+            // TODO: A variável 'USA-STATE' do COBOL não foi encontrada na lista de variáveis da classe.
+            // Assumindo que ela existe em algum lugar do escopo com o nome 'usaState' (tipo String).
+            if ("Virginia".equals(usaState)) {
+                virginiaClients++;
             }
         }
     }
 
     /**
-     * Corresponds to 3000-EOJ (End of Job).
+     * Origem COBOL: END-IF
      */
-    private void eoj3000(BufferedWriter writer) throws IOException {
-        // WRITE PRINT-REC FROM CLIENTS-PER-STATE
-        String virginiaClientsLine = String.format("Virginia Clients = %03d", virginiaClients) + " ".repeat(59);
-        writer.write(virginiaClientsLine);
-        writer.newLine();
-
-        // PERFORM 6020-WRITE-OVERLIMIT
-        writeOverlimit6020(writer);
-
-        // CLOSE ACCT-REC and CLOSE PRINT-LINE are handled by try-with-resources
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 2220-IS-OVERLIMIT
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (acctLimit < acctBalance) {
+                sub1 = sub1 + var1; // ou sub1.add(var1) para BigDecimal
+                olAcctLimit(sub1) = acctLimit;
+                olAcctBalance(sub1) = acctBalance;
+                olLastname(sub1) = lastName;
+                olFirstname(sub1) = firstName;
     }
 
     /**
-     * Corresponds to 5000-READ-RECORD.
+     * Origem COBOL: END-IF
      */
-    private void readRecord5000(BufferedReader reader) throws IOException {
-        String line = reader.readLine();
-        // AT END MOVE 'Y' TO LASTREC
-        if (line == null) {
-            lastrec = 'Y';
-            acctRec = null;
-        } else {
-            acctRec = parseAcctRec(line);
+    public void endIf() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 3000-EOJ
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(clientsPerState.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                var6020WriteOverlimit();
+                // CLOSE ACCT-REC
+        try {
+            if (acctRecReader != null) { acctRecReader.close(); acctRecReader = null; }
+            if (acctRecWriter != null) { acctRecWriter.close(); acctRecWriter = null; }
+            acctRecStatus = "00";
+        } catch (IOException e) {
+            acctRecStatus = "30";
+        }
+                // CLOSE PRINT-LINE
+        try {
+            if (printLineReader != null) { printLineReader.close(); printLineReader = null; }
+            if (printLineWriter != null) { printLineWriter.close(); printLineWriter = null; }
+            printLineStatus = "00";
+        } catch (IOException e) {
+            printLineStatus = "30";
+        }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 5000-READ-RECORD
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                // READ ACCT-REC
+        try {
+            String acctRecRecordLine = acctRecReader.readLine();
+            if (acctRecRecordLine == null) {
+                acctRecStatus = "10"; // End of file
+                acctRecEof = true;
+                // AT END
+            } else {
+                acctRecStatus = "00";
+                acctRecRecord = acctRecRecordLine;
+            }
+        } catch (IOException e) {
+            acctRecStatus = "30";
+            throw new RuntimeException("Erro ao ler arquivo: " + e.getMessage());
+        }
+                lastrec = 'Y';
+    }
+
+    /**
+     * Origem COBOL: END-READ
+     */
+    public void endRead() {
+        // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6000-WRITE-RECORD
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                acctNoO = acctNo;
+                acctLimitO = acctLimit;
+                acctBalanceO = acctBalance;
+                lastNameO = lastName;
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(printRec.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6010-WRITE-HEADERS
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                wsCurrentDateData = function currentDate;
+                hdrYr = wsCurrentYear;
+                hdrMo = wsCurrentMonth;
+                hdrDay = wsCurrentDay;
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(header1.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(header2.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                printRec = "";
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(printRec.toString());
+            for (int i = 0; i < 1; i++) printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(header3.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(header4.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                printRec = "";
+                sub1 = var0;
+                // TODO: [CONVERSÃO MANUAL NECESSÁRIA] Comando COBOL não suportado
+                // Original: 6020-WRITE-OVERLIMIT
+                // Tipo: CobolCommandType.UNKNOWN
+                throw new UnsupportedOperationException("Conversão manual necessária: CobolCommandType.UNKNOWN");
+                if (sub1 == var0) {
+                printRec = overlimitStatus;
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(printRec.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
+        }
+                } else {
+                olsStatus = 'ACCOUNTS OVERLIMIT';
+                dispSub1 = sub1;
+                olsAcctnum = dispSub1;
+                printRec = overlimitStatus;
+                // WRITE PRINT-REC
+        try {
+            printWriter.write(printRec.toString());
+            printWriter.newLine();
+            printStatus = "00";
+        } catch (IOException e) {
+            printStatus = "30";
+            throw new RuntimeException("Erro ao escrever arquivo: " + e.getMessage());
         }
     }
 
     /**
-     * Corresponds to 6000-WRITE-RECORD.
+     * Origem COBOL: END-IF
      */
-    private void writeRecord6000(BufferedWriter writer) throws IOException {
-        if (acctRec == null) return;
-
-        // MOVE fields to output record and format
-        String acctNoO = acctRec.acctNo;
-        String lastNameO = acctRec.lastName;
-        String acctLimitO = formatCurrency(acctRec.acctLimit);
-        String acctBalanceO = formatCurrency(acctRec.acctBalance);
-
-        // Build the output record string, matching COBOL layout with FILLERs
-        String printRec = String.format("%-8s  %-20s  %12s  %12s  ",
-                acctNoO,
-                lastNameO,
-                acctLimitO,
-                acctBalanceO);
-
-        // WRITE PRINT-REC
-        writer.write(printRec);
-        writer.newLine();
+    public void endIf() {
+        // Parágrafo vazio
     }
 
     /**
-     * Corresponds to 6010-WRITE-HEADERS.
+     * Ponto de entrada do programa
      */
-    private void writeHeaders6010(BufferedWriter writer) throws IOException {
-        // MOVE FUNCTION CURRENT-DATE TO WS-CURRENT-DATE-DATA
-        LocalDate today = LocalDate.now();
-        String hdrYr = String.valueOf(today.getYear());
-        String hdrMo = String.format("%02d", today.getMonthValue());
-        String hdrDay = String.format("%02d", today.getDayOfMonth());
-
-        String header2 = String.format("Year %s  Month %s  DAY %s%s",
-                hdrYr, hdrMo, hdrDay, " ".repeat(56));
-
-        // WRITE PRINT-REC FROM HEADER-1
-        writer.write(HEADER_1);
-        writer.newLine();
-        // WRITE PRINT-REC FROM HEADER-2
-        writer.write(header2);
-        writer.newLine();
-        // WRITE PRINT-REC AFTER ADVANCING 1 LINES
-        writer.newLine();
-        // WRITE PRINT-REC FROM HEADER-3
-        writer.write(HEADER_3);
-        writer.newLine();
-        // WRITE PRINT-REC FROM HEADER-4
-        writer.write(HEADER_4);
-        writer.newLine();
-        // MOVE SPACES TO PRINT-REC (implied blank line)
-        writer.newLine();
-
-        // MOVE 0 TO SUB1
-        sub1 = 0;
+    public static void main(String[] args) {
+        new Ods0106().goback();
     }
 
-    /**
-     * Corresponds to 6020-WRITE-OVERLIMIT.
-     */
-    private void writeOverlimit6020(BufferedWriter writer) throws IOException {
-        String statusLine;
-        // IF SUB1 = 0
-        if (sub1 == 0) {
-            // MOVE OVERLIMIT-STATUS TO PRINT-REC
-            statusLine = olsStatus + " ".repeat(49); // OLS-ACCTNUM (4) + FILLER (45)
-        } else {
-            // MOVE 'ACCOUNTS OVERLIMIT' TO OLS-STATUS
-            olsStatus = "ACCOUNTS OVERLIMIT            "; // 30 chars
-            // MOVE SUB1 TO DISP-SUB1
-            dispSub1 = sub1;
-            // MOVE DISP-SUB1 TO OLS-ACCTNUM
-            olsAcctnum = String.format("%4s", dispSub1).replace(' ', '0'); // PIC XXXX
-            // MOVE OVERLIMIT-STATUS TO PRINT-REC
-            statusLine = olsStatus + olsAcctnum + " ".repeat(45);
-        }
-        // WRITE PRINT-REC
-        writer.write(statusLine);
-        writer.newLine();
+    // ========== Getters e Setters ==========
+
+    public Object getFiller1342() {
+        return this.filler1342;
+    }
+    
+    public void setFiller1342(Object filler1342) {
+        this.filler1342 = filler1342;
     }
 
-    // --- Helper Methods for Parsing and Formatting ---
-
-    /**
-     * Parses a fixed-length string into an AcctRec object.
-     * @param line The string line read from the input file.
-     * @return A populated AcctRec object.
-     */
-    private AcctRec parseAcctRec(String line) {
-        AcctRec record = new AcctRec();
-        int pos = 0;
-        record.acctNo = line.substring(pos, pos += 8);
-        record.acctLimit = parseS97v99(line.substring(pos, pos += 9));
-        record.acctBalance = parseS97v99(line.substring(pos, pos += 9));
-        record.lastName = line.substring(pos, pos += 20);
-        record.firstName = line.substring(pos, pos += 15);
-        record.clientAddr.streetAddr = line.substring(pos, pos += 25);
-        record.clientAddr.cityCounty = line.substring(pos, pos += 20);
-        record.clientAddr.usaState = line.substring(pos, pos += 15);
-        record.reserved = line.substring(pos, pos += 7);
-        record.comments = line.substring(pos, pos += 50);
-        return record;
+    public String getLastrec() {
+        return this.lastrec;
+    }
+    
+    public void setLastrec(String lastrec) {
+        this.lastrec = lastrec;
     }
 
-    /**
-     * Parses a string representation of a S9(7)V99 field.
-     * Assumes a 9-character string of digits, e.g., "001234567" -> 12345.67.
-     * This is a simplification for converting a text file representation of COMP-3.
-     * @param s The 9-character numeric string.
-     * @return A BigDecimal with a scale of 2.
-     */
-    private BigDecimal parseS97v99(String s) {
-        if (s == null || s.trim().isEmpty()) {
-            return BigDecimal.ZERO;
-        }
-        // Create a BigDecimal from the integer string with a scale of 2
-        return new BigDecimal(new BigInteger(s.trim()), 2);
+    public int getDispSub1() {
+        return this.dispSub1;
+    }
+    
+    public void setDispSub1(int dispSub1) {
+        this.dispSub1 = dispSub1;
     }
 
-    /**
-     * Formats a BigDecimal value into the COBOL PIC $$,$$$,$$9.99 format.
-     * @param value The BigDecimal value to format.
-     * @return The formatted currency string.
-     */
-    private String formatCurrency(BigDecimal value) {
-        return CURRENCY_FORMAT.format(value);
+    public int getSub1() {
+        return this.sub1;
     }
+    
+    public void setSub1(int sub1) {
+        this.sub1 = sub1;
+    }
+
+    public Object getOverlimit() {
+        return this.overlimit;
+    }
+    
+    public void setOverlimit(Object overlimit) {
+        this.overlimit = overlimit;
+    }
+
+    public Object[] getFiller1343() {
+        return this.filler1343;
+    }
+    
+    public void setFiller1343(Object[] filler1343) {
+        this.filler1343 = filler1343;
+    }
+
+    public String getOlAcctNo() {
+        return this.olAcctNo;
+    }
+    
+    public void setOlAcctNo(String olAcctNo) {
+        this.olAcctNo = olAcctNo;
+    }
+
+    public BigDecimal getOlAcctLimit() {
+        return this.olAcctLimit;
+    }
+    
+    public void setOlAcctLimit(BigDecimal olAcctLimit) {
+        this.olAcctLimit = olAcctLimit;
+    }
+
+    public BigDecimal getOlAcctBalance() {
+        return this.olAcctBalance;
+    }
+    
+    public void setOlAcctBalance(BigDecimal olAcctBalance) {
+        this.olAcctBalance = olAcctBalance;
+    }
+
+    public String getOlLastname() {
+        return this.olLastname;
+    }
+    
+    public void setOlLastname(String olLastname) {
+        this.olLastname = olLastname;
+    }
+
+    public String getOlFirstname() {
+        return this.olFirstname;
+    }
+    
+    public void setOlFirstname(String olFirstname) {
+        this.olFirstname = olFirstname;
+    }
+
+    public Object getClientsPerState() {
+        return this.clientsPerState;
+    }
+    
+    public void setClientsPerState(Object clientsPerState) {
+        this.clientsPerState = clientsPerState;
+    }
+
+    public String getFiller1344() {
+        return this.filler1344;
+    }
+    
+    public void setFiller1344(String filler1344) {
+        this.filler1344 = filler1344;
+    }
+
+    public int getVirginiaClients() {
+        return this.virginiaClients;
+    }
+    
+    public void setVirginiaClients(int virginiaClients) {
+        this.virginiaClients = virginiaClients;
+    }
+
+    public String getFiller1345() {
+        return this.filler1345;
+    }
+    
+    public void setFiller1345(String filler1345) {
+        this.filler1345 = filler1345;
+    }
+
+    public Object getOverlimitStatus() {
+        return this.overlimitStatus;
+    }
+    
+    public void setOverlimitStatus(Object overlimitStatus) {
+        this.overlimitStatus = overlimitStatus;
+    }
+
+    public String getOlsStatus() {
+        return this.olsStatus;
+    }
+    
+    public void setOlsStatus(String olsStatus) {
+        this.olsStatus = olsStatus;
+    }
+
+    public String getOlsAcctnum() {
+        return this.olsAcctnum;
+    }
+    
+    public void setOlsAcctnum(String olsAcctnum) {
+        this.olsAcctnum = olsAcctnum;
+    }
+
+    public String getFiller1346() {
+        return this.filler1346;
+    }
+    
+    public void setFiller1346(String filler1346) {
+        this.filler1346 = filler1346;
+    }
+
+    public Object getHeader1() {
+        return this.header1;
+    }
+    
+    public void setHeader1(Object header1) {
+        this.header1 = header1;
+    }
+
+    public String getFiller1347() {
+        return this.filler1347;
+    }
+    
+    public void setFiller1347(String filler1347) {
+        this.filler1347 = filler1347;
+    }
+
+    public String getFiller1348() {
+        return this.filler1348;
+    }
+    
+    public void setFiller1348(String filler1348) {
+        this.filler1348 = filler1348;
+    }
+
+    public Object getHeader2() {
+        return this.header2;
+    }
+    
+    public void setHeader2(Object header2) {
+        this.header2 = header2;
+    }
+
+    public String getFiller1349() {
+        return this.filler1349;
+    }
+    
+    public void setFiller1349(String filler1349) {
+        this.filler1349 = filler1349;
+    }
+
+    public int getHdrYr() {
+        return this.hdrYr;
+    }
+    
+    public void setHdrYr(int hdrYr) {
+        this.hdrYr = hdrYr;
+    }
+
+    public String getFiller1350() {
+        return this.filler1350;
+    }
+    
+    public void setFiller1350(String filler1350) {
+        this.filler1350 = filler1350;
+    }
+
+    public String getFiller1351() {
+        return this.filler1351;
+    }
+    
+    public void setFiller1351(String filler1351) {
+        this.filler1351 = filler1351;
+    }
+
+    public String getHdrMo() {
+        return this.hdrMo;
+    }
+    
+    public void setHdrMo(String hdrMo) {
+        this.hdrMo = hdrMo;
+    }
+
+    public String getFiller1352() {
+        return this.filler1352;
+    }
+    
+    public void setFiller1352(String filler1352) {
+        this.filler1352 = filler1352;
+    }
+
+    public String getFiller1353() {
+        return this.filler1353;
+    }
+    
+    public void setFiller1353(String filler1353) {
+        this.filler1353 = filler1353;
+    }
+
+    public String getHdrDay() {
+        return this.hdrDay;
+    }
+    
+    public void setHdrDay(String hdrDay) {
+        this.hdrDay = hdrDay;
+    }
+
+    public String getFiller1354() {
+        return this.filler1354;
+    }
+    
+    public void setFiller1354(String filler1354) {
+        this.filler1354 = filler1354;
+    }
+
+    public Object getHeader3() {
+        return this.header3;
+    }
+    
+    public void setHeader3(Object header3) {
+        this.header3 = header3;
+    }
+
+    public String getFiller1355() {
+        return this.filler1355;
+    }
+    
+    public void setFiller1355(String filler1355) {
+        this.filler1355 = filler1355;
+    }
+
+    public String getFiller1356() {
+        return this.filler1356;
+    }
+    
+    public void setFiller1356(String filler1356) {
+        this.filler1356 = filler1356;
+    }
+
+    public String getFiller1357() {
+        return this.filler1357;
+    }
+    
+    public void setFiller1357(String filler1357) {
+        this.filler1357 = filler1357;
+    }
+
+    public String getFiller1358() {
+        return this.filler1358;
+    }
+    
+    public void setFiller1358(String filler1358) {
+        this.filler1358 = filler1358;
+    }
+
+    public String getFiller1359() {
+        return this.filler1359;
+    }
+    
+    public void setFiller1359(String filler1359) {
+        this.filler1359 = filler1359;
+    }
+
+    public String getFiller1360() {
+        return this.filler1360;
+    }
+    
+    public void setFiller1360(String filler1360) {
+        this.filler1360 = filler1360;
+    }
+
+    public String getFiller1361() {
+        return this.filler1361;
+    }
+    
+    public void setFiller1361(String filler1361) {
+        this.filler1361 = filler1361;
+    }
+
+    public String getFiller1362() {
+        return this.filler1362;
+    }
+    
+    public void setFiller1362(String filler1362) {
+        this.filler1362 = filler1362;
+    }
+
+    public Object getHeader4() {
+        return this.header4;
+    }
+    
+    public void setHeader4(Object header4) {
+        this.header4 = header4;
+    }
+
+    public String getFiller1363() {
+        return this.filler1363;
+    }
+    
+    public void setFiller1363(String filler1363) {
+        this.filler1363 = filler1363;
+    }
+
+    public String getFiller1364() {
+        return this.filler1364;
+    }
+    
+    public void setFiller1364(String filler1364) {
+        this.filler1364 = filler1364;
+    }
+
+    public String getFiller1365() {
+        return this.filler1365;
+    }
+    
+    public void setFiller1365(String filler1365) {
+        this.filler1365 = filler1365;
+    }
+
+    public String getFiller1366() {
+        return this.filler1366;
+    }
+    
+    public void setFiller1366(String filler1366) {
+        this.filler1366 = filler1366;
+    }
+
+    public String getFiller1367() {
+        return this.filler1367;
+    }
+    
+    public void setFiller1367(String filler1367) {
+        this.filler1367 = filler1367;
+    }
+
+    public String getFiller1368() {
+        return this.filler1368;
+    }
+    
+    public void setFiller1368(String filler1368) {
+        this.filler1368 = filler1368;
+    }
+
+    public String getFiller1369() {
+        return this.filler1369;
+    }
+    
+    public void setFiller1369(String filler1369) {
+        this.filler1369 = filler1369;
+    }
+
+    public String getFiller1370() {
+        return this.filler1370;
+    }
+    
+    public void setFiller1370(String filler1370) {
+        this.filler1370 = filler1370;
+    }
+
+    public Object getWsCurrentDateData() {
+        return this.wsCurrentDateData;
+    }
+    
+    public void setWsCurrentDateData(Object wsCurrentDateData) {
+        this.wsCurrentDateData = wsCurrentDateData;
+    }
+
+    public Object getWsCurrentDate() {
+        return this.wsCurrentDate;
+    }
+    
+    public void setWsCurrentDate(Object wsCurrentDate) {
+        this.wsCurrentDate = wsCurrentDate;
+    }
+
+    public int getWsCurrentYear() {
+        return this.wsCurrentYear;
+    }
+    
+    public void setWsCurrentYear(int wsCurrentYear) {
+        this.wsCurrentYear = wsCurrentYear;
+    }
+
+    public int getWsCurrentMonth() {
+        return this.wsCurrentMonth;
+    }
+    
+    public void setWsCurrentMonth(int wsCurrentMonth) {
+        this.wsCurrentMonth = wsCurrentMonth;
+    }
+
+    public int getWsCurrentDay() {
+        return this.wsCurrentDay;
+    }
+    
+    public void setWsCurrentDay(int wsCurrentDay) {
+        this.wsCurrentDay = wsCurrentDay;
+    }
+
+    public Object getWsCurrentTime() {
+        return this.wsCurrentTime;
+    }
+    
+    public void setWsCurrentTime(Object wsCurrentTime) {
+        this.wsCurrentTime = wsCurrentTime;
+    }
+
+    public int getWsCurrentHours() {
+        return this.wsCurrentHours;
+    }
+    
+    public void setWsCurrentHours(int wsCurrentHours) {
+        this.wsCurrentHours = wsCurrentHours;
+    }
+
+    public int getWsCurrentMinute() {
+        return this.wsCurrentMinute;
+    }
+    
+    public void setWsCurrentMinute(int wsCurrentMinute) {
+        this.wsCurrentMinute = wsCurrentMinute;
+    }
+
+    public int getWsCurrentSecond() {
+        return this.wsCurrentSecond;
+    }
+    
+    public void setWsCurrentSecond(int wsCurrentSecond) {
+        this.wsCurrentSecond = wsCurrentSecond;
+    }
+
+    public int getWsCurrentMilliseconds() {
+        return this.wsCurrentMilliseconds;
+    }
+    
+    public void setWsCurrentMilliseconds(int wsCurrentMilliseconds) {
+        this.wsCurrentMilliseconds = wsCurrentMilliseconds;
+    }
+
 }
