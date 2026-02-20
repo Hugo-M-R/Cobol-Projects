@@ -1,0 +1,3757 @@
+classDiagram
+%% Diagrama gerado automaticamente pelo agente de conversão COBOL → Java
+    class AbnormalLine <<Entity>>
+    class AbnormalLine {
+        +Long id
+        +String abnCode
+        +String filler5515
+        +String abnParagraph
+        +String filler5516
+    }
+    class AbnormalLineRepository <<Infrastructure>>
+    class AbnormalLineRepository {
+    }
+    class Bds0702 <<Entity>>
+    class Bds0702 {
+    }
+    class Bds0704 <<Entity>>
+    class Bds0704 {
+    }
+    class Bds0801 <<Entity>>
+    class Bds0801 {
+    }
+    class Bds0802 <<Entity>>
+    class Bds0802 {
+        +String rptShopId
+        +String rptErrShopId
+        +Object wsFileStatus
+        +Object rptShopSalesTotal
+        +Object rptErrorMessage
+        +BigDecimal wsShopTotal
+        +String filler4029
+        +String rptShopTotal
+    }
+    class Bds0803 <<Entity>>
+    class Bds0803 {
+        +String prnmemberid
+        +Object wsFileStatus
+        +Object pageHeading
+        +Object pageFooting
+        +Object memberDetailLine
+        +Object newpagerequired
+        +String filler4033
+        +String filler4034
+    }
+    class Bds1001 <<Entity>>
+    class Bds1001 {
+        +Object suppressbranchid
+        +String prnbranchid
+        +String prnsalespersonid
+        +String prevbranchid
+        +String prevsalespersonid
+        +Object wsFileStatus
+        +Object reportheading
+        +Object subjectheading
+    }
+    class Bds1002 <<Entity>>
+    class Bds1002 {
+        +Object reportheading
+        +Object subjectheading
+        +Object countysurnameline
+        +String filler4045
+        +String filler4046
+        +String filler4047
+        +String prncountyname
+        +String filler4048
+    }
+    class Bds1003 <<Entity>>
+    class Bds1003 {
+    }
+    class Bds1004 <<Entity>>
+    class Bds1004 {
+        +Object priceupdateerror
+        +int prngadgetid
+        +Object errormessage
+        +Object inserterror
+        +Object deleteerror
+        +Object recordinmaster
+        +Object recordnotinmaster
+        +String filler4051
+    }
+    class Branchtotalline <<Entity>>
+    class Branchtotalline {
+        +Long id
+        +Integer prnbranchtotal
+        +String filler5421
+    }
+    class BranchtotallineRepository <<Infrastructure>>
+    class BranchtotallineRepository {
+    }
+    class CallingFlds <<Entity>>
+    class CallingFlds {
+        +Long id
+        +String cfA
+        +String cfB
+        +String cfC
+        +String cfD
+        +String cfE
+        +String cfF
+        +String cfG
+    }
+    class CallingFlds <<Entity>>
+    class CallingFlds {
+        +Long id
+        +String cfD
+        +String cfE
+        +String cfF
+        +String gProg
+    }
+    class CallingFlds <<Entity>>
+    class CallingFlds {
+        +Long id
+        +String cfK
+        +String cfL
+        +String cfM
+        +String gProg
+    }
+    class CallingFldsRepository <<Infrastructure>>
+    class CallingFldsRepository {
+    }
+    class CallingFldsRepository <<Infrastructure>>
+    class CallingFldsRepository {
+    }
+    class CallingFldsRepository <<Infrastructure>>
+    class CallingFldsRepository {
+    }
+    class Cbl0106 <<Entity>>
+    class Cbl0106 {
+        +Object wsCurrentDateData
+        +Object wsCurrentDate
+        +Object filler4054
+        +Object overlimit
+        +Object filler4055
+        +BigDecimal olAcctLimit
+        +BigDecimal olAcctBalance
+        +Object clientsPerState
+    }
+    class ClientsPerState <<Entity>>
+    class ClientsPerState {
+        +Long id
+        +Integer virginiaClients
+        +String filler5435
+        +String filler5436
+    }
+    class ClientsPerState <<Entity>>
+    class ClientsPerState {
+        +Long id
+        +Integer virginiaClients
+        +String filler5481
+        +String filler5482
+    }
+    class ClientsPerStateRepository <<Infrastructure>>
+    class ClientsPerStateRepository {
+    }
+    class ClientsPerStateRepository <<Infrastructure>>
+    class ClientsPerStateRepository {
+    }
+    class Clmrpt <<Entity>>
+    class Clmrpt {
+    }
+    class Clmrpt <<Entity>>
+    class Clmrpt {
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +Object wsValidClaim
+        +Object wsInvalidClaim
+        +BigDecimal wsClaimPaidAmt
+        +String r1PolicyBenefitDateNum
+        +String r1PolicyCopayAmount
+        +String r1DeductibleAmount
+    }
+    class Countysurnameline <<Entity>>
+    class Countysurnameline {
+        +Long id
+        +Integer prncount
+        +String prncountyname
+        +String filler5427
+        +String prnsurname
+    }
+    class CountysurnamelineRepository <<Infrastructure>>
+    class CountysurnamelineRepository {
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+        +Integer cdtYear
+        +Integer cdtMonth
+        +Integer cdtDay
+        +Integer cdtHour
+        +Integer cdtMinutes
+        +Integer cdtSeconds
+        +Integer cdtHundredthsOfSecs
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+        +Integer cdtYear
+        +Integer cdtMonth
+        +Integer cdtDay
+        +Integer cdtHour
+        +Integer cdtMinutes
+        +Integer cdtSeconds
+        +Integer cdtHundredthsOfSecs
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+        +Integer cdtYear
+        +Integer cdtMonth
+        +Integer cdtDay
+        +Integer cdtHour
+        +Integer cdtMinutes
+        +Integer cdtSeconds
+        +Integer cdtHundredthsOfSecs
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+        +Integer cdtYear
+        +Integer cdtMonth
+        +Integer cdtDay
+        +Integer cdtHour
+        +Integer cdtMinutes
+        +Integer cdtSeconds
+        +Integer cdtHundredthsOfSecs
+    }
+    class CurrentDateAndTime <<Entity>>
+    class CurrentDateAndTime {
+        +Long id
+        +Integer cdtYear
+        +Integer cdtMonth
+        +Integer cdtDay
+        +Integer cdtHour
+        +Integer cdtMinutes
+        +Integer cdtSeconds
+        +Integer cdtHundredthsOfSecs
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class CurrentDateAndTimeRepository <<Infrastructure>>
+    class CurrentDateAndTimeRepository {
+    }
+    class Detailline <<Entity>>
+    class Detailline {
+        +Long id
+        +String prnbranchid
+        +String prnsalespersonid
+        +Integer prnsalespersontotal
+        +String prnstatename
+    }
+    class DetaillineRepository <<Infrastructure>>
+    class DetaillineRepository {
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessages <<Entity>>
+    class EojDisplayMessages {
+        +Integer eojPrintNumber
+        +Long id
+        +Integer eojPrintMoney
+        +String eojEndMessage
+        +String eojPrintMessage
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class EojDisplayMessagesRepository <<Infrastructure>>
+    class EojDisplayMessagesRepository {
+    }
+    class Errormessage <<Entity>>
+    class Errormessage {
+        +Integer prngadgetid
+        +Long id
+        +String filler5428
+        +String filler5429
+    }
+    class Errormessage <<Entity>>
+    class Errormessage {
+        +Integer prngadgetid
+        +Long id
+        +String filler5430
+        +String filler5431
+    }
+    class ErrormessageRepository <<Infrastructure>>
+    class ErrormessageRepository {
+    }
+    class ErrormessageRepository <<Infrastructure>>
+    class ErrormessageRepository {
+    }
+    class Exe4 <<Entity>>
+    class Exe4 {
+        +Object flags
+        +Object header1
+        +Object header2
+        +String lastrec
+        +String fileCheck
+        +int ecp
+        +int acp
+        +String filler4083
+    }
+    class FavoutRecord <<Entity>>
+    class FavoutRecord {
+        +Integer foNumberOfMusicians
+        +Long id
+        +String foGroupName
+        +String foMusicalGenre
+        +String foGroupIsStillTogether
+    }
+    class FavoutRecord <<Entity>>
+    class FavoutRecord {
+        +Integer foNumberOfMusicians
+        +Long id
+        +String foGroupName
+        +String foMusicalGenre
+        +String foGroupIsStillTogether
+    }
+    class FavoutRecord <<Entity>>
+    class FavoutRecord {
+        +Integer foNumberOfMusicians
+        +Long id
+        +String foGroupName
+        +String foMusicalGenre
+        +String foGroupIsStillTogether
+    }
+    class FavoutRecord <<Entity>>
+    class FavoutRecord {
+        +Integer foNumberOfMusicians
+        +Long id
+        +String foGroupName
+        +String foMusicalGenre
+        +String foGroupIsStillTogether
+    }
+    class FavoutRecordRepository <<Infrastructure>>
+    class FavoutRecordRepository {
+    }
+    class FavoutRecordRepository <<Infrastructure>>
+    class FavoutRecordRepository {
+    }
+    class FavoutRecordRepository <<Infrastructure>>
+    class FavoutRecordRepository {
+    }
+    class FavoutRecordRepository <<Infrastructure>>
+    class FavoutRecordRepository {
+    }
+    class Favrfp <<Entity>>
+    class Favrfp {
+    }
+    class Favrfp <<Entity>>
+    class Favrfp {
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +Object wsRfpValid
+        +Object wsRfpInvalid
+        +String r1TotalValidRecords
+        +String r1TotalInvalidRecords
+        +String r1TotalValueProposals
+        +String eojPrintNumber
+    }
+    class Favrfp <<Entity>>
+    class Favrfp {
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +String eojPrintNumber
+        +Object wsFileStatus
+        +Object wsRfpinEof
+        +Object wsRfpinOkay
+        +Object wsProposalEof
+        +Object wsProposalOkay
+    }
+    class Favrpt <<Entity>>
+    class Favrpt {
+    }
+    class Favrpt <<Entity>>
+    class Favrpt {
+        +int foNumberOfMusicians
+        +Object favoutRecord
+        +Object foCosts
+        +BigDecimal foCdCost
+        +BigDecimal foShippingCost
+        +BigDecimal foTax
+        +Object wsFileStatus
+        +Object wsFavinEof
+    }
+    class Favrpt <<Entity>>
+    class Favrpt {
+        +int foNumberOfMusicians
+        +Object wsFileStatus
+        +Object wsFavinEof
+        +Object wsFavinOkay
+        +Object favoutRecord
+        +Object foCosts
+        +BigDecimal foCdCost
+        +BigDecimal foShippingCost
+    }
+    class Favrpt <<Entity>>
+    class Favrpt {
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +int foNumberOfMusicians
+        +String eojPrintNumber
+        +Object wsFileStatus
+        +Object wsFavinEof
+        +Object wsFavinOkay
+        +Object wsCounters
+    }
+    class Favrpt <<Entity>>
+    class Favrpt {
+        +Object wsCalculatedValues
+        +Object wsFileStatus
+        +Object wsFavinEof
+        +Object wsFavinOkay
+        +Object wsFavoutEof
+        +Object wsFavoutOkay
+        +BigDecimal wsTotalCdCost
+        +String wsFavinStatus
+    }
+    class FileStatus <<Entity>>
+    class FileStatus {
+        +Long id
+        +String wsEof
+    }
+    class FileStatusRepository <<Infrastructure>>
+    class FileStatusRepository {
+    }
+    class Filecalc <<Entity>>
+    class Filecalc {
+        +Object invalsWs
+        +Object doAdd
+        +Object doSub
+        +Object doMul
+        +Object doDiv
+        +Object doSqr
+        +BigDecimal invals1
+        +BigDecimal invalsResult
+    }
+    class Filler5432 <<Entity>>
+    class Filler5432 {
+        +Long id
+    }
+    class Filler5432Repository <<Infrastructure>>
+    class Filler5432Repository {
+    }
+    class Filler5433 <<Entity>>
+    class Filler5433 {
+        +Long id
+        +Integer dispSub1
+        +Integer sub1
+        +String lastrec
+    }
+    class Filler5433Repository <<Infrastructure>>
+    class Filler5433Repository {
+    }
+    class Filler5479 <<Entity>>
+    class Filler5479 {
+        +Long id
+        +Integer dispSub1
+        +Integer sub1
+        +String lastrec
+    }
+    class Filler5479Repository <<Infrastructure>>
+    class Filler5479Repository {
+    }
+    class Finaltotalline <<Entity>>
+    class Finaltotalline {
+        +Long id
+        +Integer prnfinaltotal
+        +String filler5423
+    }
+    class FinaltotallineRepository <<Infrastructure>>
+    class FinaltotallineRepository {
+    }
+    class Flags <<Entity>>
+    class Flags {
+        +Long id
+        +String lastrec
+    }
+    class Flags <<Entity>>
+    class Flags {
+        +Long id
+        +String lastrec
+    }
+    class FlagsRepository <<Infrastructure>>
+    class FlagsRepository {
+    }
+    class FlagsRepository <<Infrastructure>>
+    class FlagsRepository {
+    }
+    class Header1 <<Entity>>
+    class Header1 {
+        +Long id
+        +String filler5438
+        +String filler5439
+    }
+    class Header1 <<Entity>>
+    class Header1 {
+        +Long id
+        +String filler5462
+        +String filler5463
+        +String filler5464
+        +String filler5465
+        +String filler5466
+        +String filler5467
+        +String filler5468
+    }
+    class Header1 <<Entity>>
+    class Header1 {
+        +Long id
+        +String filler5484
+        +String filler5485
+    }
+    class Header1Repository <<Infrastructure>>
+    class Header1Repository {
+    }
+    class Header1Repository <<Infrastructure>>
+    class Header1Repository {
+    }
+    class Header1Repository <<Infrastructure>>
+    class Header1Repository {
+    }
+    class Header2 <<Entity>>
+    class Header2 {
+        +Long id
+        +Integer hdrYr
+        +String filler5440
+        +String filler5441
+        +String filler5442
+        +String hdrMo
+        +String filler5443
+        +String filler5444
+    }
+    class Header2 <<Entity>>
+    class Header2 {
+        +Long id
+        +String filler5476
+        +String filler5477
+        +String filler5478
+    }
+    class Header2 <<Entity>>
+    class Header2 {
+        +Long id
+        +Integer hdrYr
+        +String filler5486
+        +String filler5487
+        +String filler5488
+        +String hdrMo
+        +String filler5489
+        +String filler5490
+    }
+    class Header2Repository <<Infrastructure>>
+    class Header2Repository {
+    }
+    class Header2Repository <<Infrastructure>>
+    class Header2Repository {
+    }
+    class Header2Repository <<Infrastructure>>
+    class Header2Repository {
+    }
+    class Header3 <<Entity>>
+    class Header3 {
+        +Long id
+        +String filler5446
+        +String filler5447
+        +String filler5448
+        +String filler5449
+        +String filler5450
+        +String filler5451
+        +String filler5452
+    }
+    class Header3 <<Entity>>
+    class Header3 {
+        +Long id
+        +String filler5492
+        +String filler5493
+        +String filler5494
+        +String filler5495
+        +String filler5496
+        +String filler5497
+        +String filler5498
+    }
+    class Header3Repository <<Infrastructure>>
+    class Header3Repository {
+    }
+    class Header3Repository <<Infrastructure>>
+    class Header3Repository {
+    }
+    class Header4 <<Entity>>
+    class Header4 {
+        +Long id
+        +String filler5454
+        +String filler5455
+        +String filler5456
+        +String filler5457
+        +String filler5458
+        +String filler5459
+        +String filler5460
+    }
+    class Header4 <<Entity>>
+    class Header4 {
+        +Long id
+        +String filler5500
+        +String filler5501
+        +String filler5502
+        +String filler5503
+        +String filler5504
+        +String filler5505
+        +String filler5506
+    }
+    class Header4Repository <<Infrastructure>>
+    class Header4Repository {
+    }
+    class Header4Repository <<Infrastructure>>
+    class Header4Repository {
+    }
+    class Hospedit <<Entity>>
+    class Hospedit {
+        +Object wsInfileValid
+        +Object wsInfileInvalid
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +String wsInfileValidStatus
+        +String wsOutfilePatientBedId
+        +String wsOutfileCurrDate
+        +String r1PatientBedId
+    }
+    class InvalsWs <<Entity>>
+    class InvalsWs {
+        +Long id
+        +BigDecimal invals1
+        +BigDecimal invalsResult
+        +Integer invalsResultDis
+        +String operation
+        +String invals2
+    }
+    class InvalsWsRepository <<Infrastructure>>
+    class InvalsWsRepository {
+    }
+    class LineCount <<Entity>>
+    class LineCount {
+        +Long id
+    }
+    class LineCountRepository <<Infrastructure>>
+    class LineCountRepository {
+    }
+    class Linecount <<Entity>>
+    class Linecount {
+        +Long id
+    }
+    class LinecountRepository <<Infrastructure>>
+    class LinecountRepository {
+    }
+    class Main <<Entity>>
+    class Main {
+    }
+    class MemberDetailLine <<Entity>>
+    class MemberDetailLine {
+        +Long id
+        +String prnmemberid
+        +String filler5415
+        +String filler5416
+        +String prnmembername
+        +String filler5417
+        +String prnmembertype
+        +String filler5418
+    }
+    class MemberDetailLineRepository <<Infrastructure>>
+    class MemberDetailLineRepository {
+    }
+    class Memberdetailline <<Entity>>
+    class Memberdetailline {
+        +Long id
+        +String prnmemberid
+        +String filler5511
+        +String filler5512
+        +String prnmembername
+        +String filler5513
+        +String prnmembertype
+        +String filler5514
+    }
+    class MemberdetaillineRepository <<Infrastructure>>
+    class MemberdetaillineRepository {
+    }
+    class Ods0001 <<Entity>>
+    class Ods0001 {
+    }
+    class Ods000c <<Entity>>
+    class Ods000c {
+        +Object flags
+        +String lastrec
+    }
+    class Ods0106 <<Entity>>
+    class Ods0106 {
+    }
+    class Overlimit <<Entity>>
+    class Overlimit {
+        +Long id
+    }
+    class Overlimit <<Entity>>
+    class Overlimit {
+        +Long id
+    }
+    class OverlimitRepository <<Infrastructure>>
+    class OverlimitRepository {
+    }
+    class OverlimitRepository <<Infrastructure>>
+    class OverlimitRepository {
+    }
+    class OverlimitStatus <<Entity>>
+    class OverlimitStatus {
+        +Long id
+        +String olsStatus
+        +String olsAcctnum
+        +String filler5437
+    }
+    class OverlimitStatus <<Entity>>
+    class OverlimitStatus {
+        +Long id
+        +String olsStatus
+        +String olsAcctnum
+        +String filler5483
+    }
+    class OverlimitStatusRepository <<Infrastructure>>
+    class OverlimitStatusRepository {
+    }
+    class OverlimitStatusRepository <<Infrastructure>>
+    class OverlimitStatusRepository {
+    }
+    class PageFooting <<Entity>>
+    class PageFooting {
+        +Long id
+        +Integer prnpagenum
+        +String filler5413
+        +String filler5414
+    }
+    class PageFootingRepository <<Infrastructure>>
+    class PageFootingRepository {
+    }
+    class PageHeading <<Entity>>
+    class PageHeading {
+        +Long id
+        +String filler5412
+    }
+    class PageHeadingRepository <<Infrastructure>>
+    class PageHeadingRepository {
+    }
+    class Pagefooting <<Entity>>
+    class Pagefooting {
+        +Long id
+        +Integer prnpagenum
+        +String filler5509
+        +String filler5510
+    }
+    class PagefootingRepository <<Infrastructure>>
+    class PagefootingRepository {
+    }
+    class Pageheading <<Entity>>
+    class Pageheading {
+        +Long id
+        +String filler5508
+    }
+    class PageheadingRepository <<Infrastructure>>
+    class PageheadingRepository {
+    }
+    class Prnfinalstocktotal <<Entity>>
+    class Prnfinalstocktotal {
+        +Long id
+        +Integer prnfinaltotal
+        +String filler5405
+        +String filler5406
+    }
+    class PrnfinalstocktotalRepository <<Infrastructure>>
+    class PrnfinalstocktotalRepository {
+    }
+    class Prnstockvalue <<Entity>>
+    class Prnstockvalue {
+        +Integer prnvalue
+        +Long id
+        +String prngadgetname
+        +String filler5404
+    }
+    class PrnstockvalueRepository <<Infrastructure>>
+    class PrnstockvalueRepository {
+    }
+    class Prtrpt1 <<Entity>>
+    class Prtrpt1 {
+        +String prnmemberid
+        +String abnCode
+        +Object wsFileStatus
+        +Object pageheading
+        +Object pagefooting
+        +Object memberdetailline
+        +Object abnormalLine
+        +Object newpagerequired
+    }
+    class R1CbLine1 <<Entity>>
+    class R1CbLine1 {
+        +Long id
+        +Integer r1CbTotalSalary
+        +Integer r1CbTotalNetWorth
+        +String filler4993
+        +String filler4994
+        +String r1CbState
+        +String filler4995
+        +String filler4996
+    }
+    class R1CbLine1Repository <<Infrastructure>>
+    class R1CbLine1Repository {
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler4744
+        +String filler4745
+        +String filler4746
+        +String filler4747
+        +String filler4748
+        +String filler4749
+        +String filler4750
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler4830
+        +String filler4831
+        +String filler4832
+        +String filler4833
+        +String filler4834
+        +String filler4835
+        +String filler4836
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler4928
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler4960
+        +String filler4961
+        +String filler4962
+        +String filler4963
+        +String filler4964
+        +String filler4965
+        +String filler4966
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler5018
+        +String filler5019
+        +String filler5020
+        +String filler5021
+        +String filler5022
+        +String filler5023
+        +String filler5024
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler5094
+        +String filler5095
+        +String filler5096
+        +String filler5097
+        +String filler5098
+        +String filler5099
+        +String filler5100
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler5146
+        +String filler5147
+        +String filler5148
+        +String filler5149
+        +String filler5150
+        +String filler5151
+        +String filler5152
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler5205
+        +String filler5206
+        +String filler5207
+        +String filler5208
+        +String filler5209
+        +String filler5210
+        +String filler5211
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler5272
+        +String filler5273
+        +String filler5274
+        +String filler5275
+        +String filler5276
+        +String filler5277
+        +String filler5278
+    }
+    class R1ColumnHeader1 <<Entity>>
+    class R1ColumnHeader1 {
+        +Long id
+        +String filler5339
+        +String filler5340
+        +String filler5341
+        +String filler5342
+        +String filler5343
+        +String filler5344
+        +String filler5345
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader1Repository <<Infrastructure>>
+    class R1ColumnHeader1Repository {
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler4762
+        +String filler4763
+        +String filler4764
+        +String filler4765
+        +String filler4766
+        +String filler4767
+        +String filler4768
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler4843
+        +String filler4844
+        +String filler4845
+        +String filler4846
+        +String filler4847
+        +String filler4848
+        +String filler4849
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler4973
+        +String filler4974
+        +String filler4975
+        +String filler4976
+        +String filler4977
+        +String filler4978
+        +String filler4979
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler5036
+        +String filler5037
+        +String filler5038
+        +String filler5039
+        +String filler5040
+        +String filler5041
+        +String filler5042
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler5108
+        +String filler5109
+        +String filler5110
+        +String filler5111
+        +String filler5112
+        +String filler5113
+        +String filler5114
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler5160
+        +String filler5161
+        +String filler5162
+        +String filler5163
+        +String filler5164
+        +String filler5165
+        +String filler5166
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler5215
+        +String filler5216
+        +String filler5217
+        +String filler5218
+        +String filler5219
+        +String filler5220
+        +String filler5221
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler5282
+        +String filler5283
+        +String filler5284
+        +String filler5285
+        +String filler5286
+        +String filler5287
+        +String filler5288
+    }
+    class R1ColumnHeader2 <<Entity>>
+    class R1ColumnHeader2 {
+        +Long id
+        +String filler5349
+        +String filler5350
+        +String filler5351
+        +String filler5352
+        +String filler5353
+        +String filler5354
+        +String filler5355
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader2Repository <<Infrastructure>>
+    class R1ColumnHeader2Repository {
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler4781
+        +String filler4782
+        +String filler4783
+        +String filler4784
+        +String filler4785
+        +String filler4786
+        +String filler4787
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler4868
+        +String filler4869
+        +String filler4870
+        +String filler4871
+        +String filler4872
+        +String filler4873
+        +String filler4874
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler5055
+        +String filler5056
+        +String filler5057
+        +String filler5058
+        +String filler5059
+        +String filler5060
+        +String filler5061
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler5120
+        +String filler5121
+        +String filler5122
+        +String filler5123
+        +String filler5124
+        +String filler5125
+        +String filler5126
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler5172
+        +String filler5173
+        +String filler5174
+        +String filler5175
+        +String filler5176
+        +String filler5177
+        +String filler5178
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler5234
+        +String filler5235
+        +String filler5236
+        +String filler5237
+        +String filler5238
+        +String filler5239
+        +String filler5240
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler5301
+        +String filler5302
+        +String filler5303
+        +String filler5304
+        +String filler5305
+        +String filler5306
+        +String filler5307
+    }
+    class R1ColumnHeader3 <<Entity>>
+    class R1ColumnHeader3 {
+        +Long id
+        +String filler5368
+        +String filler5369
+        +String filler5370
+        +String filler5371
+        +String filler5372
+        +String filler5373
+        +String filler5374
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1ColumnHeader3Repository <<Infrastructure>>
+    class R1ColumnHeader3Repository {
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +Integer r1MaxLines
+        +Integer r1LineCount
+        +Integer r1LineAdvance
+        +Integer r1PageCount
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +Integer r1MaxLines
+        +Integer r1LineCount
+        +Integer r1LineAdvance
+        +Integer r1PageCount
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +Integer r1MaxLines
+        +Integer r1LineCount
+        +Integer r1LineAdvance
+        +Integer r1PageCount
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+    }
+    class R1Counters <<Entity>>
+    class R1Counters {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1CountersRepository <<Infrastructure>>
+    class R1CountersRepository {
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Integer r1PolicyCopayAmount
+        +Integer r1ClaimAmount
+        +Integer r1ClaimAmountPaid
+        +Long id
+        +String r1PolicyBenefitDateNum
+        +String r1DeductibleAmount
+        +String r1PolicyType
+        +String filler4800
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Integer r1PatientBedId
+        +Integer r1PatientDiagCode
+        +Long id
+        +String r1PatientDateAdmit
+        +Integer r1PatientAmtPday
+        +Integer r1PatientStayLth
+        +Integer r1PatientCopay
+        +String r1PatientNum
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Integer r1PolicyCopayAmount
+        +Integer r1ClaimAmount
+        +Integer r1ClaimAmountPaid
+        +Long id
+        +String r1PolicyBenefitDateNum
+        +String r1DeductibleAmount
+        +String r1PolicyType
+        +String filler5074
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Long id
+        +Integer r1CdCost
+        +Integer r1ShippingCost
+        +Integer r1Tax
+        +Integer r1TotalCost
+        +String r1GroupName
+        +String filler5133
+        +String r1NoOfMusicians
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Long id
+        +Integer r1CdCost
+        +Integer r1ShippingCost
+        +Integer r1Tax
+        +Integer r1TotalSale
+        +String r1GroupName
+        +String filler5185
+        +String r1NoOfMusicians
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Long id
+        +Integer r1CostPerInstrument
+        +Integer r1ShippingCost
+        +Integer r1Tax
+        +String r1ArtistAcctNo
+        +String filler5253
+        +String r1ArtistMusicalGenre
+        +String filler5254
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Long id
+        +Integer r1CostPerInstrument
+        +Integer r1ShippingCost
+        +Integer r1Tax
+        +String r1ArtistAcctNo
+        +String filler5320
+        +String r1ArtistMusicalGenre
+        +String filler5321
+    }
+    class R1DetailLine <<Entity>>
+    class R1DetailLine {
+        +Long id
+        +Integer r1CostPerInstrument
+        +Integer r1ShippingCost
+        +Integer r1Tax
+        +String r1ArtistAcctNo
+        +String filler5387
+        +String r1ArtistMusicalGenre
+        +String filler5388
+    }
+    class R1DetailLine1 <<Entity>>
+    class R1DetailLine1 {
+        +Long id
+        +String filler4929
+        +String filler4930
+        +String r1StudentName
+        +String filler4931
+    }
+    class R1DetailLine1 <<Entity>>
+    class R1DetailLine1 {
+        +Long id
+        +Integer r1Salary
+        +Integer r1NetWorth
+        +Integer r1SalaryAccum
+        +String r1State
+        +String filler4986
+        +String r1NameCombined
+        +String filler4987
+    }
+    class R1DetailLine1Repository <<Infrastructure>>
+    class R1DetailLine1Repository {
+    }
+    class R1DetailLine1Repository <<Infrastructure>>
+    class R1DetailLine1Repository {
+    }
+    class R1DetailLine2 <<Entity>>
+    class R1DetailLine2 {
+        +Long id
+        +String r1GradeValid
+        +String filler4932
+        +String filler4933
+        +String filler4934
+        +String r1CourseName
+        +String filler4935
+        +String filler4936
+    }
+    class R1DetailLine2Repository <<Infrastructure>>
+    class R1DetailLine2Repository {
+    }
+    class R1DetailLine3 <<Entity>>
+    class R1DetailLine3 {
+        +Long id
+        +Integer r1StdtAvgQpa
+        +String filler4938
+        +String filler4939
+    }
+    class R1DetailLine3Repository <<Infrastructure>>
+    class R1DetailLine3Repository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1DetailLineRepository <<Infrastructure>>
+    class R1DetailLineRepository {
+    }
+    class R1Footer <<Entity>>
+    class R1Footer {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler5139
+        +String filler5140
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler4809
+        +String filler4810
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler4906
+        +String filler4907
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler4940
+        +String filler4941
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1FtTotalSalary
+        +String filler4999
+        +String filler5000
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler5083
+        +String filler5084
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler5191
+        +String filler5192
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler5262
+        +String filler5263
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalLinePrinted
+        +String filler5329
+        +String filler5330
+    }
+    class R1Footer1 <<Entity>>
+    class R1Footer1 {
+        +Long id
+        +Integer r1TotalRecsRead
+        +String filler5396
+        +String filler5397
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer1Repository <<Infrastructure>>
+    class R1Footer1Repository {
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Integer r1TotalValidRecords
+        +Long id
+        +String filler4811
+        +String filler4812
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Integer r1TotalValidRecords
+        +Long id
+        +String filler4908
+        +String filler4909
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Long id
+        +String filler4942
+        +String filler4943
+        +String r1StdtHighQpa
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Long id
+        +String filler5001
+        +String filler5002
+        +String r1FtHighestName
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Integer r1TotalValidRecords
+        +Long id
+        +String filler5085
+        +String filler5086
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Long id
+        +Integer r1GrossRevenue
+        +String filler5193
+        +String filler5194
+    }
+    class R1Footer2 <<Entity>>
+    class R1Footer2 {
+        +Integer r1TotalValidRecords
+        +Long id
+        +String filler5398
+        +String filler5399
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer2Repository <<Infrastructure>>
+    class R1Footer2Repository {
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Integer r1TotalInvalidRecords
+        +Long id
+        +String filler4813
+        +String filler4814
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Integer r1TotalInvalidRecords
+        +Long id
+        +String filler4910
+        +String filler4911
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Long id
+        +String filler4944
+        +String filler4945
+        +String r1StdtLowQpa
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Long id
+        +String filler5003
+        +String filler5004
+        +String r1FtLowestName
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Integer r1TotalInvalidRecords
+        +Long id
+        +String filler5087
+        +String filler5088
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Long id
+        +Integer r1AvgSale
+        +String filler5195
+        +String filler5196
+    }
+    class R1Footer3 <<Entity>>
+    class R1Footer3 {
+        +Integer r1TotalInvalidRecords
+        +Long id
+        +String filler5400
+        +String filler5401
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer3Repository <<Infrastructure>>
+    class R1Footer3Repository {
+    }
+    class R1Footer4 <<Entity>>
+    class R1Footer4 {
+        +Long id
+        +Integer r1InPatientCnt
+        +String filler4912
+        +String filler4913
+    }
+    class R1Footer4 <<Entity>>
+    class R1Footer4 {
+        +Long id
+        +Integer r1AvgQpa
+        +String filler4946
+        +String filler4947
+    }
+    class R1Footer4 <<Entity>>
+    class R1Footer4 {
+        +Long id
+        +Integer r1FtAvgSalary
+        +String filler5005
+        +String filler5006
+    }
+    class R1Footer4 <<Entity>>
+    class R1Footer4 {
+        +Integer r1TotalValueProposals
+        +Long id
+        +String filler5402
+        +String filler5403
+    }
+    class R1Footer4Repository <<Infrastructure>>
+    class R1Footer4Repository {
+    }
+    class R1Footer4Repository <<Infrastructure>>
+    class R1Footer4Repository {
+    }
+    class R1Footer4Repository <<Infrastructure>>
+    class R1Footer4Repository {
+    }
+    class R1Footer4Repository <<Infrastructure>>
+    class R1Footer4Repository {
+    }
+    class R1Footer5 <<Entity>>
+    class R1Footer5 {
+        +Long id
+        +Integer r1OutPatientCnt
+        +String filler4914
+        +String filler4915
+    }
+    class R1Footer5Repository <<Infrastructure>>
+    class R1Footer5Repository {
+    }
+    class R1Footer6 <<Entity>>
+    class R1Footer6 {
+        +Long id
+        +Integer r1TotalGrossTotal
+        +String filler4916
+        +String filler4917
+    }
+    class R1Footer6Repository <<Infrastructure>>
+    class R1Footer6Repository {
+    }
+    class R1FooterRepository <<Infrastructure>>
+    class R1FooterRepository {
+    }
+    class R1FooterTypePrintLine <<Entity>>
+    class R1FooterTypePrintLine {
+        +Integer r1FooterPrintNumber
+        +Long id
+        +String filler4919
+    }
+    class R1FooterTypePrintLine <<Entity>>
+    class R1FooterTypePrintLine {
+        +Integer r1FooterPrintNumber
+        +Long id
+        +String filler4949
+    }
+    class R1FooterTypePrintLine <<Entity>>
+    class R1FooterTypePrintLine {
+        +Integer r1FooterPrintNumber
+        +Long id
+        +String filler5008
+    }
+    class R1FooterTypePrintLineRepository <<Infrastructure>>
+    class R1FooterTypePrintLineRepository {
+    }
+    class R1FooterTypePrintLineRepository <<Infrastructure>>
+    class R1FooterTypePrintLineRepository {
+    }
+    class R1FooterTypePrintLineRepository <<Infrastructure>>
+    class R1FooterTypePrintLineRepository {
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler4735
+        +String filler4738
+        +String filler4739
+        +String filler4740
+        +String filler4741
+        +String filler4742
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler4822
+        +String filler4825
+        +String filler4826
+        +String filler4827
+        +String filler4828
+        +String filler4829
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler4920
+        +String filler4923
+        +String filler4924
+        +String filler4925
+        +String filler4926
+        +String filler4927
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler4950
+        +String filler4951
+        +String r1ReportName
+        +String filler4952
+        +String filler4953
+        +String filler4954
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler5009
+        +String filler5012
+        +String filler5013
+        +String filler5014
+        +String filler5015
+        +String filler5016
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +String filler5089
+        +String filler5092
+        +String filler5093
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +String filler5141
+        +String filler5144
+        +String filler5145
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler5197
+        +String filler5200
+        +String filler5201
+        +String filler5202
+        +String filler5203
+        +String filler5204
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler5264
+        +String filler5267
+        +String filler5268
+        +String filler5269
+        +String filler5270
+        +String filler5271
+    }
+    class R1PageHeader <<Entity>>
+    class R1PageHeader {
+        +Long id
+        +Integer r1HdrPageCount
+        +String filler5331
+        +String filler5334
+        +String filler5335
+        +String filler5336
+        +String filler5337
+        +String filler5338
+    }
+    class R1PageHeader2 <<Entity>>
+    class R1PageHeader2 {
+        +Long id
+        +String filler4743
+    }
+    class R1PageHeader2 <<Entity>>
+    class R1PageHeader2 {
+        +Long id
+        +String filler5017
+    }
+    class R1PageHeader2Repository <<Infrastructure>>
+    class R1PageHeader2Repository {
+    }
+    class R1PageHeader2Repository <<Infrastructure>>
+    class R1PageHeader2Repository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1PageHeaderRepository <<Infrastructure>>
+    class R1PageHeaderRepository {
+    }
+    class R1Storage <<Entity>>
+    class R1Storage {
+        +Long id
+        +String r1MaxLines
+        +String r1LineCount
+        +String r1LineAdvance
+        +String r1PageCount
+        +String r1LinesWritten
+        +String r1PrintLine
+    }
+    class R1StorageRepository <<Infrastructure>>
+    class R1StorageRepository {
+    }
+    class Reportheading <<Entity>>
+    class Reportheading {
+        +Long id
+        +String filler5419
+    }
+    class Reportheading <<Entity>>
+    class Reportheading {
+        +Long id
+        +String filler5424
+        +String filler5425
+    }
+    class ReportheadingRepository <<Infrastructure>>
+    class ReportheadingRepository {
+    }
+    class ReportheadingRepository <<Infrastructure>>
+    class ReportheadingRepository {
+    }
+    class RptErrorMessage <<Entity>>
+    class RptErrorMessage {
+        +Long id
+        +String rptErrShopId
+        +Integer rptErrRecCount
+        +Integer rptErrActualCount
+        +String filler5409
+        +String filler5410
+        +String filler5411
+    }
+    class RptErrorMessageRepository <<Infrastructure>>
+    class RptErrorMessageRepository {
+    }
+    class RptShopSalesTotal <<Entity>>
+    class RptShopSalesTotal {
+        +Long id
+        +String rptShopId
+        +Integer rptShopTotal
+        +String filler5408
+    }
+    class RptShopSalesTotalLine <<Entity>>
+    class RptShopSalesTotalLine {
+        +Long id
+        +String rptShopId
+        +Integer rptShopTotal
+        +String filler5407
+    }
+    class RptShopSalesTotalLineRepository <<Infrastructure>>
+    class RptShopSalesTotalLineRepository {
+    }
+    class RptShopSalesTotalRepository <<Infrastructure>>
+    class RptShopSalesTotalRepository {
+    }
+    class Sort1f <<Entity>>
+    class Sort1f {
+    }
+    class Sort1t <<Entity>>
+    class Sort1t {
+    }
+    class Sort2f <<Entity>>
+    class Sort2f {
+        +Object wsFileStatus
+        +Object wsFileCounters
+        +int fdInfileRecordCnt
+        +int sdSortfileRecordCnt
+        +int fdOutfileRecordCnt
+    }
+    class Sort3f <<Entity>>
+    class Sort3f {
+    }
+    class Sort4f <<Entity>>
+    class Sort4f {
+        +Object wsFileStatus
+        +Object wsFileCounters
+        +int fdInfileRecordCnt
+        +int sdSortfileRecordCnt
+        +int fdOutfileRecordCnt
+    }
+    class Statetotalline <<Entity>>
+    class Statetotalline {
+        +Long id
+        +Integer prnstatetotal
+        +String filler5422
+    }
+    class StatetotallineRepository <<Infrastructure>>
+    class StatetotallineRepository {
+    }
+    class Sub01 <<Entity>>
+    class Sub01 {
+        +Object callingFlds
+        +String cfD
+        +String cfE
+        +String cfF
+        +String gProg
+    }
+    class Sub02 <<Entity>>
+    class Sub02 {
+        +Object callingFlds
+        +String cfK
+        +String cfL
+        +String cfM
+        +String gProg
+    }
+    class Sub03 <<Entity>>
+    class Sub03 {
+    }
+    class Sub04 <<Entity>>
+    class Sub04 {
+    }
+    class Sub05 <<Entity>>
+    class Sub05 {
+    }
+    class Subjectheading <<Entity>>
+    class Subjectheading {
+        +Long id
+        +String filler5420
+    }
+    class Subjectheading <<Entity>>
+    class Subjectheading {
+        +Long id
+        +String filler5426
+    }
+    class SubjectheadingRepository <<Infrastructure>>
+    class SubjectheadingRepository {
+    }
+    class SubjectheadingRepository <<Infrastructure>>
+    class SubjectheadingRepository {
+    }
+    class Table1 <<Entity>>
+    class Table1 {
+        +Object wsFileStatus
+        +Object wsFileCounters
+        +Object wsFunctionStorage
+        +Object wsStHold
+        +Object wsSimpleTableStorage
+        +Object wsStTableSetup
+        +Object wsStTable
+        +Object wsStnHold
+    }
+    class Table2 <<Entity>>
+    class Table2 {
+        +Object wsFunctionStorage
+        +Object wsStHold
+        +Object wsSimpleTableStorage
+        +Object wsStTableSetup
+        +Object wsStTable
+        +Object wsStnHold
+        +Object wsSimpleNumTableStorage
+        +Object wsStnTableSetup
+    }
+    class Table2a <<Entity>>
+    class Table2a {
+        +Object wsFunctionStorage
+        +Object ws3dHold
+        +Object wsHold3d1
+        +Object wsHold3d2
+        +Object wsHold3d3
+        +Object wsHold3d4
+        +Object wsHold3d5
+        +Object ws3dIndexTableStorage
+    }
+    class Table3 <<Entity>>
+    class Table3 {
+        +Object wsFunctionStorage
+        +Object wsStHold
+        +Object wsSimpleTableStorage
+        +Object wsStTableSetup
+        +Object wsStTable
+        +Object wsStnHold
+        +Object wsSimpleNumTableStorage
+        +Object wsStnTableSetup
+    }
+    class Tablena <<Entity>>
+    class Tablena {
+    }
+    class Tablewa <<Entity>>
+    class Tablewa {
+        +Object wsScValidGrade
+        +int wsShowNumber
+        +int wsHoldValue
+        +int wsHoldHighValue
+        +int wsHoldLowValue
+        +Object ws1dHold
+        +Object ws1dnHold
+        +Object ws1dTableStorage
+    }
+    class Unknown <<Entity>>
+    class Unknown {
+    }
+    class Ws172a <<Entity>>
+    class Ws172a {
+        +Object wsValidGrade
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +String r1GradeValid
+        +String r1FooterPrintNumber
+        +String eojPrintNumber
+        +Object wsFileStatus
+        +Object wsFileCounters
+    }
+    class Ws182 <<Entity>>
+    class Ws182 {
+        +Object currentDateAndTime
+        +Object r1HdrDate
+        +String r1FooterPrintNumber
+        +String eojPrintNumber
+        +Object wsFileStatus
+        +Object wsFileCounters
+        +Object wsProgramStorage
+        +BigDecimal wsTotalSalary
+    }
+    class Ws1dHold <<Entity>>
+    class Ws1dHold {
+        +Long id
+        +String filler4411
+    }
+    class Ws1dHold <<Entity>>
+    class Ws1dHold {
+        +Long id
+        +String filler4573
+    }
+    class Ws1dHoldRepository <<Infrastructure>>
+    class Ws1dHoldRepository {
+    }
+    class Ws1dHoldRepository <<Infrastructure>>
+    class Ws1dHoldRepository {
+    }
+    class Ws1dTableStorage <<Entity>>
+    class Ws1dTableStorage {
+        +Long id
+        +Integer ws1dElementCnt
+        +Integer ws1dSub
+    }
+    class Ws1dTableStorage <<Entity>>
+    class Ws1dTableStorage {
+        +Long id
+        +Integer ws1dElementCnt
+        +Integer ws1dSub
+    }
+    class Ws1dTableStorageRepository <<Infrastructure>>
+    class Ws1dTableStorageRepository {
+    }
+    class Ws1dTableStorageRepository <<Infrastructure>>
+    class Ws1dTableStorageRepository {
+    }
+    class Ws1dnHold <<Entity>>
+    class Ws1dnHold {
+        +Long id
+        +Integer filler4412
+        +Integer filler4413
+        +Integer filler4414
+        +Integer filler4415
+        +Integer filler4416
+    }
+    class Ws1dnHold <<Entity>>
+    class Ws1dnHold {
+        +Long id
+        +Integer filler4574
+        +Integer filler4575
+        +Integer filler4576
+        +Integer filler4577
+        +Integer filler4578
+    }
+    class Ws1dnHoldRepository <<Infrastructure>>
+    class Ws1dnHoldRepository {
+    }
+    class Ws1dnHoldRepository <<Infrastructure>>
+    class Ws1dnHoldRepository {
+    }
+    class Ws1dnTableStorage <<Entity>>
+    class Ws1dnTableStorage {
+        +Long id
+        +Integer ws1dnElementCnt
+        +Integer ws1dnSub
+    }
+    class Ws1dnTableStorage <<Entity>>
+    class Ws1dnTableStorage {
+        +Long id
+        +Integer ws1dnElementCnt
+        +Integer ws1dnSub
+    }
+    class Ws1dnTableStorageRepository <<Infrastructure>>
+    class Ws1dnTableStorageRepository {
+    }
+    class Ws1dnTableStorageRepository <<Infrastructure>>
+    class Ws1dnTableStorageRepository {
+    }
+    class Ws2dHold <<Entity>>
+    class Ws2dHold {
+        +Long id
+        +String filler4427
+        +String filler4428
+        +String filler4429
+        +String filler4430
+        +String filler4431
+    }
+    class Ws2dHold <<Entity>>
+    class Ws2dHold {
+        +Long id
+        +String filler4589
+        +String filler4590
+        +String filler4591
+        +String filler4592
+        +String filler4593
+    }
+    class Ws2dHoldRepository <<Infrastructure>>
+    class Ws2dHoldRepository {
+    }
+    class Ws2dHoldRepository <<Infrastructure>>
+    class Ws2dHoldRepository {
+    }
+    class Ws2dTableStorage <<Entity>>
+    class Ws2dTableStorage {
+        +Long id
+        +Integer ws2dElement1Cnt
+        +Integer ws2dElement2Cnt
+        +Integer ws2dSub1
+        +Integer ws2dSub2
+    }
+    class Ws2dTableStorage <<Entity>>
+    class Ws2dTableStorage {
+        +Long id
+        +Integer ws2dElement1Cnt
+        +Integer ws2dElement2Cnt
+        +Integer ws2dSub1
+        +Integer ws2dSub2
+    }
+    class Ws2dTableStorageRepository <<Infrastructure>>
+    class Ws2dTableStorageRepository {
+    }
+    class Ws2dTableStorageRepository <<Infrastructure>>
+    class Ws2dTableStorageRepository {
+    }
+    class Ws2dnHold <<Entity>>
+    class Ws2dnHold {
+        +Long id
+        +String filler4432
+        +String filler4433
+        +String filler4434
+        +String filler4435
+        +String filler4436
+    }
+    class Ws2dnHold <<Entity>>
+    class Ws2dnHold {
+        +Long id
+        +String filler4594
+        +String filler4595
+        +String filler4596
+        +String filler4597
+        +String filler4598
+    }
+    class Ws2dnHoldRepository <<Infrastructure>>
+    class Ws2dnHoldRepository {
+    }
+    class Ws2dnHoldRepository <<Infrastructure>>
+    class Ws2dnHoldRepository {
+    }
+    class Ws2dnTableStorage <<Entity>>
+    class Ws2dnTableStorage {
+        +Long id
+        +Integer ws2dnElement1Cnt
+        +Integer ws2dnElement2Cnt
+        +Integer ws2dnSub1
+        +Integer ws2dnSub2
+    }
+    class Ws2dnTableStorage <<Entity>>
+    class Ws2dnTableStorage {
+        +Long id
+        +Integer ws2dnElement1Cnt
+        +Integer ws2dnElement2Cnt
+        +Integer ws2dnSub1
+        +Integer ws2dnSub2
+    }
+    class Ws2dnTableStorageRepository <<Infrastructure>>
+    class Ws2dnTableStorageRepository {
+    }
+    class Ws2dnTableStorageRepository <<Infrastructure>>
+    class Ws2dnTableStorageRepository {
+    }
+    class Ws3dHold <<Entity>>
+    class Ws3dHold {
+        +Long id
+    }
+    class Ws3dHold <<Entity>>
+    class Ws3dHold {
+        +Long id
+    }
+    class Ws3dHold <<Entity>>
+    class Ws3dHold {
+        +Long id
+    }
+    class Ws3dHoldRepository <<Infrastructure>>
+    class Ws3dHoldRepository {
+    }
+    class Ws3dHoldRepository <<Infrastructure>>
+    class Ws3dHoldRepository {
+    }
+    class Ws3dHoldRepository <<Infrastructure>>
+    class Ws3dHoldRepository {
+    }
+    class Ws3dIndexTableStorage <<Entity>>
+    class Ws3dIndexTableStorage {
+        +Long id
+    }
+    class Ws3dIndexTableStorage <<Entity>>
+    class Ws3dIndexTableStorage {
+        +Long id
+    }
+    class Ws3dIndexTableStorage <<Entity>>
+    class Ws3dIndexTableStorage {
+        +Long id
+    }
+    class Ws3dIndexTableStorage <<Entity>>
+    class Ws3dIndexTableStorage {
+        +Long id
+    }
+    class Ws3dIndexTableStorageRepository <<Infrastructure>>
+    class Ws3dIndexTableStorageRepository {
+    }
+    class Ws3dIndexTableStorageRepository <<Infrastructure>>
+    class Ws3dIndexTableStorageRepository {
+    }
+    class Ws3dIndexTableStorageRepository <<Infrastructure>>
+    class Ws3dIndexTableStorageRepository {
+    }
+    class Ws3dIndexTableStorageRepository <<Infrastructure>>
+    class Ws3dIndexTableStorageRepository {
+    }
+    class Ws3diHold <<Entity>>
+    class Ws3diHold {
+        +Long id
+    }
+    class Ws3diHold <<Entity>>
+    class Ws3diHold {
+        +Long id
+    }
+    class Ws3diHoldRepository <<Infrastructure>>
+    class Ws3diHoldRepository {
+    }
+    class Ws3diHoldRepository <<Infrastructure>>
+    class Ws3diHoldRepository {
+    }
+    class Ws3diTableStorage <<Entity>>
+    class Ws3diTableStorage {
+        +Long id
+        +Integer ws3diElement1Cnt
+        +Integer ws3diElement2Cnt
+        +Integer ws3diElement3Cnt
+    }
+    class Ws3diTableStorage <<Entity>>
+    class Ws3diTableStorage {
+        +Long id
+        +Integer ws3diElement1Cnt
+        +Integer ws3diElement2Cnt
+        +Integer ws3diElement3Cnt
+    }
+    class Ws3diTableStorageRepository <<Infrastructure>>
+    class Ws3diTableStorageRepository {
+    }
+    class Ws3diTableStorageRepository <<Infrastructure>>
+    class Ws3diTableStorageRepository {
+    }
+    class Ws3dsHold <<Entity>>
+    class Ws3dsHold {
+        +Long id
+    }
+    class Ws3dsHold <<Entity>>
+    class Ws3dsHold {
+        +Long id
+    }
+    class Ws3dsHoldRepository <<Infrastructure>>
+    class Ws3dsHoldRepository {
+    }
+    class Ws3dsHoldRepository <<Infrastructure>>
+    class Ws3dsHoldRepository {
+    }
+    class Ws3dsTableStorage <<Entity>>
+    class Ws3dsTableStorage {
+        +Long id
+        +Integer ws3dsElement1Cnt
+        +Integer ws3dsElement2Cnt
+        +Integer ws3dsElement3Cnt
+        +Integer ws3dsSub1
+        +Integer ws3dsSub2
+        +Integer ws3dsSub3
+    }
+    class Ws3dsTableStorage <<Entity>>
+    class Ws3dsTableStorage {
+        +Long id
+        +Integer ws3dsElement1Cnt
+        +Integer ws3dsElement2Cnt
+        +Integer ws3dsElement3Cnt
+        +Integer ws3dsSub1
+        +Integer ws3dsSub2
+        +Integer ws3dsSub3
+    }
+    class Ws3dsTableStorageRepository <<Infrastructure>>
+    class Ws3dsTableStorageRepository {
+    }
+    class Ws3dsTableStorageRepository <<Infrastructure>>
+    class Ws3dsTableStorageRepository {
+    }
+    class WsCalculatedValues <<Entity>>
+    class WsCalculatedValues {
+        +Long id
+        +BigDecimal wsTotalCdCost
+    }
+    class WsCalculatedValuesRepository <<Infrastructure>>
+    class WsCalculatedValuesRepository {
+    }
+    class WsCbHoldStorage <<Entity>>
+    class WsCbHoldStorage {
+        +Long id
+        +BigDecimal wsCbTotalSalary
+        +BigDecimal wsCbTotalNetWorth
+        +String wsCbState
+    }
+    class WsCbHoldStorageRepository <<Infrastructure>>
+    class WsCbHoldStorageRepository {
+    }
+    class WsClaimCounters <<Entity>>
+    class WsClaimCounters {
+        +BigDecimal wsClaimPaidAmt
+        +Long id
+        +String wsClaimValidClaims
+        +String wsClaimInvalidClaims
+        +BigDecimal wsClaimDeductibleAmt
+        +BigDecimal wsClaimCopayAmt
+    }
+    class WsClaimCounters <<Entity>>
+    class WsClaimCounters {
+        +BigDecimal wsClaimPaidAmt
+        +Long id
+        +String wsClaimValidClaims
+        +String wsClaimInvalidClaims
+        +BigDecimal wsClaimDeductibleAmt
+        +BigDecimal wsClaimCopayAmt
+    }
+    class WsClaimCountersRepository <<Infrastructure>>
+    class WsClaimCountersRepository {
+    }
+    class WsClaimCountersRepository <<Infrastructure>>
+    class WsClaimCountersRepository {
+    }
+    class WsClaimFlags <<Entity>>
+    class WsClaimFlags {
+        +Long id
+        +String wsValidClaimFlag
+    }
+    class WsClaimFlags <<Entity>>
+    class WsClaimFlags {
+        +Long id
+        +String wsValidClaimFlag
+    }
+    class WsClaimFlagsRepository <<Infrastructure>>
+    class WsClaimFlagsRepository {
+    }
+    class WsClaimFlagsRepository <<Infrastructure>>
+    class WsClaimFlagsRepository {
+    }
+    class WsCompanyStorage <<Entity>>
+    class WsCompanyStorage {
+        +Long id
+        +Integer wsRegionTotal
+        +Integer wsDivisionTotal
+        +Integer wsCompanyTotal
+    }
+    class WsCompanyStorage <<Entity>>
+    class WsCompanyStorage {
+        +Long id
+        +Integer wsRegionTotal
+        +Integer wsDivisionTotal
+        +Integer wsCompanyTotal
+    }
+    class WsCompanyStorage <<Entity>>
+    class WsCompanyStorage {
+        +Long id
+        +Integer wsRegionTotal
+        +Integer wsDivisionTotal
+        +Integer wsCompanyTotal
+    }
+    class WsCompanyStorage <<Entity>>
+    class WsCompanyStorage {
+        +Long id
+        +Integer wsAverageDisplay
+        +String wsRegionTotal
+        +String wsDivisionTotal
+        +String wsCompanyTotal
+        +String wsRegionCounter
+        +String wsDivisionCounter
+        +String wsCompanyCounter
+    }
+    class WsCompanyStorage <<Entity>>
+    class WsCompanyStorage {
+        +Long id
+        +Integer wsAverageDisplay
+        +String wsRegionTotal
+        +String wsDivisionTotal
+        +String wsCompanyTotal
+        +String wsRegionCounter
+        +String wsDivisionCounter
+        +String wsCompanyCounter
+    }
+    class WsCompanyStorageRepository <<Infrastructure>>
+    class WsCompanyStorageRepository {
+    }
+    class WsCompanyStorageRepository <<Infrastructure>>
+    class WsCompanyStorageRepository {
+    }
+    class WsCompanyStorageRepository <<Infrastructure>>
+    class WsCompanyStorageRepository {
+    }
+    class WsCompanyStorageRepository <<Infrastructure>>
+    class WsCompanyStorageRepository {
+    }
+    class WsCompanyStorageRepository <<Infrastructure>>
+    class WsCompanyStorageRepository {
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsInsclaimRecordCnt
+        +String wsDaysDiff
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsInsclaimRecordCnt
+        +String wsDaysDiff
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsFiRecordCnt
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsFiRecordCnt
+        +BigDecimal wsGrossRevenue
+        +BigDecimal wsTotalSale
+        +BigDecimal wsHighestSale
+        +BigDecimal wsLowestSale
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsFin1RecordCnt
+        +Integer wsFout1RecordCnt
+        +Integer wsFout2RecordCnt
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsFin1RecordCnt
+        +Integer wsFout1RecordCnt
+        +Integer wsFout2RecordCnt
+    }
+    class WsCounters <<Entity>>
+    class WsCounters {
+        +Long id
+        +Integer wsRfpinRecordCnt
+        +Integer wsProposalRecordCnt
+        +Integer wsBadrfpRecordCnt
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCountersRepository <<Infrastructure>>
+    class WsCountersRepository {
+    }
+    class WsCurrentDateData <<Entity>>
+    class WsCurrentDateData {
+        +Long id
+    }
+    class WsCurrentDateData <<Entity>>
+    class WsCurrentDateData {
+        +Long id
+    }
+    class WsCurrentDateDataRepository <<Infrastructure>>
+    class WsCurrentDateDataRepository {
+    }
+    class WsCurrentDateDataRepository <<Infrastructure>>
+    class WsCurrentDateDataRepository {
+    }
+    class WsDtHold <<Entity>>
+    class WsDtHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDtHold <<Entity>>
+    class WsDtHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDtHold <<Entity>>
+    class WsDtHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDtHoldRepository <<Infrastructure>>
+    class WsDtHoldRepository {
+    }
+    class WsDtHoldRepository <<Infrastructure>>
+    class WsDtHoldRepository {
+    }
+    class WsDtHoldRepository <<Infrastructure>>
+    class WsDtHoldRepository {
+    }
+    class WsDthnHold <<Entity>>
+    class WsDthnHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDthnHold <<Entity>>
+    class WsDthnHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDthnHold <<Entity>>
+    class WsDthnHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDthnHoldRepository <<Infrastructure>>
+    class WsDthnHoldRepository {
+    }
+    class WsDthnHoldRepository <<Infrastructure>>
+    class WsDthnHoldRepository {
+    }
+    class WsDthnHoldRepository <<Infrastructure>>
+    class WsDthnHoldRepository {
+    }
+    class WsDtnHold <<Entity>>
+    class WsDtnHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDtnHold <<Entity>>
+    class WsDtnHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDtnHold <<Entity>>
+    class WsDtnHold {
+        +Long id
+        +String wsHoldDt1
+        +String wsHoldDt2
+        +String wsHoldDt3
+        +String wsHoldDt4
+        +String wsHoldDt5
+    }
+    class WsDtnHoldRepository <<Infrastructure>>
+    class WsDtnHoldRepository {
+    }
+    class WsDtnHoldRepository <<Infrastructure>>
+    class WsDtnHoldRepository {
+    }
+    class WsDtnHoldRepository <<Infrastructure>>
+    class WsDtnHoldRepository {
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String wsTlRecordsRead
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String fdInfileRecordCnt
+        +String fdHrptRecordCnt
+        +String fdOutfileRecordCnt
+        +String fdErrfileRecordCnt
+        +String fdInstypeRecordCnt
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String fdStcoursRecordCnt
+        +String fdErrfileRecordCnt
+        +String fdReportRecordCnt
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String fdAcctrecRecordCnt
+        +String fdReportRecordCnt
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String fdInfileRecordCnt
+        +String sdSortfileRecordCnt
+        +String fdOutfileRecordCnt
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String fdInfileRecordCnt
+        +String sdSortfileRecordCnt
+        +String fdOutfileRecordCnt
+    }
+    class WsFileCounters <<Entity>>
+    class WsFileCounters {
+        +Long id
+        +String fdInfileRecordCnt
+        +String sdSortfileRecordCnt
+        +String fdOutfileRecordCnt
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileCountersRepository <<Infrastructure>>
+    class WsFileCountersRepository {
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsInfileValidStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsFavinStatus
+        +String wsFavoutStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsFavinStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsFavinStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsFavinStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsRfpinStatus
+        +String wsProposalStatus
+        +String wsProprptStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsRfpinStatus
+        +String wsProposalStatus
+        +String wsProprptStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsRfpinStatus
+        +String wsProposalStatus
+        +String wsProprptStatus
+        +String wsBadrfpStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+        +String wsFavinStatus
+        +String wsFavoutStatus
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatus <<Entity>>
+    class WsFileStatus {
+        +Long id
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFileStatusRepository <<Infrastructure>>
+    class WsFileStatusRepository {
+    }
+    class WsFunctionStorage <<Entity>>
+    class WsFunctionStorage {
+        +Long id
+        +Integer maxSalary
+        +Integer iOrdMax
+        +Integer avgSalary
+        +Integer salaryRange
+        +Integer totalPayroll
+    }
+    class WsFunctionStorage <<Entity>>
+    class WsFunctionStorage {
+        +Long id
+        +Integer maxSalary
+        +Integer iOrdMax
+        +Integer avgSalary
+        +Integer salaryRange
+        +Integer totalPayroll
+    }
+    class WsFunctionStorage <<Entity>>
+    class WsFunctionStorage {
+        +Long id
+        +Integer maxSalary
+        +Integer iOrdMax
+        +Integer avgSalary
+        +Integer salaryRange
+        +Integer totalPayroll
+    }
+    class WsFunctionStorage <<Entity>>
+    class WsFunctionStorage {
+        +Long id
+        +Integer maxSalary
+        +Integer iOrdMax
+        +Integer avgSalary
+        +Integer salaryRange
+        +Integer totalPayroll
+    }
+    class WsFunctionStorage <<Entity>>
+    class WsFunctionStorage {
+        +Integer wsShowNumber
+        +Long id
+        +String wsHoldValue
+        +String wsHoldHighValue
+        +String wsHoldLowValue
+        +String wsHoldCounter
+    }
+    class WsFunctionStorage <<Entity>>
+    class WsFunctionStorage {
+        +Integer wsShowNumber
+        +Long id
+        +String wsHoldValue
+        +String wsHoldHighValue
+        +String wsHoldLowValue
+        +String wsHoldCounter
+    }
+    class WsFunctionStorageRepository <<Infrastructure>>
+    class WsFunctionStorageRepository {
+    }
+    class WsFunctionStorageRepository <<Infrastructure>>
+    class WsFunctionStorageRepository {
+    }
+    class WsFunctionStorageRepository <<Infrastructure>>
+    class WsFunctionStorageRepository {
+    }
+    class WsFunctionStorageRepository <<Infrastructure>>
+    class WsFunctionStorageRepository {
+    }
+    class WsFunctionStorageRepository <<Infrastructure>>
+    class WsFunctionStorageRepository {
+    }
+    class WsFunctionStorageRepository <<Infrastructure>>
+    class WsFunctionStorageRepository {
+    }
+    class WsOutfileRecord <<Entity>>
+    class WsOutfileRecord {
+        +Integer wsOutfilePatientBedId
+        +Long id
+        +String wsOutfileCurrDate
+        +Integer wsOutfilePatientNum
+        +Integer wsOutfilePatientAmtPday
+        +Integer wsOutfileInsCovPercent
+        +Integer wsOutfilePatientStayLth
+        +String filler4815
+    }
+    class WsOutfileRecordRepository <<Infrastructure>>
+    class WsOutfileRecordRepository {
+    }
+    class WsProgramStorage <<Entity>>
+    class WsProgramStorage {
+        +Long id
+        +Integer wsInsCoveragePerc
+        +BigDecimal wsDailyAmt
+        +BigDecimal wsDailyCoPay
+        +BigDecimal wsGrossTotalCnt
+        +String wsInPatientCnt
+        +String wsOutPatientCnt
+    }
+    class WsProgramStorage <<Entity>>
+    class WsProgramStorage {
+        +Long id
+        +BigDecimal wsHoldQpa
+        +BigDecimal wsHighestQpa
+        +BigDecimal wsLowestQpa
+        +String wsTotalCoursesCnt
+        +String wsTotalGradesCnt
+        +String wsHighName
+        +String wsLowName
+    }
+    class WsProgramStorage <<Entity>>
+    class WsProgramStorage {
+        +Long id
+        +BigDecimal wsTotalSalary
+        +BigDecimal wsTotalNetWorth
+        +BigDecimal wsHighSalary
+        +BigDecimal wsLowSalary
+        +String wsHighSalaryName
+        +String wsLowSalaryName
+    }
+    class WsProgramStorageRepository <<Infrastructure>>
+    class WsProgramStorageRepository {
+    }
+    class WsProgramStorageRepository <<Infrastructure>>
+    class WsProgramStorageRepository {
+    }
+    class WsProgramStorageRepository <<Infrastructure>>
+    class WsProgramStorageRepository {
+    }
+    class WsRpfPriceList <<Entity>>
+    class WsRpfPriceList {
+        +Long id
+        +BigDecimal wsPriceKeyboards
+        +BigDecimal wsPriceVocals
+        +BigDecimal wsPriceGuitar
+        +BigDecimal wsPriceBass
+        +BigDecimal wsPriceDrums
+        +BigDecimal wsPricePerc
+        +BigDecimal wsStdTaxRate
+    }
+    class WsRpfPriceList <<Entity>>
+    class WsRpfPriceList {
+        +Long id
+        +BigDecimal wsPriceKeyboards
+        +BigDecimal wsPriceVocals
+        +BigDecimal wsPriceGuitar
+        +BigDecimal wsPriceBass
+        +BigDecimal wsPriceDrums
+        +BigDecimal wsPricePerc
+        +BigDecimal wsStdTaxRate
+    }
+    class WsRpfPriceList <<Entity>>
+    class WsRpfPriceList {
+        +Long id
+        +BigDecimal wsPriceKeyboards
+        +BigDecimal wsPriceVocals
+        +BigDecimal wsPriceGuitar
+        +BigDecimal wsPriceBass
+        +BigDecimal wsPriceDrums
+        +BigDecimal wsPricePerc
+        +BigDecimal wsStdTaxRate
+    }
+    class WsRpfPriceListRepository <<Infrastructure>>
+    class WsRpfPriceListRepository {
+    }
+    class WsRpfPriceListRepository <<Infrastructure>>
+    class WsRpfPriceListRepository {
+    }
+    class WsRpfPriceListRepository <<Infrastructure>>
+    class WsRpfPriceListRepository {
+    }
+    class WsRpfStorage <<Entity>>
+    class WsRpfStorage {
+        +Long id
+        +BigDecimal wsRfpP1
+        +BigDecimal wsRfpP2
+        +BigDecimal wsRfpP3
+    }
+    class WsRpfStorage <<Entity>>
+    class WsRpfStorage {
+        +Long id
+        +String wsRfpValidFlag
+        +BigDecimal wsRfpP1
+        +BigDecimal wsRfpP2
+        +BigDecimal wsRfpP3
+    }
+    class WsRpfStorage <<Entity>>
+    class WsRpfStorage {
+        +Long id
+        +String wsRfpValidFlag
+        +BigDecimal wsRfpTotalProp
+        +BigDecimal wsRfpP1
+        +BigDecimal wsRfpP2
+        +BigDecimal wsRfpP3
+    }
+    class WsRpfStorageRepository <<Infrastructure>>
+    class WsRpfStorageRepository {
+    }
+    class WsRpfStorageRepository <<Infrastructure>>
+    class WsRpfStorageRepository {
+    }
+    class WsRpfStorageRepository <<Infrastructure>>
+    class WsRpfStorageRepository {
+    }
+    class WsSimpleNumTableStorage <<Entity>>
+    class WsSimpleNumTableStorage {
+        +Long id
+        +Integer wsStnSub
+    }
+    class WsSimpleNumTableStorage <<Entity>>
+    class WsSimpleNumTableStorage {
+        +Long id
+        +Integer wsStnSub
+    }
+    class WsSimpleNumTableStorage <<Entity>>
+    class WsSimpleNumTableStorage {
+        +Long id
+        +Integer wsStnSub
+    }
+    class WsSimpleNumTableStorageRepository <<Infrastructure>>
+    class WsSimpleNumTableStorageRepository {
+    }
+    class WsSimpleNumTableStorageRepository <<Infrastructure>>
+    class WsSimpleNumTableStorageRepository {
+    }
+    class WsSimpleNumTableStorageRepository <<Infrastructure>>
+    class WsSimpleNumTableStorageRepository {
+    }
+    class WsSimpleTableStorage <<Entity>>
+    class WsSimpleTableStorage {
+        +Long id
+        +Integer wsStSub
+    }
+    class WsSimpleTableStorage <<Entity>>
+    class WsSimpleTableStorage {
+        +Long id
+        +Integer wsStSub
+    }
+    class WsSimpleTableStorage <<Entity>>
+    class WsSimpleTableStorage {
+        +Long id
+        +Integer wsStSub
+    }
+    class WsSimpleTableStorageRepository <<Infrastructure>>
+    class WsSimpleTableStorageRepository {
+    }
+    class WsSimpleTableStorageRepository <<Infrastructure>>
+    class WsSimpleTableStorageRepository {
+    }
+    class WsSimpleTableStorageRepository <<Infrastructure>>
+    class WsSimpleTableStorageRepository {
+    }
+    class WsSnfTableStorage <<Entity>>
+    class WsSnfTableStorage {
+        +Long id
+        +Integer wsStfSub
+    }
+    class WsSnfTableStorage <<Entity>>
+    class WsSnfTableStorage {
+        +Long id
+        +Integer wsStfSub
+    }
+    class WsSnfTableStorage <<Entity>>
+    class WsSnfTableStorage {
+        +Long id
+        +Integer wsStfSub
+    }
+    class WsSnfTableStorageRepository <<Infrastructure>>
+    class WsSnfTableStorageRepository {
+    }
+    class WsSnfTableStorageRepository <<Infrastructure>>
+    class WsSnfTableStorageRepository {
+    }
+    class WsSnfTableStorageRepository <<Infrastructure>>
+    class WsSnfTableStorageRepository {
+    }
+    class WsStCrsHold <<Entity>>
+    class WsStCrsHold {
+        +Long id
+        +String filler4417
+        +String filler4418
+        +String filler4419
+        +String filler4420
+        +String filler4421
+        +String filler4422
+        +String filler4423
+    }
+    class WsStCrsHold <<Entity>>
+    class WsStCrsHold {
+        +Long id
+        +String filler4579
+        +String filler4580
+        +String filler4581
+        +String filler4582
+        +String filler4583
+        +String filler4584
+        +String filler4585
+    }
+    class WsStCrsHoldRepository <<Infrastructure>>
+    class WsStCrsHoldRepository {
+    }
+    class WsStCrsHoldRepository <<Infrastructure>>
+    class WsStCrsHoldRepository {
+    }
+    class WsStHold <<Entity>>
+    class WsStHold {
+        +Long id
+        +String filler4138
+    }
+    class WsStHold <<Entity>>
+    class WsStHold {
+        +Long id
+        +String filler4174
+    }
+    class WsStHold <<Entity>>
+    class WsStHold {
+        +Long id
+        +String filler4320
+    }
+    class WsStHoldRepository <<Infrastructure>>
+    class WsStHoldRepository {
+    }
+    class WsStHoldRepository <<Infrastructure>>
+    class WsStHoldRepository {
+    }
+    class WsStHoldRepository <<Infrastructure>>
+    class WsStHoldRepository {
+    }
+    class WsStateHold <<Entity>>
+    class WsStateHold {
+        +Long id
+        +String filler4522
+        +String filler4523
+        +String filler4524
+        +String filler4525
+        +String filler4526
+        +String filler4527
+        +String filler4528
+    }
+    class WsStateHold <<Entity>>
+    class WsStateHold {
+        +Long id
+        +String filler4684
+        +String filler4685
+        +String filler4686
+        +String filler4687
+        +String filler4688
+        +String filler4689
+        +String filler4690
+    }
+    class WsStateHold <<Entity>>
+    class WsStateHold {
+        +Long id
+    }
+    class WsStateHoldRepository <<Infrastructure>>
+    class WsStateHoldRepository {
+    }
+    class WsStateHoldRepository <<Infrastructure>>
+    class WsStateHoldRepository {
+    }
+    class WsStateHoldRepository <<Infrastructure>>
+    class WsStateHoldRepository {
+    }
+    class WsStateTableStorage <<Entity>>
+    class WsStateTableStorage {
+        +Long id
+        +Integer wsStateElementCnt
+    }
+    class WsStateTableStorage <<Entity>>
+    class WsStateTableStorage {
+        +Long id
+        +Integer wsStateElementCnt
+    }
+    class WsStateTableStorage <<Entity>>
+    class WsStateTableStorage {
+        +Long id
+        +String wsStateElementCnt
+    }
+    class WsStateTableStorageRepository <<Infrastructure>>
+    class WsStateTableStorageRepository {
+    }
+    class WsStateTableStorageRepository <<Infrastructure>>
+    class WsStateTableStorageRepository {
+    }
+    class WsStateTableStorageRepository <<Infrastructure>>
+    class WsStateTableStorageRepository {
+    }
+    class WsStdCrsTableStorage <<Entity>>
+    class WsStdCrsTableStorage {
+        +Long id
+        +Integer wsScElement1Cnt
+        +Integer wsScElement2Cnt
+    }
+    class WsStdCrsTableStorage <<Entity>>
+    class WsStdCrsTableStorage {
+        +Long id
+        +Integer wsScElement1Cnt
+        +Integer wsScElement2Cnt
+    }
+    class WsStdCrsTableStorageRepository <<Infrastructure>>
+    class WsStdCrsTableStorageRepository {
+    }
+    class WsStdCrsTableStorageRepository <<Infrastructure>>
+    class WsStdCrsTableStorageRepository {
+    }
+    class WsStdtCourseTableStorage <<Entity>>
+    class WsStdtCourseTableStorage {
+        +Long id
+        +Integer wsStudentSub
+        +Integer wsCoursesSub
+    }
+    class WsStdtCourseTableStorageRepository <<Infrastructure>>
+    class WsStdtCourseTableStorageRepository {
+    }
+    class WsStfATab <<Entity>>
+    class WsStfATab {
+        +Long id
+        +Integer wsStfA
+    }
+    class WsStfATab <<Entity>>
+    class WsStfATab {
+        +Long id
+        +Integer wsStfA
+    }
+    class WsStfATab <<Entity>>
+    class WsStfATab {
+        +Long id
+        +Integer wsStfA
+    }
+    class WsStfATabRepository <<Infrastructure>>
+    class WsStfATabRepository {
+    }
+    class WsStfATabRepository <<Infrastructure>>
+    class WsStfATabRepository {
+    }
+    class WsStfATabRepository <<Infrastructure>>
+    class WsStfATabRepository {
+    }
+    class WsStnHold <<Entity>>
+    class WsStnHold {
+        +Long id
+        +Integer filler4139
+        +Integer filler4140
+        +Integer filler4141
+        +Integer filler4142
+        +Integer filler4143
+    }
+    class WsStnHold <<Entity>>
+    class WsStnHold {
+        +Long id
+        +Integer filler4175
+        +Integer filler4176
+        +Integer filler4177
+        +Integer filler4178
+        +Integer filler4179
+    }
+    class WsStnHold <<Entity>>
+    class WsStnHold {
+        +Long id
+        +Integer filler4321
+        +Integer filler4322
+        +Integer filler4323
+        +Integer filler4324
+        +Integer filler4325
+    }
+    class WsStnHoldRepository <<Infrastructure>>
+    class WsStnHoldRepository {
+    }
+    class WsStnHoldRepository <<Infrastructure>>
+    class WsStnHoldRepository {
+    }
+    class WsStnHoldRepository <<Infrastructure>>
+    class WsStnHoldRepository {
+    }
+    class WsStudentCourseStorage <<Entity>>
+    class WsStudentCourseStorage {
+        +Long id
+        +String wsStudentFoundFlag
+    }
+    class WsStudentCourseStorage <<Entity>>
+    class WsStudentCourseStorage {
+        +Long id
+        +String wsStudentFoundFlag
+    }
+    class WsStudentCourseStorageRepository <<Infrastructure>>
+    class WsStudentCourseStorageRepository {
+    }
+    class WsStudentCourseStorageRepository <<Infrastructure>>
+    class WsStudentCourseStorageRepository {
+    }
+    class WsThreeDimTableStorage <<Entity>>
+    class WsThreeDimTableStorage {
+        +Long id
+        +Integer wsTtSub1
+        +Integer wsTtSub2
+        +Integer wsTtSub3
+    }
+    class WsThreeDimTableStorage <<Entity>>
+    class WsThreeDimTableStorage {
+        +Long id
+        +Integer wsTtSub1
+        +Integer wsTtSub2
+        +Integer wsTtSub3
+    }
+    class WsThreeDimTableStorage <<Entity>>
+    class WsThreeDimTableStorage {
+        +Long id
+        +Integer wsTtSub1
+        +Integer wsTtSub2
+        +Integer wsTtSub3
+    }
+    class WsThreeDimTableStorageRepository <<Infrastructure>>
+    class WsThreeDimTableStorageRepository {
+    }
+    class WsThreeDimTableStorageRepository <<Infrastructure>>
+    class WsThreeDimTableStorageRepository {
+    }
+    class WsThreeDimTableStorageRepository <<Infrastructure>>
+    class WsThreeDimTableStorageRepository {
+    }
+    class WsTtHold <<Entity>>
+    class WsTtHold {
+        +Long id
+    }
+    class WsTtHold <<Entity>>
+    class WsTtHold {
+        +Long id
+    }
+    class WsTtHold <<Entity>>
+    class WsTtHold {
+        +Long id
+    }
+    class WsTtHoldRepository <<Infrastructure>>
+    class WsTtHoldRepository {
+    }
+    class WsTtHoldRepository <<Infrastructure>>
+    class WsTtHoldRepository {
+    }
+    class WsTtHoldRepository <<Infrastructure>>
+    class WsTtHoldRepository {
+    }
+    class WsTwoDimHnumTableStorage <<Entity>>
+    class WsTwoDimHnumTableStorage {
+        +Long id
+        +Integer wsDthnSub1
+        +Integer wsDthnSub2
+    }
+    class WsTwoDimHnumTableStorage <<Entity>>
+    class WsTwoDimHnumTableStorage {
+        +Long id
+        +Integer wsDthnSub1
+        +Integer wsDthnSub2
+    }
+    class WsTwoDimHnumTableStorage <<Entity>>
+    class WsTwoDimHnumTableStorage {
+        +Long id
+        +Integer wsDthnSub1
+        +Integer wsDthnSub2
+    }
+    class WsTwoDimHnumTableStorageRepository <<Infrastructure>>
+    class WsTwoDimHnumTableStorageRepository {
+    }
+    class WsTwoDimHnumTableStorageRepository <<Infrastructure>>
+    class WsTwoDimHnumTableStorageRepository {
+    }
+    class WsTwoDimHnumTableStorageRepository <<Infrastructure>>
+    class WsTwoDimHnumTableStorageRepository {
+    }
+    class WsTwoDimNumTableStorage <<Entity>>
+    class WsTwoDimNumTableStorage {
+        +Long id
+        +Integer wsDtnSub1
+        +Integer wsDtnSub2
+    }
+    class WsTwoDimNumTableStorage <<Entity>>
+    class WsTwoDimNumTableStorage {
+        +Long id
+        +Integer wsDtnSub1
+        +Integer wsDtnSub2
+    }
+    class WsTwoDimNumTableStorage <<Entity>>
+    class WsTwoDimNumTableStorage {
+        +Long id
+        +Integer wsDtnSub1
+        +Integer wsDtnSub2
+    }
+    class WsTwoDimNumTableStorageRepository <<Infrastructure>>
+    class WsTwoDimNumTableStorageRepository {
+    }
+    class WsTwoDimNumTableStorageRepository <<Infrastructure>>
+    class WsTwoDimNumTableStorageRepository {
+    }
+    class WsTwoDimNumTableStorageRepository <<Infrastructure>>
+    class WsTwoDimNumTableStorageRepository {
+    }
+    class WsTwoDimTableStorage <<Entity>>
+    class WsTwoDimTableStorage {
+        +Long id
+        +Integer wsDtSub1
+        +Integer wsDtSub2
+    }
+    class WsTwoDimTableStorage <<Entity>>
+    class WsTwoDimTableStorage {
+        +Long id
+        +Integer wsDtSub1
+        +Integer wsDtSub2
+    }
+    class WsTwoDimTableStorage <<Entity>>
+    class WsTwoDimTableStorage {
+        +Long id
+        +Integer wsDtSub1
+        +Integer wsDtSub2
+    }
+    class WsTwoDimTableStorageRepository <<Infrastructure>>
+    class WsTwoDimTableStorageRepository {
+    }
+    class WsTwoDimTableStorageRepository <<Infrastructure>>
+    class WsTwoDimTableStorageRepository {
+    }
+    class WsTwoDimTableStorageRepository <<Infrastructure>>
+    class WsTwoDimTableStorageRepository {
+    }
+    class WsTypeTableStorage <<Entity>>
+    class WsTypeTableStorage {
+        +Long id
+        +String wsTypeMaxElementCounter
+        +String wsTypeOccursDepCounter
+    }
+    class WsTypeTableStorage <<Entity>>
+    class WsTypeTableStorage {
+        +Long id
+        +String wsTypeMaxElementCounter
+        +String wsTypeOccursDepCounter
+    }
+    class WsTypeTableStorageRepository <<Infrastructure>>
+    class WsTypeTableStorageRepository {
+    }
+    class WsTypeTableStorageRepository <<Infrastructure>>
+    class WsTypeTableStorageRepository {
+    }

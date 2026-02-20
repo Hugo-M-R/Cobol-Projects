@@ -1,0 +1,3 @@
+package com.converted.cobol.mainframe.zos.ecbap;
+
+I'm now implementing the `InitialDataLoader`, translating the COBOL data loading logic to Java. I'm focusing on parsing the `HOLD` areas and converting the raw data into domain entities. I've created the `Student`, `Division`, `Region`, and `StateInfo` domain objects, and I'm currently working to populate them within the `InitialDataLoader` methods. The translated COBOL code will be "translated" to Java code, with `PERFORM` translated to method calls, and `GOTO` statements avoided in favor of
